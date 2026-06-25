@@ -1,0 +1,368 @@
+{
+  "dataset_id": "89pp-yfje",
+  "name": "Vista Instituciones educativas no oficiales en Risaralda",
+  "description": "Conjunto de datos que contiene el listado de instituciones educativas no oficiales (privadas) ubicadas en el departamento de Risaralda.",
+  "category": "Educación",
+  "attribution": "Alcaldía de Santa Rosa de Cabal, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 220,
+  "updated_at": "2022-10-06",
+  "publication_date": "2026-02-25",
+  "tags": [
+    "educación",
+    "establecimientos educativos"
+  ],
+  "columns": [
+    {
+      "field": "a_o",
+      "label": "AÑO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2021",
+        "2021",
+        "2021",
+        "2021",
+        "2021"
+      ]
+    },
+    {
+      "field": "cod_dane_departamento",
+      "label": "COD_DANE_DEPARTAMENTO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "cod_secretaria",
+      "label": "COD_SECRETARIA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "3806",
+        "3806",
+        "3806",
+        "3806",
+        "3806"
+      ]
+    },
+    {
+      "field": "secretaria",
+      "label": "SECRETARIA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "cod_dane_municipio",
+      "label": "COD_DANE_MUNICIPIO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "66001",
+        "66001",
+        "66001",
+        "66001",
+        "66001"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 2,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "codigo_dane",
+      "label": "CODIGO_DANE",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "366001000670",
+        "366001000688",
+        "366001000700",
+        "366001000742",
+        "366001000751"
+      ]
+    },
+    {
+      "field": "nombre_establecimiento",
+      "label": "NOMBRE_ESTABLECIMIENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "GIMNASIO PEREIRA",
+        "COL DEL INMACULADO CORAZON DE MARIA - FRANCISCANAS DE M.I.-PEREIRA",
+        "COLEGIO DEL SAGRADO CORAZON DE JESUS - HERMANAS BETHLEMITAS",
+        "COL CALASANZ",
+        "COL LA SALLE"
+      ]
+    },
+    {
+      "field": "codigo_dane_sede",
+      "label": "CODIGO_DANE_SEDE",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "366001000670",
+        "366001000688",
+        "366001000700",
+        "366001000742",
+        "366001000751"
+      ]
+    },
+    {
+      "field": "nombre_sede",
+      "label": "NOMBRE_SEDE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "GIMNASIO PEREIRA",
+        "COL DEL INMACULADO CORAZON DE MARIA - FRANCISCANAS DE M.I.-PEREIRA",
+        "COLEGIO DEL SAGRADO CORAZON DE JESUS - HERMANAS BETHLEMITAS - SEDE PRINCIPAL",
+        "COL CALASANZ",
+        "COL LA SALLE"
+      ]
+    },
+    {
+      "field": "cod_sector",
+      "label": "COD_SECTOR",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1002",
+        "1002",
+        "1002",
+        "1002",
+        "1002"
+      ]
+    },
+    {
+      "field": "sector",
+      "label": "SECTOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "NO_OFICIAL",
+        "NO_OFICIAL",
+        "NO_OFICIAL",
+        "NO_OFICIAL",
+        "NO_OFICIAL"
+      ]
+    },
+    {
+      "field": "cod_calendario",
+      "label": "COD_CALENDARIO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "52",
+        "52",
+        "52",
+        "52",
+        "52"
+      ]
+    },
+    {
+      "field": "calendario",
+      "label": "CALENDARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "A",
+        "A",
+        "A",
+        "A",
+        "A"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "DIRECCION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "KR 13 3 E 99",
+        "VIA MUNDO NUEVO",
+        "IND VARIANTE CONDINA SUR VEREDA EL CONGOLO",
+        "CR 19 NO 46-50",
+        "KM 6 VIA CARTAGO"
+      ]
+    },
+    {
+      "field": "barrio_vereda",
+      "label": "BARRIO_VEREDA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 109,
+      "sample": [
+        "ORIENTE",
+        "MUNDO NUEVO",
+        "VIA ALTAGRACIA",
+        "EL JARDIN",
+        "QUIMBAYITA"
+      ]
+    },
+    {
+      "field": "telefono",
+      "label": "TELEFONO",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 164,
+      "sample": [
+        "3314458",
+        "3215184",
+        "3387829",
+        "3363244 3363205",
+        "3379373"
+      ]
+    },
+    {
+      "field": "fax",
+      "label": "FAX",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 48,
+      "sample": [
+        "3314424",
+        "3213838",
+        "3363244",
+        "3379938",
+        "3202680"
+      ]
+    },
+    {
+      "field": "email",
+      "label": "EMAIL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 61,
+      "sample": [
+        "franciscanasa@hotmail.com",
+        "secretaria@bethlemitaspereira.edu.co",
+        "secretariaacademicasp@delasalle.edu.co",
+        "cooperativo@interco.net.co",
+        "comunidadhap@interco.net.co"
+      ]
+    },
+    {
+      "field": "total_matricula",
+      "label": "TOTAL_MATRICULA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 130,
+      "sample": [
+        "529",
+        "351",
+        "565",
+        "666",
+        "561"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "email",
+    "calendario",
+    "municipio",
+    "secretaria"
+  ],
+  "suggested_measures": [
+    "fax",
+    "total_matricula"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 152,
+  "download_count": 20
+}

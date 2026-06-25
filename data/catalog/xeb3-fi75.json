@@ -1,0 +1,94 @@
+{
+  "dataset_id": "xeb3-fi75",
+  "name": "Matricula total en el Departamento de Risaralda",
+  "description": "Corresponde al número de estudiantes matriculados en los niveles educativos del sistema de educación formal oficial, independiente de la edad que tengan.",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 2171,
+  "updated_at": "2025-08-31",
+  "publication_date": "2022-10-11",
+  "tags": [
+    "matriculados",
+    "estudiantes matriculados",
+    "educación preescolar básica y media"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "Apia",
+        "Balboa",
+        "Belén de Umbría",
+        "Guática",
+        "La Celia"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "variable",
+      "label": "Variable",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "Matricula Inicial",
+        "Matricula Inicial",
+        "Matricula Inicial",
+        "Matricula Inicial",
+        "Matricula Inicial"
+      ]
+    },
+    {
+      "field": "valor",
+      "label": "Valor",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 185,
+      "sample": [
+        "1589",
+        "889",
+        "3733",
+        "1823",
+        "1092"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "variable"
+  ],
+  "suggested_measures": [
+    "valor"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 795,
+  "download_count": 215
+}

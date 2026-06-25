@@ -1,0 +1,110 @@
+{
+  "dataset_id": "y5wk-jbvg",
+  "name": "Inventario de equipos reportados en OCS",
+  "description": "Relación de equipos registrados en la herramienta OCS, incluyendo tipo de dispositivo, identificador anonimizado, sistema operativo, memoria RAM y velocidad de CPU.",
+  "category": "Ciencia, Tecnología e Innovación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 974,
+  "updated_at": "2025-09-28",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "activos de información",
+    "inventario de activos de información"
+  ],
+  "columns": [
+    {
+      "field": "equipo",
+      "label": "Equipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "Computador",
+        "Computador",
+        "Computador",
+        "Computador",
+        "Computador"
+      ]
+    },
+    {
+      "field": "nombre_de_equipo",
+      "label": "Nombre de Equipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 56,
+      "sample": [
+        "EQUIPO_GEDC",
+        "EQUIPO_GOPC",
+        "EQUIPO_GINF",
+        "EQUIPO_GADT",
+        "EQUIPO_GIDV"
+      ]
+    },
+    {
+      "field": "sistema_operativo",
+      "label": "Sistema Operativo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Windows",
+        "Windows",
+        "Windows",
+        "Windows",
+        "Windows"
+      ]
+    },
+    {
+      "field": "ram_mb",
+      "label": "RAM (MB)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 19,
+      "sample": [
+        "6144",
+        "16384",
+        "4096",
+        "8192",
+        "8192"
+      ]
+    },
+    {
+      "field": "cpu_mhz",
+      "label": "CPU (MHz)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 32,
+      "sample": [
+        "3201",
+        "2304",
+        "3400",
+        "3192",
+        "3192"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "nombre_de_equipo",
+    "equipo"
+  ],
+  "suggested_measures": [
+    "ram_mb",
+    "cpu_mhz"
+  ],
+  "suggested_temporal": "sistema_operativo",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 1014,
+  "download_count": 174
+}

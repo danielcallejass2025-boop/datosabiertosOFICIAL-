@@ -1,0 +1,176 @@
+{
+  "dataset_id": "td35-xdpj",
+  "name": "Consulta Delitos sexuales en el Departamento de Risaralda",
+  "description": "Este conjunto de datos presenta la información consolidada sobre los delitos sexuales reportados en el Departamento de Risaralda, con base en los registros suministrados por la Policía Nacional.",
+  "category": "Seguridad y Defensa",
+  "attribution": "Alcaldía de El Rosal, Cundinamarca",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 10236,
+  "updated_at": "2026-04-20",
+  "publication_date": "2025-11-14",
+  "tags": [
+    "delitos sexuales",
+    "seguridad y convivencia",
+    "violencia sexual"
+  ],
+  "columns": [
+    {
+      "field": "departamento",
+      "label": "DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 8,
+      "sample": [
+        "Santa Rosa de Cabal",
+        "Belén de Umbría",
+        "Dosquebradas",
+        "Pereira (CT)",
+        "Pereira (CT)"
+      ]
+    },
+    {
+      "field": "codigo_dane",
+      "label": "CODIGO DANE",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "66682000",
+        "66088000",
+        "66170000",
+        "66001000",
+        "66001000"
+      ]
+    },
+    {
+      "field": "armas_medios",
+      "label": "ARMAS MEDIOS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "NO REPORTADO",
+        "NO REPORTADO",
+        "NO REPORTADO",
+        "NO REPORTADO",
+        "NO REPORTADO"
+      ]
+    },
+    {
+      "field": "fecha_hecho",
+      "label": "FECHA HECHO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 165,
+      "sample": [
+        "06/01/2010",
+        "17/01/2010",
+        "22/02/2010",
+        "24/01/2010",
+        "26/02/2010"
+      ]
+    },
+    {
+      "field": "genero",
+      "label": "GENERO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "MASCULINO",
+        "FEMENINO",
+        "FEMENINO",
+        "FEMENINO",
+        "FEMENINO"
+      ]
+    },
+    {
+      "field": "grupo_etario",
+      "label": "GRUPO ETARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "MENORES",
+        "MENORES",
+        "MENORES",
+        "ADULTOS",
+        "ADULTOS"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "CANTIDAD",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "delito",
+      "label": "delito",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 17,
+      "sample": [
+        "ARTÍCULO 211. ACTOS SEXUALES CON MENOR DE 14 AÑOS (CIRCUNSTANCIAS DE AGRAVACIÓN)",
+        "ARTÍCULO 209. ACTOS SEXUALES CON MENOR DE 14 AÑOS",
+        "ARTÍCULO 209. ACTOS SEXUALES CON MENOR DE 14 AÑOS",
+        "ARTÍCULO 210. ACCESO CARNAL O ACTO SEXUAL ABUSIVO CON INCAPAZ DE RESISTIR",
+        "ARTÍCULO 211. ACCESO CARNAL ABUSIVO CON MENOR DE 14 AÑOS (CIRCUNSTANCIAS AGRAVACIÓN)"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "delito",
+    "municipio",
+    "grupo_etario",
+    "genero"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "fecha_hecho",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 203,
+  "download_count": 17
+}

@@ -1,0 +1,126 @@
+{
+  "dataset_id": "76br-u63s",
+  "name": "VISTA INCAUTACIÓN DE ESTUPEFACIENTES EN EL DEPARTAMENTO DE RISARALDA",
+  "description": "Conjunto de datos que registra los casos de incautación de estupefacientes realizados por la Policía Nacional en el departamento de Risaralda. Incluye información sobre el tipo de sustancia, cantidad decomisada, municipio y fecha del operativo.",
+  "category": "Seguridad y Defensa",
+  "attribution": "Dirección General de la Policía Nacional - DIPON, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 52090,
+  "updated_at": "2026-04-20",
+  "publication_date": "2025-10-26",
+  "tags": [
+    "estupefacientes",
+    "operativos",
+    "seguridad"
+  ],
+  "columns": [
+    {
+      "field": "departamento",
+      "label": "DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 11,
+      "sample": [
+        "La Virginia",
+        "Dosquebradas",
+        "Dosquebradas",
+        "La Virginia",
+        "Dosquebradas"
+      ]
+    },
+    {
+      "field": "codigo_dane",
+      "label": "CODIGO DANE",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "66400000",
+        "66170000",
+        "66170000",
+        "66400000",
+        "66170000"
+      ]
+    },
+    {
+      "field": "clase_bien",
+      "label": "CLASE BIEN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "BASUCO",
+        "COCAINA",
+        "COCAINA",
+        "BASUCO",
+        "MARIHUANA"
+      ]
+    },
+    {
+      "field": "fecha_hecho",
+      "label": "FECHA HECHO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "01/01/2010",
+        "01/01/2010",
+        "01/01/2010",
+        "01/01/2010",
+        "01/01/2010"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "CANTIDAD",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 53,
+      "sample": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "23"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "clase_bien"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "fecha_hecho",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 281,
+  "download_count": 4
+}

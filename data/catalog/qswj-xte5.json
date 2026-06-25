@@ -1,0 +1,270 @@
+{
+  "dataset_id": "qswj-xte5",
+  "name": "Indicadores de Nacimientos y Defunciones (Fetales y No Fetales) por Municipio - Risaralda",
+  "description": "Este conjunto de datos contiene información estadística sobre los nacimientos y defunciones registrados en los municipios del departamento de Risaralda, desde el período 2014.",
+  "category": "Estadísticas Nacionales",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 50,
+  "updated_at": "2025-09-27",
+  "publication_date": "2025-09-27",
+  "tags": [
+    "nacimientos",
+    "defunciones",
+    "defunción fetal"
+  ],
+  "columns": [
+    {
+      "field": "codigo_dane",
+      "label": "Codigo DANE",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "66001",
+        "66045",
+        "66075",
+        "66088",
+        "66170"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "Pereira",
+        "Apia",
+        "Balboa",
+        "Belen de Umbria",
+        "Dosquebradas"
+      ]
+    },
+    {
+      "field": "indicador",
+      "label": "Indicador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "Nacimientos",
+        "Nacimientos",
+        "Nacimientos",
+        "Nacimientos",
+        "Nacimientos"
+      ]
+    },
+    {
+      "field": "fuente",
+      "label": "Fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "DANE",
+        "DANE",
+        "DANE",
+        "DANE",
+        "DANE"
+      ]
+    },
+    {
+      "field": "ano_2014",
+      "label": "Ano 2014",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "5410",
+        "117",
+        "64",
+        "311",
+        "2396"
+      ]
+    },
+    {
+      "field": "ano_2015",
+      "label": "Ano 2015",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 48,
+      "sample": [
+        "5392",
+        "102",
+        "62",
+        "297",
+        "2388"
+      ]
+    },
+    {
+      "field": "ano_2016",
+      "label": "Ano 2016",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 47,
+      "sample": [
+        "5193",
+        "130",
+        "72",
+        "265",
+        "2366"
+      ]
+    },
+    {
+      "field": "ano_2017",
+      "label": "Ano 2017",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "5144",
+        "100",
+        "71",
+        "265",
+        "2193"
+      ]
+    },
+    {
+      "field": "ano_2018",
+      "label": "Ano 2018",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "4835",
+        "115",
+        "44",
+        "243",
+        "2121"
+      ]
+    },
+    {
+      "field": "ano_2019",
+      "label": "Ano 2019",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "4845",
+        "116",
+        "48",
+        "240",
+        "2122"
+      ]
+    },
+    {
+      "field": "ano_2020",
+      "label": "Ano 2020",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "4851",
+        "137",
+        "64",
+        "268",
+        "2025"
+      ]
+    },
+    {
+      "field": "ano_2021",
+      "label": "Ano 2021",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 47,
+      "sample": [
+        "4573",
+        "111",
+        "52",
+        "296",
+        "2061"
+      ]
+    },
+    {
+      "field": "ano_2022",
+      "label": "Ano 2022",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 43,
+      "sample": [
+        "4238",
+        "105",
+        "51",
+        "244",
+        "1865"
+      ]
+    },
+    {
+      "field": "ano_2023",
+      "label": "Ano 2023",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "3820",
+        "106",
+        "53",
+        "238",
+        "1669"
+      ]
+    },
+    {
+      "field": "ano_2024",
+      "label": "Ano 2024",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 38,
+      "sample": [
+        "3448",
+        "82",
+        "54",
+        "188",
+        "1615"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "indicador"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": "ano_2014",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 606,
+  "download_count": 72
+}

@@ -1,0 +1,194 @@
+{
+  "dataset_id": "iiq5-6yqs",
+  "name": "TRAMITES RADICADOS POR ACTORES DEL SISTEMA RUNT 2.0 EN EL DEPARTAMENTO DE RISARALDA",
+  "description": "Este conjunto de datos presenta la información sobre los trámites radicados por los diferentes actores del sistema RUNT 2.0 en el departamento de Risaralda. Incluye datos sobre el tipo de trámite, fecha de radicación, actor responsable, municipio, y estado del trámite.",
+  "category": "Transporte",
+  "attribution": "Ministerio de Transporte - MinTransporte, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 85506,
+  "updated_at": "2026-05-05",
+  "publication_date": "2025-09-24",
+  "tags": [
+    "tramites",
+    "movilidad",
+    "runt",
+    "runt 2.0"
+  ],
+  "columns": [
+    {
+      "field": "fecha",
+      "label": "FECHA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "1/10/2024",
+        "1/10/2024",
+        "1/10/2024",
+        "1/10/2024",
+        "1/10/2024"
+      ]
+    },
+    {
+      "field": "tipo_actor",
+      "label": "TIPO_ACTOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "DT",
+        "DT",
+        "DT",
+        "EMPRESA TRANSPORTE",
+        "EMPRESA TRANSPORTE"
+      ]
+    },
+    {
+      "field": "nombre_municipio",
+      "label": "NOMBRE_MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 9,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "DOSQUEBRADAS"
+      ]
+    },
+    {
+      "field": "codigo_departamento",
+      "label": "CODIGO_DEPARTAMENTO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "nombre_departamento",
+      "label": "NOMBRE_DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "estado_tramite",
+      "label": "ESTADO_TRAMITE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "APROBADO",
+        "APROBADO",
+        "APROBADO",
+        "APROBADO",
+        "APROBADO"
+      ]
+    },
+    {
+      "field": "registro",
+      "label": "REGISTRO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "RNET",
+        "RNET",
+        "RNPNJ",
+        "PVO",
+        "PVO"
+      ]
+    },
+    {
+      "field": "cod_tramite",
+      "label": "COD_TRAMITE",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 37,
+      "sample": [
+        "157",
+        "170",
+        "210",
+        "101",
+        "101"
+      ]
+    },
+    {
+      "field": "descripcion_del_tramite_radicado",
+      "label": "DESCRIPCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 40,
+      "sample": [
+        "RENOVACIÓN DE TARJETA DE OPERACIÓN",
+        "TRÁMITE DESVINCULACIÓN VEHÍCULO",
+        "TRÁMITE NOVEDAD PNJ ASOCIAR-DESASOCIAR INSTRUCTOR CEA",
+        "PLANILLA DE VIAJE OCASIONAL",
+        "PLANILLA DE VIAJE OCASIONAL"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "CANTIDAD",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 56,
+      "sample": [
+        "4",
+        "1",
+        "1",
+        "29",
+        "10"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "descripcion_del_tramite_radicado",
+    "nombre_municipio",
+    "registro",
+    "tipo_actor",
+    "estado_tramite"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "fecha",
+  "map_field": "nombre_municipio",
+  "has_api": true,
+  "view_count": 445,
+  "download_count": 4
+}

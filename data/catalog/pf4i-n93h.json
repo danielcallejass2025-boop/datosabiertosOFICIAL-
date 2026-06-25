@@ -1,0 +1,432 @@
+{
+  "dataset_id": "pf4i-n93h",
+  "name": "Activos de información hardware y software",
+  "description": "Permitir la identificación y actualización del  inventario de todos los activos de información ya sean hardware, software, servicios, recursos humanos y el ciclo de vida que cuenta con diferentes etapas, a saber: creación, procesamiento, uso, almacenamiento, transmisión y destrucción; independiente de su tipo y de la etapa en que se encuentra, asi mismo permitir la protección de los activos , los cuales  deben ser protegidos adecuadamente, de acuerdo con su nivel de clasificación.",
+  "category": "Ciencia, Tecnología e Innovación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 1200,
+  "updated_at": "2025-08-28",
+  "publication_date": "2025-08-28",
+  "tags": [
+    "registro de activos de información"
+  ],
+  "columns": [
+    {
+      "field": "macroproceso",
+      "label": "Macroproceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Estrategico",
+        "Estrategico",
+        "Estrategico",
+        "Estrategico",
+        "Estrategico"
+      ]
+    },
+    {
+      "field": "proceso",
+      "label": "Proceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 10,
+      "sample": [
+        "Gestión de Talento Humano",
+        "Gestión de Talento Humano",
+        "Gestión de Talento Humano",
+        "Gestión de Talento Humano",
+        "Gestión de Talento Humano"
+      ]
+    },
+    {
+      "field": "subproceso",
+      "label": "Subproceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 11,
+      "sample": [
+        "Dirección de Talento Humano",
+        "Dirección de Talento Humano",
+        "Dirección de Talento Humano",
+        "Dirección de Gobierno Electrónico y Servicios Digitales",
+        "Dirección de Talento Humano"
+      ]
+    },
+    {
+      "field": "localizaci_n_f_sica",
+      "label": "Localización Física",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 50,
+      "sample": [
+        "nas  archivo de gestion de la secretaria tic",
+        "Equipos de cómputo",
+        "Archivos de gestión Talento Humano.",
+        "SAIA",
+        "Equipos de cómputo"
+      ]
+    },
+    {
+      "field": "responsable_del_tratamiento",
+      "label": "Responsable del Tratamiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 23,
+      "sample": [
+        "Gestión Legal y Defensa Judicial",
+        "Gestión Legal y Defensa Judicial",
+        "Director de Talento Humano",
+        "Secretaria TIC",
+        "Gestión documental"
+      ]
+    },
+    {
+      "field": "encargado_del_tratamiento",
+      "label": "Encargado del Tratamiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 31,
+      "sample": [
+        "Gestión Legal y Defensa Judicial (Secretario-Director)",
+        "Director de Talento Humano",
+        "Director de Talento Humano",
+        "Director de Gobierno Electrónico y Servicios Digitales",
+        "Director de Talento Humano"
+      ]
+    },
+    {
+      "field": "c_digo",
+      "label": "Código",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 160,
+      "sample": [
+        "1132-12",
+        "1121-01-03",
+        "1121-02-39",
+        "1121-09",
+        "1121-15"
+      ]
+    },
+    {
+      "field": "nombre_del_activo",
+      "label": "Nombre del Activo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 116,
+      "sample": [
+        "CONTRATOS DE PRESTACION DE SERVICIOS",
+        "ACCIONES CONSTITUCIONALES",
+        "Actas de Negociación sindical",
+        "Consecutivo de comunicaciones oficiales",
+        "Derechos de Petición"
+      ]
+    },
+    {
+      "field": "descripci_n",
+      "label": "Descripción",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 129,
+      "sample": [
+        "proceso de contratación celebrado por la entidad con personas naturales y juridicas",
+        "Constetación de acciones de tutelas  demandas  recursos y demás a cargo de la Dirección de Talento Humano.",
+        "Actas de las reuniones con los diferentes sindicatos en la entidad",
+        "consecutivo de comunicaciones oficiales  enviadas  internas y recibidas",
+        "Derechos de petición y respuesta a ellos"
+      ]
+    },
+    {
+      "field": "tipo_o_clasificaci_n_del",
+      "label": "Tipo o Clasificación del Activo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "Contrato de prestacion de servicios",
+        "informacion y datos de la entidad",
+        "informacion y datos de la entidad",
+        "sistema de informacion y aplicaciones de software",
+        "informacion y datos de la entidad"
+      ]
+    },
+    {
+      "field": "medio_de_conservaci_n_del",
+      "label": "Medio de Conservación del Activo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Fisico/Digital",
+        "Físico/digital",
+        "Físico",
+        "Digital",
+        "Físico/digital"
+      ]
+    },
+    {
+      "field": "estado_de_conservaci_n",
+      "label": "Estado de Conservación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Bueno",
+        "Bueno",
+        "Bueno",
+        "Bueno",
+        "Bueno"
+      ]
+    },
+    {
+      "field": "requerimiento_legal",
+      "label": "Requerimiento Legal",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 28,
+      "sample": [
+        "(ley 80 de 1993)  (Decreto 1008 de 2018)",
+        "Ley 1437 de 2011",
+        "(Decreto 1072 de 2015)  (Decreto 243 de 2024)",
+        "Ley 1755-2015",
+        "Ley 594 de 2000"
+      ]
+    },
+    {
+      "field": "relevancia_del_activo",
+      "label": "Relevancia del Activo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "ALTA",
+        "ALTA",
+        "MEDIA",
+        "ALTA",
+        "ALTA"
+      ]
+    },
+    {
+      "field": "datos_abiertos",
+      "label": "Datos Abiertos",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Sin reserva",
+        "Sin reserva",
+        "Sin reserva",
+        "Sin reserva",
+        "Sin reserva"
+      ]
+    },
+    {
+      "field": "clasificaci_n_de_seguridad",
+      "label": "Clasificación de Seguridad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Publicada (Externo Internet)",
+        "No Publicada",
+        "No Publicada",
+        "No Publicada",
+        "No Publicada"
+      ]
+    },
+    {
+      "field": "valoraci_n_integridad",
+      "label": "Valoración Integridad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto",
+        "Alto"
+      ]
+    },
+    {
+      "field": "valoraci_n_disponibilidad",
+      "label": "Valoración Disponibilidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Alto",
+        "Alto",
+        "Medio",
+        "Alto",
+        "Alto"
+      ]
+    },
+    {
+      "field": "valoraci_n_de_confidencialidad",
+      "label": "Valoración de Confidencialidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Información Pública / Pública = Bajo",
+        "Información Pública / Pública = Bajo",
+        "Clasificada / Uso Interno = Medio",
+        "Información Pública / Pública = Bajo",
+        "Pública Reservada / Confidencial = Alta"
+      ]
+    },
+    {
+      "field": "periodicidad_de_revisi_n",
+      "label": "Periodicidad de Revisión",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 18,
+      "sample": [
+        "mensual",
+        "necesidad del servicio",
+        "mensual",
+        "mensual",
+        "mensual"
+      ]
+    },
+    {
+      "field": "periodicidad_de_actualizaci",
+      "label": "Periodicidad de Actualización",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 18,
+      "sample": [
+        "mensual",
+        "necesidad del servicio",
+        "mensual",
+        "mensual",
+        "mensual"
+      ]
+    },
+    {
+      "field": "periodicidad_de_publicaci",
+      "label": "Periodicidad de Publicación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "mensual",
+        "No es publicado",
+        "No es publicado",
+        "No es publicado",
+        "No es publicado"
+      ]
+    },
+    {
+      "field": "fecha_de_ingreso_del_activo",
+      "label": "Fecha de Ingreso del Activo de Información",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 24,
+      "sample": [
+        "01/01/2024",
+        "01/01/2024",
+        "01/01/2024",
+        "01/01/2024",
+        "01/01/2024"
+      ]
+    },
+    {
+      "field": "fecha_de_salida_del_activo",
+      "label": "Fecha de Salida del Activo de Información",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "31/12/2024",
+        "31/12/2024",
+        "31/12/2024",
+        "31/12/2024",
+        "31/12/2024"
+      ]
+    },
+    {
+      "field": "observaciones",
+      "label": "Observaciones",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "NA",
+        "NA",
+        "NA",
+        "NA",
+        "NA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "encargado_del_tratamiento",
+    "localizaci_n_f_sica",
+    "requerimiento_legal",
+    "responsable_del_tratamiento",
+    "periodicidad_de_actualizaci",
+    "periodicidad_de_revisi_n"
+  ],
+  "suggested_measures": [
+    "c_digo"
+  ],
+  "suggested_temporal": "fecha_de_ingreso_del_activo",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 1265,
+  "download_count": 303
+}

@@ -1,0 +1,110 @@
+{
+  "dataset_id": "hg72-9nya",
+  "name": "Nombre de barrios y veredas en el Departamento de Risaralda",
+  "description": "Base de datos que contiene todos nos nombre de los Barrios y veredas en el Departamento de Risaralda.",
+  "category": "Ordenamiento Territorial",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 1982,
+  "updated_at": "2025-08-28",
+  "publication_date": "2025-08-28",
+  "tags": [
+    "barrios",
+    "veredas",
+    "ordenamiento territorial",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "zona",
+      "label": "Zona",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Urbana",
+        "Urbana",
+        "Urbana",
+        "Urbana",
+        "Urbana"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 2,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Barrio",
+        "Barrio",
+        "Barrio",
+        "Barrio",
+        "Barrio"
+      ]
+    },
+    {
+      "field": "nombre",
+      "label": "Nombre",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 196,
+      "sample": [
+        "EL DANUBIO",
+        "EL OTOÑO O  CONFAMILIAR",
+        "EL INTERMEDIO",
+        "LA ISLA",
+        "LAS MARGARITAS I"
+      ]
+    },
+    {
+      "field": "numero",
+      "label": "Numero",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio"
+  ],
+  "suggested_measures": [
+    "numero"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 2069,
+  "download_count": 560
+}

@@ -1,0 +1,975 @@
+{
+  "dataset_id": "qpck-vajt",
+  "name": "PROCESOS DE CONTRATACIÓN SECOP II – Gobernación de Risaralda",
+  "description": "Vista filtrada del conjunto de datos de procesos de contratación pública reportados en el SECOP II, correspondiente a la Gobernación de RIsaralda",
+  "category": "Gastos Gubernamentales",
+  "attribution": "Agencia Nacional de Contratación Pública - Colombia Compra Eficiente, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 21885,
+  "updated_at": "2026-05-22",
+  "publication_date": "2025-07-31",
+  "tags": [
+    "procesos de contratación",
+    "contratación pública",
+    "colombia compra eficiente"
+  ],
+  "columns": [
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "GOBERNACIÓN DE RISARALDA**",
+        "GOBERNACIÓN DE RISARALDA**",
+        "GOBERNACIÓN DE RISARALDA**",
+        "GOBERNACIÓN DE RISARALDA**",
+        "GOBERNACIÓN DE RISARALDA**"
+      ]
+    },
+    {
+      "field": "nit_entidad",
+      "label": "Nit Entidad",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "891480085",
+        "891480085",
+        "891480085",
+        "891480085",
+        "891480085"
+      ]
+    },
+    {
+      "field": "departamento_entidad",
+      "label": "Departamento Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "ciudad_entidad",
+      "label": "Ciudad Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "ordenentidad",
+      "label": "OrdenEntidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Territorial",
+        "Territorial",
+        "Territorial",
+        "Territorial",
+        "Territorial"
+      ]
+    },
+    {
+      "field": "codigo_pci",
+      "label": "Entidad Centralizada",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Centralizada",
+        "Centralizada",
+        "Centralizada",
+        "Centralizada",
+        "Centralizada"
+      ]
+    },
+    {
+      "field": "id_del_proceso",
+      "label": "ID del Proceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 166,
+      "sample": [
+        "CO1.REQ.4925786",
+        "CO1.REQ.6957752",
+        "CO1.REQ.9608972",
+        "CO1.REQ.7212353",
+        "CO1.REQ.6356992"
+      ]
+    },
+    {
+      "field": "referencia_del_proceso",
+      "label": "Referencia del Proceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 166,
+      "sample": [
+        "SI-SAMC-14-2023",
+        "SPA-CPS-139-2024",
+        "SMFDS-CDPS-085-2026",
+        "SDEC-CCO-07-2024",
+        "SI-CDPS-91-2024"
+      ]
+    },
+    {
+      "field": "ppi",
+      "label": "PCI",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "702280165",
+        "702280165",
+        "702280165",
+        "702280165",
+        "702280165"
+      ]
+    },
+    {
+      "field": "id_del_portafolio",
+      "label": "ID del Portafolio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 166,
+      "sample": [
+        "CO1.BDOS.4818026",
+        "CO1.BDOS.6827987",
+        "CO1.BDOS.9441507",
+        "CO1.BDOS.7077260",
+        "CO1.BDOS.6227563"
+      ]
+    },
+    {
+      "field": "nombre_del_procedimiento",
+      "label": "Nombre del Procedimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 141,
+      "sample": [
+        "ACTIVIDADES DE MANTENIMIENTO DEL BIEN DE INTERÉS CULTURAL PARA EL SANTUARIO NACIONAL DE LA VIRGEN DE LA MILAGROSA EN SANTA ROSA DE CABAL..",
+        "APOYO A LA GESTION",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO EXTERNO PARA EL FORTALECIMIENTO DEL PROGRAMA DE SEGURIDAD ALIMENTARIA DE LA SECRETARIA DE MUJER FAMILIA Y DESARROLLO SOCIAL",
+        "AUNAR ESFUERZOS TECNICOS; ADMINISTRATIVOS Y FINANCIEROS; PARA LA PROMOCION Y FORTALECIMIENTO DE LOS EMPRENDEDORES DEL DEPARTAMENTO DE RISARALDA A TRAVES DE LA PARTICIPACION EN LA FERIA INSPIRA; ESCENA",
+        "PRESTACION DE SERVICIOS"
+      ]
+    },
+    {
+      "field": "descripci_n_del_procedimiento",
+      "label": "Descripción del Procedimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 157,
+      "sample": [
+        "ACTIVIDADES DE MANTENIMIENTO DEL BIEN DE INTERÉS CULTURAL PARA EL SANTUARIO NACIONAL DE LA VIRGEN DE LA MILAGROSA EN SANTA ROSA DE CABAL.",
+        "PRESTAR SERVICIOS DE APOYO EN LAS LABORES OPERATIVAS Y DE GESTIÓN DOCUMENTAL\nDE LA SECRATARÍA DE PLANEACIÓN Y AMBIENTE.",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO EXTERNO PARA EL FORTALECIMIENTO DEL PROGRAMA DE SEGURIDAD ALIMENTARIA DE LA SECRETARIA DE MUJER FAMILIA Y DESARROLLO SOCIAL",
+        "AUNAR ESFUERZOS TECNICOS, ADMINISTRATIVOS Y FINANCIEROS, PARA LA PROMOCION Y FORTALECIMIENTO DE LOS EMPRENDEDORES DEL DEPARTAMENTO DE RISARALDA A TRAVES DE LA PARTICIPACION EN LA FERIA INSPIRA, ESCENARIOS DE FORMACION, EXPOSICION Y VENTAS DE PRODUCTOS EN LA UNIVERSIDAD TECNOLOGICA DE PEREIRA UTP",
+        "PRESTAR LOS SERVICIOS APOYANDO LA GESTIÓN DE LA SECRETARÍA DE INFRAESTRUCTURA\nREALIZANDO LABORES DE DIBUJO RELACIONADOS CON LOS DIFERENTES PROYECTOS DE\nINFRAESTRUCTURA SOCIAL Y VÍAL"
+      ]
+    },
+    {
+      "field": "fase",
+      "label": "Fase",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Presentación de observaciones",
+        "Presentación de oferta",
+        "Presentación de oferta",
+        "Presentación de oferta",
+        "Presentación de oferta"
+      ]
+    },
+    {
+      "field": "fecha_de_publicacion_del",
+      "label": "Fecha de Publicacion del Proceso",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 147,
+      "sample": [
+        "2023-08-14T00:00:00.000",
+        "2024-10-07T00:00:00.000",
+        "2026-01-10T00:00:00.000",
+        "2024-11-27T00:00:00.000",
+        "2024-06-11T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_de_ultima_publicaci",
+      "label": "Fecha de Ultima Publicación",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 147,
+      "sample": [
+        "2023-08-14T00:00:00.000",
+        "2024-10-07T00:00:00.000",
+        "2026-01-10T00:00:00.000",
+        "2024-11-27T00:00:00.000",
+        "2024-06-11T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_de_publicacion_fase",
+      "label": "Fecha de Publicacion (Fase Planeacion Precalificacion)",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "fecha_de_publicacion_fase_1",
+      "label": "Fecha de Publicacion (Fase Seleccion Precalificacion)",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "fecha_de_publicacion",
+      "label": "Fecha de Publicacion (Manifestacion de Interes)",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "fecha_de_publicacion_fase_2",
+      "label": "Fecha de Publicacion (Fase Borrador)",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "2023-08-14T00:00:00.000",
+        "2021-03-19T00:00:00.000",
+        "2023-05-14T00:00:00.000",
+        "2021-12-15T00:00:00.000",
+        "2024-11-22T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_de_publicacion_fase_3",
+      "label": "Fecha de Publicacion (Fase Seleccion)",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 143,
+      "sample": [
+        "2024-10-07T00:00:00.000",
+        "2026-01-10T00:00:00.000",
+        "2024-11-27T00:00:00.000",
+        "2024-06-11T00:00:00.000",
+        "2024-06-11T00:00:00.000"
+      ]
+    },
+    {
+      "field": "precio_base",
+      "label": "Precio Base",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 131,
+      "sample": [
+        "400081342",
+        "5034898",
+        "22296000",
+        "50000000",
+        "15847565"
+      ]
+    },
+    {
+      "field": "modalidad_de_contratacion",
+      "label": "Modalidad de Contratacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "Selección Abreviada de Menor Cuantía",
+        "Contratación directa",
+        "Contratación directa",
+        "Contratación régimen especial (con ofertas)",
+        "Contratación directa"
+      ]
+    },
+    {
+      "field": "justificaci_n_modalidad_de",
+      "label": "Justificación Modalidad de Contratación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "Presupuesto menor al 10% de la Menor Cuantía",
+        "Servicios profesionales y apoyo a la gestión",
+        "Servicios profesionales y apoyo a la gestión",
+        "Decreto 092 de 2017",
+        "Servicios profesionales y apoyo a la gestión"
+      ]
+    },
+    {
+      "field": "duracion",
+      "label": "Duracion",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 54,
+      "sample": [
+        "45",
+        "83",
+        "180",
+        "20",
+        "5"
+      ]
+    },
+    {
+      "field": "unidad_de_duracion",
+      "label": "Unidad de Duracion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "día(s)",
+        "día(s)",
+        "día(s)",
+        "día(s)",
+        "Mes(es)"
+      ]
+    },
+    {
+      "field": "fecha_de_recepcion_de",
+      "label": "Fecha de Recepcion de Respuestas",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "2023-09-08T00:00:00.000",
+        "2024-11-28T00:00:00.000",
+        "2021-08-31T00:00:00.000",
+        "2020-11-25T00:00:00.000",
+        "2021-04-19T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_de_apertura_de_respuesta",
+      "label": "Fecha de Apertura de Respuesta",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "2023-09-08T00:00:00.000",
+        "2024-11-28T00:00:00.000",
+        "2021-08-31T00:00:00.000",
+        "2020-11-25T00:00:00.000",
+        "2021-04-28T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_de_apertura_efectiva",
+      "label": "Fecha de Apertura Efectiva",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "2023-09-08T00:00:00.000",
+        "2024-11-28T00:00:00.000",
+        "2021-08-31T00:00:00.000",
+        "2020-11-25T00:00:00.000",
+        "2021-04-28T00:00:00.000"
+      ]
+    },
+    {
+      "field": "ciudad_de_la_unidad_de",
+      "label": "Ciudad de la Unidad de Contratación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "nombre_de_la_unidad_de",
+      "label": "Nombre de la Unidad de Contratación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 17,
+      "sample": [
+        "SECRETARIA DE INFRAESTRUCTURA",
+        "SECRETARÍA DE PLANEACIÓN",
+        "SECRETARÍA DE MUJER, FAMILIA Y DESARROLLO SOCIAL",
+        "SECRETARIA DESARROLLO ECONÓMICO",
+        "SECRETARIA DE INFRAESTRUCTURA"
+      ]
+    },
+    {
+      "field": "proveedores_invitados",
+      "label": "Proveedores Invitados",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "proveedores_con_invitacion",
+      "label": "Proveedores con Invitacion Directa",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "visualizaciones_del",
+      "label": "Visualizaciones del Procedimiento",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "98",
+        "0",
+        "0",
+        "2",
+        "0"
+      ]
+    },
+    {
+      "field": "proveedores_que_manifestaron",
+      "label": "Proveedores que Manifestaron Interes",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "respuestas_al_procedimiento",
+      "label": "Respuestas al Procedimiento",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "respuestas_externas",
+      "label": "Respuestas Externas",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "conteo_de_respuestas_a_ofertas",
+      "label": "Conteo de Respuestas a Ofertas",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "proveedores_unicos_con",
+      "label": "Proveedores Unicos con Respuestas",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "numero_de_lotes",
+      "label": "Numero de Lotes",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "estado_del_procedimiento",
+      "label": "Estado del Procedimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Evaluación",
+        "Seleccionado",
+        "Seleccionado",
+        "Seleccionado",
+        "Seleccionado"
+      ]
+    },
+    {
+      "field": "id_estado_del_procedimiento",
+      "label": "ID Estado del Procedimiento",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "60",
+        "70",
+        "70",
+        "70",
+        "70"
+      ]
+    },
+    {
+      "field": "adjudicado",
+      "label": "Adjudicado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "No",
+        "No",
+        "No",
+        "Si",
+        "No"
+      ]
+    },
+    {
+      "field": "id_adjudicacion",
+      "label": "ID Adjudicacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "No Adjudicado",
+        "No Adjudicado",
+        "No Adjudicado",
+        "CO1.AWD.2109252",
+        "No Adjudicado"
+      ]
+    },
+    {
+      "field": "codigoproveedor",
+      "label": "CodigoProveedor",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "701993040",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "departamento_proveedor",
+      "label": "Departamento Proveedor",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "ciudad_proveedor",
+      "label": "Ciudad Proveedor",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "fecha_adjudicacion",
+      "label": "Fecha Adjudicacion",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "2024-12-05T00:00:00.000",
+        "2021-09-06T00:00:00.000",
+        "2020-12-01T00:00:00.000",
+        "2024-06-25T00:00:00.000",
+        "2023-11-28T00:00:00.000"
+      ]
+    },
+    {
+      "field": "valor_total_adjudicacion",
+      "label": "Valor Total Adjudicacion",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "50000000",
+        "0"
+      ]
+    },
+    {
+      "field": "nombre_del_adjudicador",
+      "label": "Nombre del Adjudicador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "No Adjudicado",
+        "No Adjudicado",
+        "No Adjudicado",
+        "CRISTIAN MATEO VALLEJO CARMONA",
+        "No Adjudicado"
+      ]
+    },
+    {
+      "field": "nombre_del_proveedor",
+      "label": "Nombre del Proveedor Adjudicado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "ASEUTP",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "nit_del_proveedor_adjudicado",
+      "label": "NIT del Proveedor Adjudicado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "codigo_principal_de_categoria",
+      "label": "Codigo Principal de Categoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 49,
+      "sample": [
+        "V1.81101500",
+        "V1.80111701",
+        "V1.80111701",
+        "V1.93142102",
+        "V1.81101502"
+      ]
+    },
+    {
+      "field": "estado_de_apertura_del_proceso",
+      "label": "Estado de Apertura del Proceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Cerrado",
+        "Abierto",
+        "Abierto",
+        "Cerrado",
+        "Abierto"
+      ]
+    },
+    {
+      "field": "tipo_de_contrato",
+      "label": "Tipo de Contrato",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "Obra",
+        "Prestación de servicios",
+        "Prestación de servicios",
+        "Decreto 092 de 2017",
+        "Prestación de servicios"
+      ]
+    },
+    {
+      "field": "subtipo_de_contrato",
+      "label": "Subtipo de Contrato",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido",
+        "No Definido"
+      ]
+    },
+    {
+      "field": "categorias_adicionales",
+      "label": "Categorias Adicionales",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 10,
+      "sample": [
+        "No definido",
+        "No definido",
+        "No definido",
+        "No definido",
+        "No definido"
+      ]
+    },
+    {
+      "field": "urlproceso",
+      "label": "URLProceso",
+      "type": "url",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 165,
+      "sample": [
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.4840851"
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6847937"
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.9458972"
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.7115514"
+        },
+        {
+          "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.6249621"
+        }
+      ]
+    },
+    {
+      "field": "codigo_entidad",
+      "label": "Codigo Entidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "702280165",
+        "702280165",
+        "702280165",
+        "702280165",
+        "702280165"
+      ]
+    },
+    {
+      "field": "estado_resumen",
+      "label": "Estado Resumen",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "Presentación de observaciones",
+        "Presentación de oferta",
+        "Presentación de oferta",
+        "Adjudicado",
+        "Presentación de oferta"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "codigo_principal_de_categoria",
+    "nombre_de_la_unidad_de",
+    "justificaci_n_modalidad_de",
+    "categorias_adicionales",
+    "id_adjudicacion",
+    "modalidad_de_contratacion"
+  ],
+  "suggested_measures": [
+    "ppi",
+    "precio_base",
+    "duracion",
+    "proveedores_invitados",
+    "proveedores_con_invitacion",
+    "visualizaciones_del"
+  ],
+  "suggested_temporal": "fecha_de_publicacion_del",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 848,
+  "download_count": 5
+}

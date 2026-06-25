@@ -1,0 +1,58 @@
+[
+  {
+    "snapshot_at": "2026-05-22T16:50:59.161739+00:00",
+    "view_count": 152,
+    "download_count": 20,
+    "view_increment": 0,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-27T18:27:25.038981+00:00",
+    "view_count": 191,
+    "download_count": 22,
+    "view_increment": 39,
+    "download_increment": 2
+  },
+  {
+    "snapshot_at": "2026-05-28T15:12:16.368827+00:00",
+    "view_count": 198,
+    "download_count": 23,
+    "view_increment": 7,
+    "download_increment": 1
+  },
+  {
+    "snapshot_at": "2026-05-28T19:11:32.498776+00:00",
+    "view_count": 200,
+    "download_count": 23,
+    "view_increment": 2,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-06-02T13:00:37.225043+00:00",
+    "view_count": 203,
+    "download_count": 23,
+    "view_increment": 3,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-06-04T14:29:18.231818+00:00",
+    "view_count": 204,
+    "download_count": 23,
+    "view_increment": 1,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-06-16T15:40:22.799310+00:00",
+    "view_count": 234,
+    "download_count": 23,
+    "view_increment": 30,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-06-17T16:11:21.955595+00:00",
+    "view_count": 235,
+    "download_count": 23,
+    "view_increment": 1,
+    "download_increment": 0
+  }
+]

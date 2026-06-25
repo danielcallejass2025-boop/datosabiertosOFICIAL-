@@ -1,0 +1,177 @@
+{
+  "dataset_id": "fmub-4rek",
+  "name": "Red Risaralda Emprende",
+  "description": "Miembros de la red Risaralda Emprende en el Departamento de Risaralda",
+  "category": "Ciencia, Tecnología e Innovación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 64,
+  "updated_at": "2023-12-04",
+  "publication_date": "2016-09-19",
+  "tags": [
+    "emprendimiento",
+    "risaralda"
+  ],
+  "columns": [
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Activos",
+        "Activos",
+        "Activos",
+        "Comité Técnico",
+        "Comité Técnico"
+      ]
+    },
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 38,
+      "sample": [
+        "Unisarc",
+        "Acopi- Centro Occidente",
+        "Acopi- Centro Occidente",
+        "Alcaldía de Dosquebradas",
+        "Alcaldía de Dosquebradas"
+      ]
+    },
+    {
+      "field": "contacto",
+      "label": "Contacto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 64,
+      "sample": [
+        "Elizabeth Villamil Castañeda",
+        "Hernan Hernández Galindo",
+        "Vigo Putin",
+        "Diana Marcela Ospina",
+        "Geovanny Ducuara"
+      ]
+    },
+    {
+      "field": "cargo",
+      "label": "Cargo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 43,
+      "sample": [
+        "Rectora",
+        "Director Ejecutivo",
+        "Gertor de Centro de Modelamiento y Desarrollo Empresarial",
+        "Directora Operativa/ Secretaria de Desarrollo",
+        "Secretaria de Planeación"
+      ]
+    },
+    {
+      "field": "segundo_contacto",
+      "label": "Segundo contacto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "Sandra Zapata",
+        "Alejandro Arango",
+        "Luz Elena Fernandez",
+        "Luz Elena Fernandez",
+        "Lina Villegas"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "Direccion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 28,
+      "sample": [
+        "Calle 20 No 6-30 Ofc. 305",
+        "Calle 20 No 6-30 Ofc. 305",
+        "Avenida Simon Bolivar CAM",
+        "Avenida Simon Bolivar CAM",
+        "Avenida Simon Bolivar CAM"
+      ]
+    },
+    {
+      "field": "tel_fono",
+      "label": "Teléfono",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 39,
+      "sample": [
+        "3633548",
+        "3256562",
+        "3256562",
+        "3320542 (Alejandro)",
+        "3248125"
+      ]
+    },
+    {
+      "field": "celular",
+      "label": "Celular",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 47,
+      "sample": [
+        "3137441102",
+        "3116093924",
+        "3105000602",
+        "3128513788",
+        "3176426359"
+      ]
+    },
+    {
+      "field": "mails",
+      "label": "Mails",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 56,
+      "sample": [
+        "direccionejecutiva@acopicentrooccidente.org",
+        "comunicaciones@acopicentrooccidente.org",
+        "dmospina@dosquebradas.gov.co",
+        "Geovanny.ducuara@dosquebradas.gov.co",
+        "dmospina@dosquebradas.gov.co"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "cargo",
+    "contacto",
+    "direccion",
+    "entidad",
+    "mails",
+    "tel_fono"
+  ],
+  "suggested_measures": [
+    "celular"
+  ],
+  "suggested_temporal": null,
+  "map_field": null,
+  "has_api": true,
+  "view_count": 3049,
+  "download_count": 826
+}

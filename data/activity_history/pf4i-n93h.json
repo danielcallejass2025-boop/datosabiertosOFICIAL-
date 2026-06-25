@@ -1,0 +1,107 @@
+[
+  {
+    "snapshot_at": "2026-05-15T13:15:55.432120+00:00",
+    "view_count": 1240,
+    "download_count": 300,
+    "view_increment": 0,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-20T17:03:43.296852+00:00",
+    "view_count": 1257,
+    "download_count": 303,
+    "view_increment": 17,
+    "download_increment": 3
+  },
+  {
+    "snapshot_at": "2026-05-21T13:36:00.175177+00:00",
+    "view_count": 1258,
+    "download_count": 303,
+    "view_increment": 1,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-22T14:22:03.580959+00:00",
+    "view_count": 1265,
+    "download_count": 303,
+    "view_increment": 7,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-22T18:17:47.208114+00:00",
+    "view_count": 1266,
+    "download_count": 303,
+    "view_increment": 1,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-25T19:40:15.019421+00:00",
+    "view_count": 1280,
+    "download_count": 304,
+    "view_increment": 14,
+    "download_increment": 1
+  },
+  {
+    "snapshot_at": "2026-05-26T13:07:24.738850+00:00",
+    "view_count": 1284,
+    "download_count": 304,
+    "view_increment": 4,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-26T13:18:04.461927+00:00",
+    "view_count": 1284,
+    "download_count": 305,
+    "view_increment": 0,
+    "download_increment": 1
+  },
+  {
+    "snapshot_at": "2026-05-27T16:46:07.097013+00:00",
+    "view_count": 1285,
+    "download_count": 308,
+    "view_increment": 1,
+    "download_increment": 3
+  },
+  {
+    "snapshot_at": "2026-05-28T15:12:15.551204+00:00",
+    "view_count": 1292,
+    "download_count": 308,
+    "view_increment": 7,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-05-28T18:14:15.922040+00:00",
+    "view_count": 1292,
+    "download_count": 309,
+    "view_increment": 0,
+    "download_increment": 1
+  },
+  {
+    "snapshot_at": "2026-06-01T14:34:26.875337+00:00",
+    "view_count": 1305,
+    "download_count": 310,
+    "view_increment": 13,
+    "download_increment": 1
+  },
+  {
+    "snapshot_at": "2026-06-04T14:29:17.144701+00:00",
+    "view_count": 1315,
+    "download_count": 310,
+    "view_increment": 10,
+    "download_increment": 0
+  },
+  {
+    "snapshot_at": "2026-06-16T15:40:21.626233+00:00",
+    "view_count": 1358,
+    "download_count": 322,
+    "view_increment": 43,
+    "download_increment": 12
+  },
+  {
+    "snapshot_at": "2026-06-17T16:11:20.663493+00:00",
+    "view_count": 1363,
+    "download_count": 322,
+    "view_increment": 5,
+    "download_increment": 0
+  }
+]

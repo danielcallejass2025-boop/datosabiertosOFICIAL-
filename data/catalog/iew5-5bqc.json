@@ -1,0 +1,309 @@
+{
+  "dataset_id": "iew5-5bqc",
+  "name": "Vista Cifras de Víctimas por Hechos Departamental - Risaralda",
+  "description": "Esta vista presenta la información estadística sobre las víctimas del conflicto armado interno en el departamento de Risaralda, de acuerdo con los hechos victimizantes reconocidos por la Ley de Víctimas y Restitución de Tierras.",
+  "category": "Inclusión Social y Reconciliación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 90735,
+  "updated_at": "2026-05-20",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "hechos victimizantes",
+    "victimas conflicto"
+  ],
+  "columns": [
+    {
+      "field": "fecha_corte",
+      "label": "FECHA_CORTE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "2022/01/31 00:00:00.000000000",
+        "2022/04/30 00:00:00.000000000",
+        "2022/05/31 00:00:00.000000000",
+        "2022/05/31 00:00:00.000000000",
+        "2022/01/31 00:00:00.000000000"
+      ]
+    },
+    {
+      "field": "nom_rpt",
+      "label": "NOM_RPT",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "REPORTE VICTIMAS POR HECHO, CIFRA DEPARTAMENTAL (SEXO, ETNIA, DISCAPACIDAD, CICLO_VITAL) personas: (Ocurrencia, Declaración, Ubicación, Sujetos Atención y Eventos)",
+        "REPORTE VICTIMAS POR HECHO, CIFRA DEPARTAMENTAL (SEXO, ETNIA, DISCAPACIDAD, CICLO_VITAL) personas: (Ocurrencia, Declaración, Ubicación, Sujetos Atención y Eventos)",
+        "REPORTE VICTIMAS POR HECHO, CIFRA DEPARTAMENTAL (SEXO, ETNIA, DISCAPACIDAD, CICLO_VITAL) personas: (Ocurrencia, Declaración, Ubicación, Sujetos Atención y Eventos)",
+        "REPORTE VICTIMAS POR HECHO, CIFRA DEPARTAMENTAL (SEXO, ETNIA, DISCAPACIDAD, CICLO_VITAL) personas: (Ocurrencia, Declaración, Ubicación, Sujetos Atención y Eventos)",
+        "REPORTE VICTIMAS POR HECHO, CIFRA DEPARTAMENTAL (SEXO, ETNIA, DISCAPACIDAD, CICLO_VITAL) personas: (Ocurrencia, Declaración, Ubicación, Sujetos Atención y Eventos)"
+      ]
+    },
+    {
+      "field": "cod_pais",
+      "label": "COD_PAIS",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "48",
+        "48",
+        "48",
+        "48",
+        "48"
+      ]
+    },
+    {
+      "field": "pais",
+      "label": "PAIS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "COLOMBIA",
+        "COLOMBIA",
+        "COLOMBIA",
+        "COLOMBIA",
+        "COLOMBIA"
+      ]
+    },
+    {
+      "field": "cod_estado_depto",
+      "label": "COD_ESTADO_DEPTO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "estado_depto",
+      "label": "ESTADO_DEPTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "param_hecho",
+      "label": "PARAM_HECHO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "6",
+        "2",
+        "6",
+        "13",
+        "15"
+      ]
+    },
+    {
+      "field": "hecho",
+      "label": "HECHO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "Homicidio",
+        "Amenaza",
+        "Homicidio",
+        "Lesiones Personales Fisicas",
+        "Confinamiento"
+      ]
+    },
+    {
+      "field": "sexo",
+      "label": "SEXO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Hombre",
+        "Hombre",
+        "Mujer",
+        "Hombre",
+        "Hombre"
+      ]
+    },
+    {
+      "field": "etnia",
+      "label": "ETNIA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "Indigena",
+        "Indigena (Acreditado RA)",
+        "Negro(a) o Afrocolombiano(a)",
+        "Ninguna",
+        "Indigena (Acreditado RA)"
+      ]
+    },
+    {
+      "field": "discapacidad",
+      "label": "DISCAPACIDAD",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "Fisica",
+        "Auditiva",
+        "Por Establecer",
+        "Fisica",
+        "Ninguna"
+      ]
+    },
+    {
+      "field": "ciclo_vital",
+      "label": "CICLO_VITAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "entre 29 y 60",
+        "entre 61 y 100",
+        "entre 29 y 60",
+        "entre 29 y 60",
+        "entre 6 y 11"
+      ]
+    },
+    {
+      "field": "per_ocu",
+      "label": "PER_OCU",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "2",
+        "1",
+        "4",
+        "8",
+        "2"
+      ]
+    },
+    {
+      "field": "per_decla",
+      "label": "PER_DECLA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 53,
+      "sample": [
+        "1",
+        "1",
+        "6",
+        "24",
+        "2"
+      ]
+    },
+    {
+      "field": "per_ubic",
+      "label": "PER_UBIC",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 49,
+      "sample": [
+        "1",
+        "1",
+        "5",
+        "34",
+        "1"
+      ]
+    },
+    {
+      "field": "per_sa",
+      "label": "PER_SA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "1",
+        "1",
+        "5",
+        "33",
+        "1"
+      ]
+    },
+    {
+      "field": "eventos",
+      "label": "EVENTOS",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "2",
+        "1",
+        "5",
+        "8",
+        "2"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "hecho",
+    "ciclo_vital",
+    "discapacidad",
+    "etnia",
+    "sexo"
+  ],
+  "suggested_measures": [
+    "param_hecho",
+    "per_ocu",
+    "per_decla",
+    "per_ubic",
+    "per_sa",
+    "eventos"
+  ],
+  "suggested_temporal": "fecha_corte",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 503,
+  "download_count": 12
+}

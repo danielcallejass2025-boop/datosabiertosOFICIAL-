@@ -1,0 +1,226 @@
+{
+  "dataset_id": "qnhy-zizv",
+  "name": "Establecimientos Educativos Oficiales",
+  "description": "Este conjunto de datos contiene información de todos los establecimientos educativos oficiales del Departamento de Risaralda,",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 70,
+  "updated_at": "2025-08-27",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "establecimiento educativo",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "mpio",
+      "label": "mpio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 12,
+      "sample": [
+        "PUEBLO RICO",
+        "BEL√âN DE UMBR√çA",
+        "QUINCH√çA",
+        "SANTA ROSA DE CABAL",
+        "LA CELIA"
+      ]
+    },
+    {
+      "field": "dane",
+      "label": "dane",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 70,
+      "sample": [
+        "266572001407",
+        "266088000528",
+        "266594001109",
+        "266682000457",
+        "266383000050"
+      ]
+    },
+    {
+      "field": "tipo",
+      "label": "tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "INSTITUCION EDUCATIVA",
+        "INSTITUCION EDUCATIVA",
+        "INSTITUCION EDUCATIVA",
+        "INSTITUCION EDUCATIVA",
+        "INSTITUCION EDUCATIVA"
+      ]
+    },
+    {
+      "field": "nombre",
+      "label": "nombre",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 70,
+      "sample": [
+        "IE DACHI DADA KERA",
+        "IE COLEGIO TECNICO AGROPECUARIO TAPARCAL",
+        "IE AGROPECUARIO NARANJAL",
+        "IE INSTITUTO AGROPECUARIO VERACRUZ",
+        "IE PATIO BONITO"
+      ]
+    },
+    {
+      "field": "grados",
+      "label": "grados",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "0 1 2 3 4 5 6 7 8 9 10 11 21 22 23 24",
+        "0 1 2 3 4 5 6 7 8 9 10 11 21 22 23 24 25 26",
+        "0 1 2 3 4 5 6 7 8 9 10 11 21 22 23 24 25 26",
+        "0 1 2 3 4 5 6 7 8 9 10 11 21 22 23 24 25 26 99",
+        "0 1 2 3 4 5 6 7 8 9 10 11 21 22 23 24 25 26"
+      ]
+    },
+    {
+      "field": "zona",
+      "label": "zona",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "RURAL",
+        "RURAL",
+        "RURAL",
+        "RURAL URBANA",
+        "RURAL"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "direccion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 58,
+      "sample": [
+        "VDA KEMBERDE",
+        "CGTO TAPARCAL",
+        "CGTO NARANJAL",
+        "KM 1 VIA A PEREIRA",
+        "VDA PATIO BONITO"
+      ]
+    },
+    {
+      "field": "rector",
+      "label": "rector",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 59,
+      "sample": [
+        "ANGELA MARIA MAYA MAYA",
+        "LUZ FANNY RODRIGUEZ RESTREPO",
+        "FULBIO GAVIRIA LOAIZA",
+        "MARTHA IFIGENIA MARIA JOSE RIVEROS TABARES",
+        "GERMAN JIMENEZ GARCIA"
+      ]
+    },
+    {
+      "field": "telefono",
+      "label": "telefono",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 58,
+      "sample": [
+        "(6)3523735 - 314 8644621 - 3118953417",
+        "(6)3563735 - (6)3563209",
+        "(6)3649774",
+        "3671824",
+        "(6)3685190"
+      ]
+    },
+    {
+      "field": "email",
+      "label": "email",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 58,
+      "sample": [
+        "grie.dachidadakera@risaralda.gov.co",
+        "grie.taparcal@risaralda.gov.co",
+        "grie.naranjal@risaralda.gov.co",
+        "grie.veracruz@risaralda.gov.co",
+        "grie.patio.bonito@risaralda.gov.co"
+      ]
+    },
+    {
+      "field": "jornadas",
+      "label": "JORNADAS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "MA√ëANA COMPLETA √öNICA FIN DE SEMANA",
+        "MA√ëANA COMPLETA √öNICA NOCTURNA FIN DE SEMANA",
+        "MA√ëANA COMPLETA √öNICA NOCTURNA FIN DE SEMANA",
+        "MA√ëANA √öNICA NOCTURNA TARDE FIN DE SEMANA",
+        "MA√ëANA COMPLETA √öNICA NOCTURNA FIN DE SEMANA"
+      ]
+    },
+    {
+      "field": "georeferenciacion",
+      "label": "GEOREFERENCIACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 58,
+      "sample": [
+        "(5.3531604  -76.1317372)",
+        "(5.164724  -75.8624493)",
+        "(5.326591  -75.7821979)",
+        "(4.8667242  -75.6292786)",
+        "(4.9933007  -75.9835117)"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "mpio",
+    "direccion",
+    "email",
+    "georeferenciacion",
+    "nombre",
+    "rector",
+    "telefono"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "mpio",
+  "has_api": true,
+  "view_count": 11305,
+  "download_count": 1569
+}

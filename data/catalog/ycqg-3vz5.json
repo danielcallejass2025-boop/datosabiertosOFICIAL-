@@ -1,0 +1,514 @@
+{
+  "dataset_id": "ycqg-3vz5",
+  "name": "VISTA DESAPARECIDOS EN EL DEPARTAMENTO DE RISARALDA",
+  "description": "Este conjunto de datos presenta información sobre las personas desaparecidas dentro del departamento de Risaralda, según los registros del Instituto Nacional de Medicina Legal y Ciencias Forenses.",
+  "category": "Justicia y Derecho",
+  "attribution": "Instituto Nacional de Medicina Legal y Ciencias Forenses, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 6026,
+  "updated_at": "2026-05-05",
+  "publication_date": "2025-10-26",
+  "tags": [
+    "medicina legal",
+    "desaparecidos",
+    "instituto nacional de medicina legal y ciencias forenses"
+  ],
+  "columns": [
+    {
+      "field": "id",
+      "label": "ID",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "1104",
+        "2556",
+        "2895",
+        "2981",
+        "3995"
+      ]
+    },
+    {
+      "field": "entidad_que_realiza_el_registro_de_la_desaparicion",
+      "label": "Entidad que realiza el registro de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+        "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+        "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+        "Instituto Nacional de Medicina Legal y Ciencias Forenses",
+        "Instituto Nacional de Medicina Legal y Ciencias Forenses"
+      ]
+    },
+    {
+      "field": "estado_de_la_desaparicion",
+      "label": "Estado de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Aparecio muerto",
+        "Desaparecido",
+        "Desaparecido",
+        "Desaparecido",
+        "Aparecio vivo"
+      ]
+    },
+    {
+      "field": "clasificacion_de_la_desaparicion",
+      "label": "Clasificación de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Sin información",
+        "Sin información",
+        "Sin información",
+        "Sin información",
+        "Sin información"
+      ]
+    },
+    {
+      "field": "sexo_del_desaparecido",
+      "label": "Sexo del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Hombre",
+        "Hombre",
+        "Hombre",
+        "Mujer",
+        "Hombre"
+      ]
+    },
+    {
+      "field": "grupo_mayor_y_menor_de_edad_del_desaparecido",
+      "label": "Grupo mayor y menor de edad del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "b) Mayores de Edad (>18 años)",
+        "b) Mayores de Edad (>18 años)",
+        "b) Mayores de Edad (>18 años)",
+        "b) Mayores de Edad (>18 años)",
+        "b) Mayores de Edad (>18 años)"
+      ]
+    },
+    {
+      "field": "grupo_de_edad_quinquenal_del_desaparecido",
+      "label": "Grupo de edad quinquenal del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 17,
+      "sample": [
+        "(50 a 54)",
+        "(60 a 64)",
+        "(40 a 44)",
+        "(25 a 29)",
+        "(45 a 49)"
+      ]
+    },
+    {
+      "field": "grupo_de_edad_judicial_del_desaparecido",
+      "label": "Grupo de edad judicial del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 17,
+      "sample": [
+        "(50 a 54)",
+        "(60 a 64)",
+        "(40 a 44)",
+        "(29 a 34)",
+        "(45 a 49)"
+      ]
+    },
+    {
+      "field": "ciclo_vital_del_desaparecido",
+      "label": "Ciclo vital del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "(29 a 59) Adultez",
+        "(Más de 60) Adulto Mayor",
+        "(29 a 59) Adultez",
+        "(29 a 59) Adultez",
+        "(29 a 59) Adultez"
+      ]
+    },
+    {
+      "field": "estado_civil_del_desaparecido",
+      "label": "Estado civil del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "Unión libre",
+        "Casado(a)",
+        "Unión libre",
+        "Soltero(a)",
+        "Soltero(a)"
+      ]
+    },
+    {
+      "field": "escolaridad_del_desaparecido",
+      "label": "Escolaridad del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "Educación básica primaria",
+        "Sin información",
+        "Educación básica secundaria o secundaria baja",
+        "Educación básica primaria",
+        "Educación básica primaria"
+      ]
+    },
+    {
+      "field": "identidad_de_genero_del_desaparecido",
+      "label": "Identidad de género del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa"
+      ]
+    },
+    {
+      "field": "orientacion_sexual_del_desaparecido",
+      "label": "Orientación sexual del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa"
+      ]
+    },
+    {
+      "field": "transgenero",
+      "label": "Transgénero",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa",
+        "No Sabe / No Informa"
+      ]
+    },
+    {
+      "field": "pueblo_indigena_del_desaparecido",
+      "label": "Pueblo indígena del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "No aplica",
+        "No aplica",
+        "No aplica",
+        "No aplica",
+        "No aplica"
+      ]
+    },
+    {
+      "field": "pertenencia_etnica_del_desaparecido",
+      "label": "Pertenencia étnica del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Sin Pertenencia Étnica",
+        "Sin Pertenencia Étnica",
+        "Sin Pertenencia Étnica",
+        "Sin Pertenencia Étnica",
+        "Sin Pertenencia Étnica"
+      ]
+    },
+    {
+      "field": "pertenencia_grupal",
+      "label": "Pertenencia grupal del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 10,
+      "sample": [
+        "Ninguno",
+        "Ninguno",
+        "Ninguno",
+        "Ninguno",
+        "Ninguno"
+      ]
+    },
+    {
+      "field": "pais_de_nacimiento_del_desaparecido",
+      "label": "País de nacimiento del desaparecido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Colombia",
+        "Sin Información",
+        "Sin Información",
+        "Colombia",
+        "Sin Información"
+      ]
+    },
+    {
+      "field": "fecha_de_la_desaparicion",
+      "label": "Fecha de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 181,
+      "sample": [
+        "2007-04-24T00:00:00.000",
+        "2006-09-05T00:00:00.000",
+        "2007-11-12T00:00:00.000",
+        "2007-05-12T00:00:00.000",
+        "2008-03-22T00:00:00.000"
+      ]
+    },
+    {
+      "field": "a_o_de_la_desaparicion",
+      "label": "Año de la desaparición",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 27,
+      "sample": [
+        "2007",
+        "2006",
+        "2007",
+        "2007",
+        "2008"
+      ]
+    },
+    {
+      "field": "mes_de_la_desaparicion",
+      "label": "Mes de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "abril",
+        "septiembre",
+        "noviembre",
+        "mayo",
+        "marzo"
+      ]
+    },
+    {
+      "field": "dia_de_la_desaparicion",
+      "label": "Día de la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "martes",
+        "martes",
+        "lunes",
+        "sábado",
+        "sábado"
+      ]
+    },
+    {
+      "field": "pais_donde_ocurre_la_desaparicion",
+      "label": "País donde ocurre la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Colombia",
+        "Colombia",
+        "Colombia",
+        "Colombia",
+        "Colombia"
+      ]
+    },
+    {
+      "field": "codigo_dane_departamento",
+      "label": "Codigo Dane Departamento",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "departamento_donde_ocurre_la_desaparicion_dane",
+      "label": "Departamento donde ocurre la desaparición DANE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "codigo_dane_municipio",
+      "label": "Codigo Dane Municipio",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "66001",
+        "66001",
+        "66001",
+        "66001",
+        "66001"
+      ]
+    },
+    {
+      "field": "municipio_donde_ocurre_la_desaparicion_dane",
+      "label": "Municipio donde ocurre la desaparición DANE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "zona_donde_ocurre_la_desaparicion",
+      "label": "Zona donde ocurre la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Cabecera municipal",
+        "Sin información",
+        "Cabecera municipal",
+        "Cabecera municipal",
+        "Cabecera municipal"
+      ]
+    },
+    {
+      "field": "contexto",
+      "label": "Contexto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Desaparición",
+        "Desaparición",
+        "Desaparición",
+        "Desaparición",
+        "Desaparición"
+      ]
+    },
+    {
+      "field": "localidad_donde_ocurre_la_desaparicion",
+      "label": "Localidad donde ocurre la desaparición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Sin Información",
+        "Sin Información",
+        "Sin Información",
+        "Sin Información",
+        "Sin Información"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "grupo_de_edad_judicial_del_desaparecido",
+    "grupo_de_edad_quinquenal_del_desaparecido",
+    "municipio_donde_ocurre_la_desaparicion_dane",
+    "mes_de_la_desaparicion",
+    "pertenencia_grupal",
+    "escolaridad_del_desaparecido"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": "fecha_de_la_desaparicion",
+  "map_field": "municipio_donde_ocurre_la_desaparicion_dane",
+  "has_api": true,
+  "view_count": 403,
+  "download_count": 21
+}

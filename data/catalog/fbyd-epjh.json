@@ -1,0 +1,97 @@
+{
+  "dataset_id": "fbyd-epjh",
+  "name": "Matricula con discapacidad Departamento de Risaralda",
+  "description": "Corresponde al número de estudiantes matriculados en los niveles educativos del sistema de educación formal oficial, con alguna discapacidad.",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 994,
+  "updated_at": "2025-08-31",
+  "publication_date": "2022-10-11",
+  "tags": [
+    "estudiantes matriculados",
+    "discapacidad",
+    "departamento de risaralda",
+    "matriculados",
+    "educación",
+    "educación preescolar básica y media"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "APÍA",
+        "BALBOA",
+        "BELÉN DE UMBRÍA",
+        "GUÁTICA",
+        "LA CELIA"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "variable",
+      "label": "Variable",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 11,
+      "sample": [
+        "MATRÍCULA CON DISCAPACIDAD - INTELECTUAL",
+        "MATRÍCULA CON DISCAPACIDAD - INTELECTUAL",
+        "MATRÍCULA CON DISCAPACIDAD - INTELECTUAL",
+        "MATRÍCULA CON DISCAPACIDAD - INTELECTUAL",
+        "MATRÍCULA CON DISCAPACIDAD - INTELECTUAL"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 71,
+      "sample": [
+        "63",
+        "21",
+        "104",
+        "58",
+        "55"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "variable"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 632,
+  "download_count": 136
+}

@@ -1,0 +1,158 @@
+{
+  "dataset_id": "36ee-rzu2",
+  "name": "Vista reporte de violencia intrafamiliar - Risaralda",
+  "description": "Esta vista contiene la información reportada por la Policía Nacional sobre casos de violencia intrafamiliar en el departamento de Risaralda.",
+  "category": "Seguridad y Defensa",
+  "attribution": "Dirección General de la Policía Nacional - DIPON, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 19851,
+  "updated_at": "2026-04-20",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "violencia intrafamiliar",
+    "seguridad ciudadana"
+  ],
+  "columns": [
+    {
+      "field": "departamento",
+      "label": "DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "Santa Rosa de Cabal",
+        "La Virginia",
+        "Pereira (CT)",
+        "Dosquebradas",
+        "Dosquebradas"
+      ]
+    },
+    {
+      "field": "codigo_dane",
+      "label": "CODIGO DANE",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "66682000",
+        "66400000",
+        "66001000",
+        "66170000",
+        "66170000"
+      ]
+    },
+    {
+      "field": "armas_medios",
+      "label": "ARMAS MEDIOS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "SIN EMPLEO DE ARMAS",
+        "SIN EMPLEO DE ARMAS",
+        "SIN EMPLEO DE ARMAS",
+        "SIN EMPLEO DE ARMAS",
+        "SIN EMPLEO DE ARMAS"
+      ]
+    },
+    {
+      "field": "fecha_hecho",
+      "label": "FECHA HECHO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 99,
+      "sample": [
+        "17/03/2026",
+        "23/03/2026",
+        "26/03/2026",
+        "11/03/2026",
+        "16/03/2026"
+      ]
+    },
+    {
+      "field": "genero",
+      "label": "GENERO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "MASCULINO",
+        "FEMENINO",
+        "MASCULINO",
+        "FEMENINO",
+        "MASCULINO"
+      ]
+    },
+    {
+      "field": "grupo_etario",
+      "label": "GRUPO ETARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "MENORES",
+        "ADOLESCENTES",
+        "ADULTOS",
+        "ADULTOS",
+        "ADULTOS"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "CANTIDAD",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "grupo_etario",
+    "genero"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "fecha_hecho",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 584,
+  "download_count": 18
+}

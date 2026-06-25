@@ -1,0 +1,240 @@
+{
+  "dataset_id": "bvpy-6cm7",
+  "name": "Entidades de salud en el Departamento de Risaralda",
+  "description": "Información Básica de, Entidad Social de Estado - ESE (IPS) y Entidades Promotoras de Plan de Beneficio - EAPB (EPS) en el Departamento de Risaralda",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 1815,
+  "updated_at": "2026-05-20",
+  "publication_date": "2026-05-20",
+  "tags": [
+    "ese",
+    "hospital",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "dpto",
+      "label": "dpto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "mpio",
+      "label": "mpio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 10,
+      "sample": [
+        "APÍA",
+        "APÍA",
+        "APÍA",
+        "APÍA",
+        "BALBOA"
+      ]
+    },
+    {
+      "field": "prestador",
+      "label": "prestador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 173,
+      "sample": [
+        "MANOLO EDUARDO GUZMAN LORA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "BRYAN ARCILA MARIN",
+        "ESE HOSPITAL CRISTO REY"
+      ]
+    },
+    {
+      "field": "codigo",
+      "label": "codigo",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 178,
+      "sample": [
+        "6604501532",
+        "6604500806",
+        "6604500806",
+        "6604503444",
+        "6607500752"
+      ]
+    },
+    {
+      "field": "numero_sede",
+      "label": "numero_sede",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "05",
+        "01",
+        "02",
+        "01",
+        "01"
+      ]
+    },
+    {
+      "field": "nombre_sede",
+      "label": "nombre_sede",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 194,
+      "sample": [
+        "MANOLO EDUARDO GUZMAN LORA",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL APIA",
+        "BRYAN ARCILA MARIN",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL CRISTO REY"
+      ]
+    },
+    {
+      "field": "gerente",
+      "label": "gerente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 52,
+      "sample": [
+        "NR",
+        "JHOANA PAOLA POSADA MOLINA",
+        "JHOANA PAOLA POSADA MOLINA",
+        "NR",
+        "JORGE HERNÁN VÉLEZ PATIÑO"
+      ]
+    },
+    {
+      "field": "zona",
+      "label": "zona",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "URBANA",
+        "URBANA",
+        "URBANA",
+        "URBANA",
+        "URBANA"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "direccion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 187,
+      "sample": [
+        "Carrera 9 No. 8 - 30, Parque Principal",
+        "CRA 7 # 7-13",
+        "CALLE 9 # 6-57",
+        "Carrera 9 No. 8 - 30, Parque Principal",
+        "CARRERA 9 # 8-17"
+      ]
+    },
+    {
+      "field": "barrio",
+      "label": "barrio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 82,
+      "sample": [
+        "NR",
+        "NR",
+        "NR",
+        "Centro",
+        "BALBOA"
+      ]
+    },
+    {
+      "field": "telefono",
+      "label": "telefono",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 177,
+      "sample": [
+        "3609800 - 3206420405",
+        "3113440194",
+        "3122863340",
+        "6063609800",
+        "3194031936"
+      ]
+    },
+    {
+      "field": "email",
+      "label": "email",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 170,
+      "sample": [
+        "sonreirapia2014@gmail.com",
+        "esehsvp@hospitalapia.gov.co",
+        "esehsvp@hospitalapia.gov.co",
+        "sonreirapia2014@gmail.com",
+        "mcoordinador@esehospitalcristorey.gov.co"
+      ]
+    },
+    {
+      "field": "sedeppal",
+      "label": "sedeppal",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "NO",
+        "SI",
+        "NO",
+        "SI",
+        "SI"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "gerente",
+    "mpio",
+    "sedeppal",
+    "zona"
+  ],
+  "suggested_measures": [
+    "numero_sede"
+  ],
+  "suggested_temporal": null,
+  "map_field": "mpio",
+  "has_api": true,
+  "view_count": 6847,
+  "download_count": 5869
+}

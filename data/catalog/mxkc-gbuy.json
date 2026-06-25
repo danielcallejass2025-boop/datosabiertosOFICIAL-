@@ -1,0 +1,160 @@
+{
+  "dataset_id": "mxkc-gbuy",
+  "name": "Desarrollo Económico en el departamento de Risaralda",
+  "description": "Este conjunto de datos reúne información relevante sobre los actores institucionales y empresariales que impulsan el desarrollo económico en el departamento de Risaralda",
+  "category": "Comercio, Industria y Turismo",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 2339,
+  "updated_at": "2025-09-28",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "comercio",
+    "empresas",
+    "desarrollo economico"
+  ],
+  "columns": [
+    {
+      "field": "razon_social",
+      "label": "Razon Social",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 165,
+      "sample": [
+        "JUAN PABLO MONTOYA ROLDAN",
+        "LINA MARCELA ZAPATA ESCOBAR",
+        "MARIA MELBA GIRALDO ARIAS",
+        "LAURA VIVIANA HERRERA MONTOYA",
+        "CATHERINE  VALENCIA HERRERA"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 7,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "tipo_rnt",
+      "label": "Tipo Rnt",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "INMUEBLE",
+        "INMUEBLE",
+        "INMUEBLE",
+        "INMUEBLE",
+        "INMUEBLE"
+      ]
+    },
+    {
+      "field": "descripcion_categoria",
+      "label": "Descripcion Categoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "VIVIENDAS TURÍSTICAS",
+        "VIVIENDAS TURÍSTICAS",
+        "VIVIENDAS TURÍSTICAS",
+        "VIVIENDAS TURÍSTICAS",
+        "VIVIENDAS TURÍSTICAS"
+      ]
+    },
+    {
+      "field": "subcategoria",
+      "label": "Subcategoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "APARTAMENTO TURÍSTICO",
+        "APARTAMENTO TURÍSTICO",
+        "CASA TURÍSTICA",
+        "CASA TURÍSTICA",
+        "FINCA TURISTICA (ALOJAMIENTO RURAL)"
+      ]
+    },
+    {
+      "field": "estado_rnt",
+      "label": "Estado Rnt",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO"
+      ]
+    },
+    {
+      "field": "correo_electronico",
+      "label": "Correo Electronico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 164,
+      "sample": [
+        "montoyaroldanjuanpablo@gmail.com",
+        "monalinaz@gmail.com",
+        "leonardoescobar210@hotmail.com",
+        "laura_herrera_0511@hotmail.com",
+        "ktvalencia8@hotmail.com"
+      ]
+    },
+    {
+      "field": "direccion_notificacion",
+      "label": "Direccion Notificacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 164,
+      "sample": [
+        "CR 31   84   20 TO 3 AP 336 CONJ R",
+        "BRR JARDIN 1 MZ 51 CA 7",
+        "MZ  8 CA 33 Barrio Campestre A",
+        "CALLE 17 NRO 5-54 CENTRO",
+        "SEC COMBIA BAJA CONDOMINIO LAS  VIOLETAS CA 8"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "subcategoria",
+    "descripcion_categoria",
+    "municipio",
+    "tipo_rnt"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 1117,
+  "download_count": 4047
+}

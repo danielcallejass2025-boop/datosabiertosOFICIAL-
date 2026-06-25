@@ -1,0 +1,147 @@
+{
+  "dataset_id": "m8rc-9fba",
+  "name": "Empresas aplicadoras de plaguicidas de Risaralda",
+  "description": "Listado de empresas registradas en el departamento de Risaralda que prestan servicios de fumigación y control de plagas. Incluye información sobre municipio, servicios ofrecidos, tipos de plagas que atienden, métodos utilizados, sectores atendidos, correo electronico",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 50,
+  "updated_at": "2025-09-26",
+  "publication_date": "2025-09-26",
+  "tags": [
+    "entidades aplicadores de plaguicidas",
+    "plaguicidas",
+    "salud pública"
+  ],
+  "columns": [
+    {
+      "field": "nombre_de_la_empresa",
+      "label": "nombre_de_la_empresa",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 50,
+      "sample": [
+        "GLOBAL FUMIGACIONES",
+        "FUMIGACIONES DEL EJE CAFETERO",
+        "ABBA FUMIGACIONES",
+        "FUMISERV JS.",
+        "FUMIGACIONES G L"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Dosquebradas"
+      ]
+    },
+    {
+      "field": "servicios_ofrecidos",
+      "label": "Servicios_Ofrecidos",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 28,
+      "sample": [
+        "control de plagas- desinfeccion de ambientes y superficies",
+        "Manejo integrado de plagas- desinfeccion",
+        "Manejo integrado de plagas",
+        "Manejo integrado de plagas- higiene ambiental- gasificacion",
+        "Manejo integrado de plagas- mantenimiento zonas verdes"
+      ]
+    },
+    {
+      "field": "tipos_de_plagas",
+      "label": "Tipos_de_Plagas",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 32,
+      "sample": [
+        "Moscas- cucarachas- termitas- roedores- murcielagos",
+        "Moscas- cucarachas- termitas- roedores- murcielagos- garrapatas- abejas- hormigas",
+        "Cucarachas- mosquitos- hormigas- roedores- termitas",
+        "voladores- rastreros- roedores- murcielagos-ofidios-",
+        "Termitas- pulgones- escarabajos"
+      ]
+    },
+    {
+      "field": "metodos",
+      "label": "Metodos",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 10,
+      "sample": [
+        "físicos- mecánicos- biológicos- culturales y químicos",
+        "físicos- mecánicos- biológicos- culturales y químicos",
+        "fisicos- mecanicos- biologicos",
+        "ecologicos",
+        "fisicos- aspersion- nebulizadora- quimicos"
+      ]
+    },
+    {
+      "field": "sector_atendido",
+      "label": "Sector_Atendido",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "residencial- comercial- industrial",
+        "residencial- comercial- industrial",
+        "residencial- comercial- industrial",
+        "residencial- comercial- industrial",
+        "residencial- comercial- industrial"
+      ]
+    },
+    {
+      "field": "correo",
+      "label": "correo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 50,
+      "sample": [
+        "jhonagudelo74@hotmail.com",
+        "fumiejecafetero@gmail.com",
+        "deibybaner1@hotmail.com",
+        "fumiservjs@gmail.com",
+        "fumigacionesgl@hotmail.com"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "correo",
+    "nombre_de_la_empresa",
+    "servicios_ofrecidos",
+    "tipos_de_plagas",
+    "sector_atendido",
+    "metodos"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 1470,
+  "download_count": 265
+}

@@ -1,0 +1,208 @@
+{
+  "dataset_id": "x62z-xik8",
+  "name": "Establecimientos farmacéuticos de Risaralda",
+  "description": "Establecimientos farmacéuticos del departamento de Risaralda",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 1009,
+  "updated_at": "2026-05-20",
+  "publication_date": "2026-05-20",
+  "tags": [
+    "establecimientos farmaceuticos",
+    "secretaria de salud",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "nombre_del_establecimiento",
+      "label": "nombre_del_establecimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 199,
+      "sample": [
+        "ADDA´S DROGUERIAS S.A.S",
+        "ADDAS DROGUERIAS",
+        "AGENCIA CLINICA LOS ROSALES PISO 1",
+        "AGENCIA DISCOLMETS PEREIRA",
+        "ALIVIO Y SEDACION S.A.S"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "direccion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "CR 9 8-21 PAR PRINCIPAL",
+        "CALLE 7 # 6-26 BARRIO CENTRO PISO 1",
+        "CARRERA 9 CON CALLE 25 ESQUINA TORRE C PISO 1",
+        "AV 30 DE AGOSTO No. 46 - 75",
+        "CARRERA 9 # 25-25 CONSULTORIO 519 TORRE A CLINICA LOS ROSALES"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 12,
+      "sample": [
+        "APIA",
+        "SANTUARIO",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "barrio",
+      "label": "barrio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 87,
+      "sample": [
+        "CENTRO",
+        "MILAN",
+        "CENTRO",
+        "CENTRO",
+        "OLIMPICA"
+      ]
+    },
+    {
+      "field": "subcategoria",
+      "label": "Subcategoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "Droguería",
+        "Droguería",
+        "Droguería",
+        "Depósito de drogas",
+        "Establecimientos que se encarguen de la distribución, venta de materias primas de control especial o sustancias sometidas a fiscalización, medicamentos que las contengan y las de monopolio del estado de uso humano y veterinario (clínica veterinaria, IPS, ambulancias, distribuidores veterinarios)"
+      ]
+    },
+    {
+      "field": "representante_legal",
+      "label": "representante_legal",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 137,
+      "sample": [
+        "ELIDES DAZA GUERRA",
+        "ELIDES DAZA GUERRA",
+        "FRANKLIN GARCIA GONZALES",
+        "ADDY FERNANDO CORTES CUBILLOS",
+        "GUILLERMO LEON GIRALDO ISAZA"
+      ]
+    },
+    {
+      "field": "telefono",
+      "label": "telefono",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 189,
+      "sample": [
+        "3116242641",
+        "3116242641",
+        "6063248386",
+        "3187848255",
+        "3486282"
+      ]
+    },
+    {
+      "field": "email",
+      "label": "email",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 179,
+      "sample": [
+        "addasdroguerias@gmail.com",
+        "addasdroguerias@gmail.com",
+        "info@radiologos.co",
+        "direcciontecnicapereira@gmail.com",
+        "alivioysedacion@gmail.com"
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "nit",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 133,
+      "sample": [
+        "9019081850",
+        "9019081850",
+        "8914093908",
+        "8280024235",
+        "901190836-2"
+      ]
+    },
+    {
+      "field": "servicios_adicionales_inyectologia",
+      "label": "servicios_adicionales_inyectologia",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "NO",
+        "SI",
+        "NO",
+        "NO",
+        "NO"
+      ]
+    },
+    {
+      "field": "servicios_adicionales_medicamentos_de_control",
+      "label": "servicios_adicionales_medicamentos_de_control",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "NO",
+        "NO",
+        "NO",
+        "NO",
+        "SI"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "subcategoria",
+    "servicios_adicionales_inyectologia",
+    "servicios_adicionales_medicamentos_de_control"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 9311,
+  "download_count": 4212
+}

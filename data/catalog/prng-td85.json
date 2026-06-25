@@ -1,0 +1,177 @@
+{
+  "dataset_id": "prng-td85",
+  "name": "Proyectos apoyados por las fuentes de financiación cultural en el departamento de Risaralda",
+  "description": "Este conjunto de datos presenta la información de los proyectos culturales que han sido apoyados y financiados a través de las diferentes fuentes de financiación disponibles en el departamento de Risaralda.",
+  "category": "Cultura",
+  "attribution": "Ministerio de las Culturas, las Artes y los Saberes - MinCultura, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 205,
+  "updated_at": "2025-09-12",
+  "publication_date": "2025-09-24",
+  "tags": [
+    "financiación cultural",
+    "cultura",
+    "proyectos culturales",
+    "risaralda"
+  ],
+  "columns": [
+    {
+      "field": "fuente",
+      "label": "fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Ley de Espectáculos Públicos",
+        "Ley de Espectáculos Públicos",
+        "Ley de Espectáculos Públicos",
+        "Ley de Espectáculos Públicos",
+        "Ley de Espectáculos Públicos"
+      ]
+    },
+    {
+      "field": "divipola",
+      "label": "divipola",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "66170",
+        "66170",
+        "66001",
+        "66001",
+        "66001"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "Dosquebradas",
+        "Dosquebradas",
+        "Pereira",
+        "Pereira",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "valor",
+      "label": "valor",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 115,
+      "sample": [
+        "3360000.0",
+        "4840000.0",
+        "191736424.0",
+        "19622400.0",
+        "5848400.0"
+      ]
+    },
+    {
+      "field": "nombre_del_proyecto",
+      "label": "nombre_del_proyecto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 168,
+      "sample": [
+        "adecuacion sala Alcaravan Teatro",
+        "adecuacion sala Alcaravan Teatro",
+        "Suministro e instalación de aparatos sanitarios, cubiertas, pisos y acabados y APUS.",
+        "Suministro e instalación de aparatos sanitarios, cubiertas, pisos y acabados y APUS.",
+        "Suministro e instalación de griferia, divisiones de baños, Gyplac, fluxometro, piso pared porcelanato y piso madera laminada."
+      ]
+    },
+    {
+      "field": "categoria",
+      "label": "categoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "Línea de infraestructura",
+        "Línea de infraestructura",
+        "Línea de infraestructura",
+        "Línea de infraestructura",
+        "Línea de infraestructura"
+      ]
+    },
+    {
+      "field": "subcategoria",
+      "label": "subcategoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Dotación|Mejoramiento y/o adecuación",
+        "Dotación|Mejoramiento y/o adecuación",
+        "Mejoramiento y/o adecuación",
+        "Mejoramiento y/o adecuación",
+        "Mejoramiento y/o adecuación"
+      ]
+    },
+    {
+      "field": "fecha_corte",
+      "label": "fecha_corte",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "2025-08-28T00:00:00.000",
+        "2025-08-28T00:00:00.000",
+        "2025-08-28T00:00:00.000",
+        "2025-08-28T00:00:00.000",
+        "2025-08-28T00:00:00.000"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "categoria",
+    "municipio",
+    "subcategoria",
+    "fuente"
+  ],
+  "suggested_measures": [
+    "valor"
+  ],
+  "suggested_temporal": "fecha_corte",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 354,
+  "download_count": 13
+}

@@ -1,0 +1,127 @@
+{
+  "dataset_id": "fviu-2kd9",
+  "name": "Índice Parasitario Anual (IPA) – Departamento de Risaralda",
+  "description": "Este conjunto de datos presenta los resultados del Índice Parasitario Anual (IPA) en los municipios del departamento de Risaralda desde el año 2022, según la información registrada en el Sistema Nacional de Vigilancia en Salud Pública (SIVIGILA).",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 60,
+  "updated_at": "2025-10-27",
+  "publication_date": "2025-10-27",
+  "tags": [
+    "salud pública",
+    "epidemiologico",
+    "sivigila"
+  ],
+  "columns": [
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "Apia",
+        "Balboa",
+        "Belen de Umbria",
+        "Dosquebradas",
+        "Guatica"
+      ]
+    },
+    {
+      "field": "poblacion_en_riesgo",
+      "label": "Poblacion en riesgo",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 35,
+      "sample": [
+        "0",
+        "4742",
+        "11619",
+        "9843",
+        "0"
+      ]
+    },
+    {
+      "field": "casos_por_municipio",
+      "label": "Casos por municipio",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 25,
+      "sample": [
+        "1",
+        "6",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "indicador_ipa",
+      "label": "Indicador IPA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 26,
+      "sample": [
+        "0.0",
+        "1.3",
+        "0.0",
+        "0.0",
+        "0.0"
+      ]
+    },
+    {
+      "field": "fuente",
+      "label": "Fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "entidad"
+  ],
+  "suggested_measures": [
+    "poblacion_en_riesgo",
+    "casos_por_municipio",
+    "indicador_ipa"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 429,
+  "download_count": 56
+}

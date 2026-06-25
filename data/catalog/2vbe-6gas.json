@@ -1,0 +1,144 @@
+{
+  "dataset_id": "2vbe-6gas",
+  "name": "CONSEJOS COMUNITARIOS DE MUJERES",
+  "description": "Este conjunto contiene la relación de integrantes de los Consejos Comunitarios de Mujeres en diferentes municipios del departamento de Risaralda, identificando su municipio, zona de residencia (rural o urbana), nombre y el sector o rol que representan (por ejemplo, mujeres indígenas, víctimas, mujeres rurales, clubes de salud, asociaciones, juntas de acción comunal, entre otros).",
+  "category": "Inclusión Social y Reconciliación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 90,
+  "updated_at": "2025-09-26",
+  "publication_date": "2025-09-26",
+  "tags": [
+    "consejos comunitarios",
+    "mujeres",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "no",
+      "label": "No",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 90,
+      "sample": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "La Celia",
+        "La Celia",
+        "La Celia",
+        "La Celia",
+        "La Celia"
+      ]
+    },
+    {
+      "field": "zona",
+      "label": "Zona",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Urbana",
+        "Urbana",
+        "Urbana",
+        "Urbana",
+        "Urbana"
+      ]
+    },
+    {
+      "field": "nombre",
+      "label": "Nombre",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 87,
+      "sample": [
+        "ANGELA  CANAS  MONTOYA",
+        "SHIRLEY    YAMILE GALINDO GARCIA",
+        "MELVA  CARVAJAL",
+        "MARIA LUCILA GIRALDO",
+        "KATY LORENA  ANGULO"
+      ]
+    },
+    {
+      "field": "organizacion",
+      "label": "Organizacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "Representante mujeres cabeza de familia",
+        "mujeres victimas del conflicto armado.",
+        "Mujeres adultas mayores.",
+        "representante empresariasasociaciones)",
+        "MUJER AFROCOLOMBIANA"
+      ]
+    },
+    {
+      "field": "correo_electronico",
+      "label": "Correo Electronico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 66,
+      "sample": [
+        "angelamariacanasmontoya@gmail.com",
+        "shirlyamile@gmail.com",
+        "carvajalmelva9@gmail.com",
+        "marialuciagiraldoramirez@gmail.com",
+        "katylorenacastro8@gmail.com"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "correo_electronico",
+    "organizacion",
+    "municipio",
+    "zona"
+  ],
+  "suggested_measures": [
+    "no"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 2316,
+  "download_count": 687
+}

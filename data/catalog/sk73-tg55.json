@@ -1,0 +1,127 @@
+{
+  "dataset_id": "sk73-tg55",
+  "name": "EMPRESAS DE TRANSPORTE  DE CARGA TERRESTRE - RISARALDA",
+  "description": "Este conjunto de datos contiene información sobre las empresas dedicadas al transporte de carga terrestre ubicadas en el departamento de Risaralda, Colombia. Incluye datos como la razón social, el NIT, el municipio de operación, el código del municipio, el tipo de actividad económica, y la forma jurídica de la empresa.",
+  "category": "Transporte",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 130,
+  "updated_at": "2025-09-27",
+  "publication_date": "2025-09-27",
+  "tags": [
+    "transporte",
+    "carga",
+    "empresas"
+  ],
+  "columns": [
+    {
+      "field": "codigo_municipio",
+      "label": "CODIGO MUNICIPIO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "66001",
+        "66170",
+        "66170",
+        "66170",
+        "66001"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "PEREIRA",
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "razon_social",
+      "label": "RAZON SOCIAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 130,
+      "sample": [
+        "GNL GREEN NETWORK LOGISTICS S A S",
+        "COOPERATIVA DE TRANSPORTADORES DEL RISARALDA LTDA",
+        "MOVITRAM S A S",
+        "INDUSTRIA TRANSPORTADORA CARDONA S A S INTRANSCAR S A S",
+        "INTERANDINA DE CARGA S A"
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "NIT",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 130,
+      "sample": [
+        "9016021562",
+        "8914005928",
+        "9003160256",
+        "9007437451",
+        "8160056715"
+      ]
+    },
+    {
+      "field": "actividad",
+      "label": "ACTIVIDAD",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Transporte de carga por carretera",
+        "Transporte de carga por carretera",
+        "Transporte de carga por carretera",
+        "Transporte de carga por carretera",
+        "Transporte de carga por carretera"
+      ]
+    },
+    {
+      "field": "forma_juridica",
+      "label": "FORMA JURIDICA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "SOCIEDAD POR ACCIONES SIMPLIFICADA",
+        "ORGANIZACION DE ECONOMIA SOLIDARIA",
+        "SOCIEDAD POR ACCIONES SIMPLIFICADA",
+        "SOCIEDAD POR ACCIONES SIMPLIFICADA",
+        "SOCIEDAD ANONIMA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "forma_juridica",
+    "municipio",
+    "actividad"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 545,
+  "download_count": 65
+}

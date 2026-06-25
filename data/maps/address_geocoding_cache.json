@@ -1,0 +1,566 @@
+{
+  "12032f9a009330f4fea0a4dac3c0b989e0baacb9": {
+    "status": "ok",
+    "latitude": 5.2976155,
+    "longitude": -75.8834581,
+    "display_name": "Calle 8, Mistrat\u00f3, Vertiente Pac\u00edfico, Risaralda, RAP Eje Cafetero, Colombia",
+    "address": "CL 8 5 35",
+    "municipality": "Mistrat\u00f3",
+    "updated_at": "2026-06-01T15:05:00.332503+00:00"
+  },
+  "444bb540fabb7955dc344919c9c1b31ad71320bc": {
+    "status": "ok",
+    "latitude": 5.1678236,
+    "longitude": -75.7664887,
+    "display_name": "Carrera 6, El Paraiso, Risaralda, Bajo Occidente, Caldas, RAP del Agua y la Monta\u00f1a, Colombia",
+    "address": "KR 6 14 14",
+    "municipality": "La Virginia",
+    "updated_at": "2026-06-01T15:05:03.746403+00:00"
+  },
+  "674e936f3651869698ac6b92524b3f055e7a6ca4": {
+    "status": "ok",
+    "latitude": 5.3164253,
+    "longitude": -75.8011227,
+    "display_name": "Calle 9, San Clemente, Gu\u00e1tica, Vertiente Occidental, Risaralda, RAP Eje Cafetero, Colombia",
+    "address": "CL 9 7 18",
+    "municipality": "Gu\u00e1tica",
+    "updated_at": "2026-06-01T15:05:07.973695+00:00"
+  },
+  "89dd463454daea3331e7751c6d38031c9da7d0a4": {
+    "status": "not_found",
+    "address": "CGTO NARANJAL",
+    "municipality": "Quinchia",
+    "updated_at": "2026-06-01T15:10:26.078783+00:00"
+  },
+  "d8e944100f408d1a93c58b8efe926d0377b3325a": {
+    "status": "not_found",
+    "address": "IND VEREDA ISABELA",
+    "municipality": "Marsella",
+    "updated_at": "2026-06-01T15:10:31.323254+00:00"
+  },
+  "1a8fae6a7ed909f2b6c79c9bc77c2ee513ffe214": {
+    "status": "not_found",
+    "address": "CGTO SANTA ELENA",
+    "municipality": "Quinchia",
+    "updated_at": "2026-06-01T15:10:36.340173+00:00"
+  },
+  "bad5e0ee6f115c7d492784f2be389976e930671d": {
+    "status": "not_found",
+    "address": "VDA AGUITA - DOKABU",
+    "municipality": "Pueblo Rico",
+    "updated_at": "2026-06-01T15:10:41.762455+00:00"
+  },
+  "510fcb60f997710d9afe56752afea2ab694d1685": {
+    "status": "not_found",
+    "address": "VDA TAMBORES",
+    "municipality": "Balboa",
+    "updated_at": "2026-06-01T15:10:47.474807+00:00"
+  },
+  "8c0be6dd6c8bf044fbe53949683d0f775f9d037f": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "La Virginia",
+    "updated_at": "2026-06-01T15:10:51.477365+00:00"
+  },
+  "e37e4c00415d4486e1347755866eb4e42888c8db": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Santuario",
+    "updated_at": "2026-06-01T15:10:56.323868+00:00"
+  },
+  "f92089bebde736965d18a11eb8d93a6a3319d6ce": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Ap\u00eda",
+    "updated_at": "2026-06-01T15:11:01.248180+00:00"
+  },
+  "791909a6950052313773cf8f98888e71510a4cfb": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Balboa",
+    "updated_at": "2026-06-01T15:11:06.222458+00:00"
+  },
+  "25d3ae15155b873cfd8d3eefd5a006244b98aabe": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Gu\u00e1tica",
+    "updated_at": "2026-06-01T15:11:10.679771+00:00"
+  },
+  "5b83c5a4a30b5cd3f8dbcb5d04143a63b223a1aa": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Marsella",
+    "updated_at": "2026-06-01T15:11:15.227129+00:00"
+  },
+  "2fb276205a8c434aa243ed0ee7edbe760374f663": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Pueblo Rico",
+    "updated_at": "2026-06-01T15:11:19.619218+00:00"
+  },
+  "4de3acf604168024343bec15d97654cc6b9fb22c": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Quinchia",
+    "updated_at": "2026-06-01T15:12:17.077575+00:00"
+  },
+  "4d297b14dc1a11c9c3e7395589ff5142d9b77adc": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "La Celia",
+    "updated_at": "2026-06-01T15:14:55.893946+00:00"
+  },
+  "cae9c936e407f493338931e6ce2cf885deadc73c": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Bel\u00e9n De Umbr\u00eda",
+    "updated_at": "2026-06-01T15:15:00.989041+00:00"
+  },
+  "ff0cabd0476192b761e3c70df936a883b575737e": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Mistrat\u00f3",
+    "updated_at": "2026-06-01T15:15:05.285316+00:00"
+  },
+  "50036945bd41eafeb23e1cb2ce6ded374b6cfe08": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "Santa Rosa De Cabal",
+    "updated_at": "2026-06-01T15:15:10.347269+00:00"
+  },
+  "2fb88fdf53c2c82da0138b7c353e1c665d666304": {
+    "status": "not_found",
+    "address": "CGTO PERALONSO",
+    "municipality": "Santuario",
+    "updated_at": "2026-06-01T15:15:15.261020+00:00"
+  },
+  "cfb56a0d5a108fcd9b728e99ead3810d555949eb": {
+    "status": "not_found",
+    "address": "VDA ALTO PE\u221a\u00ebAS BLANCAS",
+    "municipality": "Santuario",
+    "updated_at": "2026-06-01T15:15:19.709684+00:00"
+  },
+  "f77e0ac13bbcf21e4164a45178ed5058180e451e": {
+    "status": "not_found",
+    "address": "CGTO NARANJAL",
+    "municipality": "QUINCH\u221a\u00e7A",
+    "updated_at": "2026-06-01T15:24:25.466568+00:00"
+  },
+  "9aedb1b0b10935a1ccd25492840ec83571e30f86": {
+    "status": "not_found",
+    "address": "CL 8 5 35",
+    "municipality": "MISTRAT\u221a\u00ec",
+    "updated_at": "2026-06-01T15:24:29.379517+00:00"
+  },
+  "eb39d4dfca7e6f244cfdc2f6563672a54e0fcaf4": {
+    "status": "not_found",
+    "address": "CGTO SANTA ELENA",
+    "municipality": "QUINCH\u221a\u00e7A",
+    "updated_at": "2026-06-01T15:24:34.147439+00:00"
+  },
+  "dc20bb8db609598a8ffb83897b43eb307cdfaf6b": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "AP\u221a\u00e7A",
+    "updated_at": "2026-06-01T15:24:38.364662+00:00"
+  },
+  "37a14ec0f0ecdbee1182d0a44315e84865365663": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "GU\u221a\u00c5TICA",
+    "updated_at": "2026-06-01T15:24:43.486762+00:00"
+  },
+  "67fe7a03fad346b8038c41de53547b5e4695a372": {
+    "status": "not_found",
+    "address": "CL 9 7 18",
+    "municipality": "GU\u221a\u00c5TICA",
+    "updated_at": "2026-06-01T15:24:48.417510+00:00"
+  },
+  "4bd6106c32e68970d25468896e5ff5cc777974ab": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "QUINCH\u221a\u00e7A",
+    "updated_at": "2026-06-01T15:24:53.891483+00:00"
+  },
+  "b64b132a9ac9f6e4c3b44c3e520aad9d8941dfcf": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "BEL\u221a\u00e2N DE UMBR\u221a\u00e7A",
+    "updated_at": "2026-06-01T15:24:58.598239+00:00"
+  },
+  "02d1eab5d2dad13bd6d1766361212d613ddb108a": {
+    "status": "not_found",
+    "address": "CL 17 KR 10 ESQ (PEREIRA)",
+    "municipality": "MISTRAT\u221a\u00ec",
+    "updated_at": "2026-06-01T15:25:02.572225+00:00"
+  },
+  "99d247bf8287741e2950d15a07c97abf3bc10509": {
+    "status": "not_found",
+    "address": "CARRERA 7  NUMERO 7 \u2013 13. APIA",
+    "municipality": "APIA",
+    "updated_at": "2026-06-01T15:25:08.052045+00:00"
+  },
+  "344599439028c95c237807b890e0feb651344d3f": {
+    "status": "not_found",
+    "address": "CARRERA 9 NUMERO 8-17",
+    "municipality": "Balboa",
+    "updated_at": "2026-06-17T17:00:45.318373+00:00"
+  },
+  "915533db550bbcb27b5da1a88190ecaf37c3f24f": {
+    "status": "not_found",
+    "address": "BARRIO LARA BONILLA",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:51.376949+00:00"
+  },
+  "6b42ac36da4325fccb1f17a736bf32e9c00d0613": {
+    "status": "not_found",
+    "address": "BARRIO EL BALSO",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:52.342030+00:00"
+  },
+  "8ab8e2e4d1ffee9d7e3bbeca8351d873c78b1988": {
+    "status": "not_found",
+    "address": "BARRIO EL JAPON",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:54.281914+00:00"
+  },
+  "2b1df75597ad0bf73a193cf9347f4817b82c76e9": {
+    "status": "not_found",
+    "address": "CARRERA 19  CALLE 18  BARRIO SANTA M\u00d3NICA",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:57.373697+00:00"
+  },
+  "0c63b1eaa14b23eba3e601c147ed627b7f013a31": {
+    "status": "not_found",
+    "address": "CRA 17 N 10-33 BARRIO VALHER",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:59.076236+00:00"
+  },
+  "9b24555cc34ecdd0e9ba3ca7dc070f6cf42e3335": {
+    "status": "not_found",
+    "address": "BARRIO LA BADEA",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:00.291553+00:00"
+  },
+  "ec2936a5dc5438de364d1ffefacc4676e7569103": {
+    "status": "not_found",
+    "address": "CARRERA 16 # 26-65. CENTRO COMERCIAL SAN FRANCISCO PISO 2",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:03.109056+00:00"
+  },
+  "3d2a0449bcfe881655f938156aa6b28c540dfde0": {
+    "status": "not_found",
+    "address": "EDIFICIO GUADALUPE",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:04.120513+00:00"
+  },
+  "d90b4efbef0a78df9d30acbd434c9ca37cbb8498": {
+    "status": "not_found",
+    "address": "CRA 16 # 38-130 LOC 165 - CENTRO COMERCIAL EL PROGRESO",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:06.460094+00:00"
+  },
+  "c3b3cdd5094b04d92b9996ca8af949e63da14e9f": {
+    "status": "not_found",
+    "address": "AV SIMON BOLIVAR  BARRIO SANTA TERESITA",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:10.578288+00:00"
+  },
+  "01411d486cd2e0cba1fa23510901efcaf55cfbf4": {
+    "status": "not_found",
+    "address": "BARRIO VILLA CAROLA",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:01:15.964160+00:00"
+  },
+  "d550f99afd038b08ca3ef2f9f8c5d11715da0680": {
+    "status": "not_found",
+    "address": "CARRERA 5  NUMERO 14 \u2013 58. GU\u00c1TICA",
+    "municipality": "Gu\u00e1tica",
+    "updated_at": "2026-06-17T17:01:20.931534+00:00"
+  },
+  "cd66e13888419a5c8512cefe967dfd3e80379110": {
+    "status": "not_found",
+    "address": "CARRERA 2  NUMERO 5 \u2013 62. LA CELIA",
+    "municipality": "La Celia",
+    "updated_at": "2026-06-17T17:01:25.376628+00:00"
+  },
+  "61ab366b8fe66d94828a5883ed321579c5be73fa": {
+    "status": "not_found",
+    "address": "CR 14N\u00b016-20  BARRIO LA PISTA",
+    "municipality": "Marsella",
+    "updated_at": "2026-06-17T17:01:34.242288+00:00"
+  },
+  "1e2fcb6b8b1b49aff0dc70c1654a19475d7379c5": {
+    "status": "not_found",
+    "address": "CORREGIMIENTO",
+    "municipality": "MISTRATO",
+    "updated_at": "2026-06-01T15:31:25.096996+00:00"
+  },
+  "f2c17c6e982eb82eb6b7dd6e850dedd501c5aed0": {
+    "status": "not_found",
+    "address": "Carrera 26 # 78-80",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:01:58.295962+00:00"
+  },
+  "200669230979d6f57d577aaca711caf44fd6fa70": {
+    "status": "not_found",
+    "address": "Cra 12 # 2b - 17 barrio popular modelo",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:02.879682+00:00"
+  },
+  "0e7a863ba5b0a315af2cac5de753da94f1b8702d": {
+    "status": "not_found",
+    "address": "Carrera 8 No. 24 - 59",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:08.021399+00:00"
+  },
+  "28e7e367c58e8822aca5a1d06af272a6e8fae609": {
+    "status": "not_found",
+    "address": "Avenida Villa ol\u00edmpica frente expofuturo",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:13.009217+00:00"
+  },
+  "ef59d8d7181aec24e07f4c66477d6e1a46b1b7ba": {
+    "status": "not_found",
+    "address": "Cra. 12b #9 Este-2 a 9 Este-106",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:17.970071+00:00"
+  },
+  "eae780206a418dcf3928cc7b5fed0e40569c5174": {
+    "status": "not_found",
+    "address": "Cra 15 No 15-51 San Jose Sur",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:21.962274+00:00"
+  },
+  "4499e591c689390c52ef7b76e442db4d0e32f136": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto N 50- 32",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:26.514778+00:00"
+  },
+  "d1359f2cdf54ab05077c277d57743a5d030b02ce": {
+    "status": "not_found",
+    "address": "Cra 5 con calle 22 esquina",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:35.039720+00:00"
+  },
+  "60d16f2604dbd8969d5460034230f554d4ca9b61": {
+    "status": "not_found",
+    "address": "MORELIA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:39.700286+00:00"
+  },
+  "b45fc2c867a617a6da214d5d0daf5c46a1660b6a": {
+    "status": "not_found",
+    "address": "ARABIA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:44.247882+00:00"
+  },
+  "a59bcdcdd03870d08b32f53f068957e64d43b95a": {
+    "status": "not_found",
+    "address": "ALTAGRACIA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:48.198183+00:00"
+  },
+  "6aa653bfa8c0bcc7e4ab52904abd61bc8e56b18f": {
+    "status": "not_found",
+    "address": "VEREDA LA FLORIDA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:52.997144+00:00"
+  },
+  "95b1dfd9175821c10ee98b11300515813d4814dd": {
+    "status": "not_found",
+    "address": "PUERTO CALDAS",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:57.909413+00:00"
+  },
+  "782028f7e7c163cc1fb0913aada4806d6b5211f2": {
+    "status": "not_found",
+    "address": "VEREDA LA BELLA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:01.898262+00:00"
+  },
+  "57e0a74b03cb694d8441dfafac1bff52acd0bf99": {
+    "status": "not_found",
+    "address": "EL REMANSO",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:06.148721+00:00"
+  },
+  "15f805c1683d57392f008d421b35f86fa7a0c1be": {
+    "status": "not_found",
+    "address": "CIUDADELA PERLA DEL OTUN  COMUNIDAD ALBANIA 2500 LOTES  CRA 40 CALLE 74 BIS",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:11.246488+00:00"
+  },
+  "2a5097b9bd607d68cb408433e254659b9e038c55": {
+    "status": "not_found",
+    "address": "CRA 21 CALLE 17 BIS  VILLASANTANA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:16.081107+00:00"
+  },
+  "245e83c8461e9c61e0d21581a0efcb7459fdbb10": {
+    "status": "not_found",
+    "address": "CRA 23 # 20 - 66",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:20.939592+00:00"
+  },
+  "eaa780d47cb06ff2e00777df2b1639c4be7f15c0": {
+    "status": "not_found",
+    "address": "CALLE 70 CRA 39",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:26.237388+00:00"
+  },
+  "e56e24640333ededa590ca2d39534bc9239b6d1c": {
+    "status": "not_found",
+    "address": "VEREDA FONDA CENTRAL",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:30.204888+00:00"
+  },
+  "896084134d9ff9bd6948733cf45f98bf387a62df": {
+    "status": "not_found",
+    "address": "CRA 15 # 27 - 90",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:34.807571+00:00"
+  },
+  "6fe3c365adbc8d729f2927a36b66358e63355b6c": {
+    "status": "not_found",
+    "address": "CLLE 63 # 20 - 66  PARQUE INDUSTRIAL",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:39.703696+00:00"
+  },
+  "3df4fed6c00df0cbb5f84effcccdb64902cf665b": {
+    "status": "not_found",
+    "address": "VEREDA COMBIA",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:43.851459+00:00"
+  },
+  "86ee9cee4fca542ec4dedb27542b6af4cd80875e": {
+    "status": "not_found",
+    "address": "CAIMALITO",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:03:48.235435+00:00"
+  },
+  "bb44d2070d4a122ffd1d2247023382de9bd7c6c4": {
+    "status": "not_found",
+    "address": "CARRERA 4 CON CALLE 5 ESQUINA",
+    "municipality": "Pueblo Rico",
+    "updated_at": "2026-06-17T17:03:53.107168+00:00"
+  },
+  "fe9b478d4acf22c244e2d488c7147fc30affd835": {
+    "status": "not_found",
+    "address": "IRRA-QUINCHIA",
+    "municipality": "Quinchia",
+    "updated_at": "2026-06-17T17:03:57.859973+00:00"
+  },
+  "b86d962273b4d7329a884aefd7b185095a1369d2": {
+    "status": "not_found",
+    "address": "CARRERA 9  NUMERO 1 \u2013 90",
+    "municipality": "QUINCH\u00cdA",
+    "updated_at": "2026-06-01T15:33:33.738294+00:00"
+  },
+  "31ec155118b4e9b895274130262d31e0a5e1e181": {
+    "status": "not_found",
+    "address": "CRA 16 #13-40",
+    "municipality": "Santa Rosa De Cabal",
+    "updated_at": "2026-06-17T17:04:06.593261+00:00"
+  },
+  "f8e4bcb17fa9be6ba1ec2bbb4ae1c88e052e32a8": {
+    "status": "not_found",
+    "address": "CRA 14 CALLE 29 Y 30",
+    "municipality": "Santa Rosa De Cabal",
+    "updated_at": "2026-06-17T17:04:10.939337+00:00"
+  },
+  "b0bb20d728711c38a8c12cc846897fefe09c8371": {
+    "status": "not_found",
+    "address": "CARRERA 7  NUMERO 7 \u2013 13. APIA",
+    "municipality": "Ap\u00eda",
+    "updated_at": "2026-06-17T17:00:42.701665+00:00"
+  },
+  "988f910be28fb477f539cf9b2f5325ad85005e87": {
+    "status": "not_found",
+    "address": "CARRERA 13 NUMERO 4-135",
+    "municipality": "Bel\u00e9n De Umbr\u00eda",
+    "updated_at": "2026-06-17T17:00:48.919591+00:00"
+  },
+  "fed4ab60ee36e5512f650068fe54c86c70bcf038": {
+    "status": "not_found",
+    "address": "16172 D25F DOSQUEBRADAS BARRIO MILAN",
+    "municipality": "Dosquebradas",
+    "updated_at": "2026-06-17T17:00:49.905943+00:00"
+  },
+  "e26fb389b34012f23d4a06792e56859c4cd679c2": {
+    "status": "not_found",
+    "address": "CALLE 13  NUMERO 11 \u2013 49. LA VIRGINIA",
+    "municipality": "La Virginia",
+    "updated_at": "2026-06-17T17:01:29.285950+00:00"
+  },
+  "380afbf22301cead8a117ad6a0025234433cc0ec": {
+    "status": "ok",
+    "latitude": 4.8016894,
+    "longitude": -75.8400449,
+    "display_name": "Asociaci\u00f3n de Vendedores de Pi\u00f1a del Corregimiento de Cerritos, V\u00eda Cerritos Pereira, AMCO, Area Metropolitana Centro Occidente, Pereira, Risaralda, RAP Eje Cafetero, 660007, Colombia",
+    "address": "CORREGIMIENTO",
+    "municipality": "Mistrat\u00f3",
+    "updated_at": "2026-06-04T14:37:20.143763+00:00"
+  },
+  "57c270e56b938c9ea50122450420fb383021a00c": {
+    "status": "ok",
+    "latitude": 5.2975826,
+    "longitude": -75.8828636,
+    "display_name": "Carrera 5, Mistrat\u00f3, Vertiente Pac\u00edfico, Risaralda, RAP Eje Cafetero, Colombia",
+    "address": "Carrera 5 N 8-36",
+    "municipality": "Mistrat\u00f3",
+    "updated_at": "2026-06-04T14:37:21.025293+00:00"
+  },
+  "1dca28cce444e01f10dcc252eea318a19721f546": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto  nUmero 36-69",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:01:38.625095+00:00"
+  },
+  "7a665d51ee4008f0e0a5176eb3867af1efd42251": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto No.39-38",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:01:43.850956+00:00"
+  },
+  "890d16a70c7887843a8cff43bdcc14de26a672d0": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto No.38-32/36",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:01:48.382500+00:00"
+  },
+  "f4d363ffbe1acb0e4be14dab54138051d62c312e": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto No.49-50",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:01:53.051703+00:00"
+  },
+  "bef23ec015735f4979ad6c24a6596aff2b4d06f9": {
+    "status": "ok",
+    "latitude": 4.8120653,
+    "longitude": -75.6772264,
+    "display_name": "Carrera 7, Alfonso Lopez, Oriente, AMCO, Area Metropolitana Centro Occidente, Pereira, Risaralda, RAP Eje Cafetero, 660099, Colombia",
+    "address": "Cra 7 # 40-96",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-04T14:37:33.557622+00:00"
+  },
+  "74f4eda1f17b06c668814666c6d29a39b1237507": {
+    "status": "not_found",
+    "address": "Avenida 30 de agosto No.48-74",
+    "municipality": "Pereira",
+    "updated_at": "2026-06-17T17:02:30.944511+00:00"
+  },
+  "3e2818868da9d0cfda534f90e2822721f1edaef9": {
+    "status": "not_found",
+    "address": "CARRERA 9  NUMERO 1 \u2013 90",
+    "municipality": "Quinchia",
+    "updated_at": "2026-06-17T17:04:02.385611+00:00"
+  },
+  "6bf75ec819c55e123a53e16939a05b9a0f12df5a": {
+    "status": "not_found",
+    "address": "CALLE 4  NUMERO 6 \u2013 17",
+    "municipality": "Santuario",
+    "updated_at": "2026-06-17T17:04:15.363374+00:00"
+  }
+}

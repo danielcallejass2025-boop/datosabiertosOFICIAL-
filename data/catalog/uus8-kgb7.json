@@ -1,0 +1,382 @@
+{
+  "dataset_id": "uus8-kgb7",
+  "name": "INSTITUCIONES EDUCACIÓN SUPERIOR EN RISARALDA",
+  "description": "Este filtro comprende aquellas IES registradas en el Sistema Nacional de Información de la Educación Superior (SNIES), que cuenta con personería jurídica expedida por el Ministerio de Educación Nacional",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 7,
+  "updated_at": "2025-01-14",
+  "publication_date": "2025-08-13",
+  "tags": [
+    "educación superior",
+    "universidad",
+    "snies"
+  ],
+  "columns": [
+    {
+      "field": "c_digo_instituci_n",
+      "label": "Código Institución",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "1111",
+        "1809",
+        "2711",
+        "2737",
+        "2818"
+      ]
+    },
+    {
+      "field": "nombre_instituci_n",
+      "label": "Nombre Institución",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "UNIVERSIDAD TECNOLOGICA DE PEREIRA - UTP",
+        "UNIVERSIDAD LIBRE",
+        "UNIVERSIDAD CATOLICA DE PEREIRA",
+        "FUNDACION UNIVERSITARIA DEL AREA ANDINA",
+        "CORPORACION UNIVERSITARIA DE SANTA ROSA DE CABAL-UNISARC-"
+      ]
+    },
+    {
+      "field": "n_mero_identificaci_n",
+      "label": "Número Identificación Tributaria - NIT",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "891.480.035-9",
+        "860.013.798-5",
+        "891.408.261-1",
+        "860.517.302-1",
+        "891.409.768-8"
+      ]
+    },
+    {
+      "field": "principal_seccional",
+      "label": "Principal/Seccional",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Principal",
+        "Seccional",
+        "Principal",
+        "Seccional",
+        "Principal"
+      ]
+    },
+    {
+      "field": "naturaleza_jur_dica",
+      "label": "Naturaleza Jurídica",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Nacional",
+        "Corporación",
+        "Fundación",
+        "Fundación",
+        "Corporación"
+      ]
+    },
+    {
+      "field": "sector",
+      "label": "Sector",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Oficial",
+        "Privado",
+        "Privado",
+        "Privado",
+        "Privado"
+      ]
+    },
+    {
+      "field": "car_cter_acad_mico",
+      "label": "Carácter Académico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Universidad",
+        "Universidad",
+        "Universidad",
+        "Institución Universitaria/Escuela Tecnológica",
+        "Institución Universitaria/Escuela Tecnológica"
+      ]
+    },
+    {
+      "field": "cod_departamento",
+      "label": "Cod Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "departamento_domicilio",
+      "label": "Departamento Domicilio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "cod_municipio",
+      "label": "Cod Municipio",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "municipio_domicilio",
+      "label": "Municipio Domicilio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 2,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Pereira",
+        "Santa Rosa de Cabal"
+      ]
+    },
+    {
+      "field": "direcci_n_domicilio",
+      "label": "Dirección Domicilio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "Carrera 27 #10-02",
+        "Calle 40 Nº 7-30",
+        "Avenida de las Am¿ricas Cra. 21  49-95",
+        "Calle 24 No.8-55",
+        "Cra. 14  27-80 Santa Rosa de Cabal"
+      ]
+    },
+    {
+      "field": "tel_fono_domicilio",
+      "label": "Teléfono Domicilio",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "3215693",
+        "3366019",
+        "3124000",
+        "3339560",
+        "643000"
+      ]
+    },
+    {
+      "field": "norma_de_creaci_n",
+      "label": "Norma de Creación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "Ley 41 Congreso de la Rep¿blica",
+        "Resolución 192 MINISTERIO DE GOBIERNO",
+        "Resolución 10918 MINISTERIO DE EDUCACION NACIONAL.",
+        "Resolución 22215 MINISTERIO DE EDUCACION NACIONAL.",
+        "Resolución 6387 MINISTERIO DE EDUCACION NACIONAL"
+      ]
+    },
+    {
+      "field": "fecha_norma_de_creaci_n",
+      "label": "Fecha Norma de Creación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "1958-12-15",
+        "1946-06-27",
+        "1976-12-01",
+        "1983-12-09",
+        "1982-05-03"
+      ]
+    },
+    {
+      "field": "acreditada_alta_calidad",
+      "label": "¿Acreditada Alta Calidad?",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "SI",
+        "SI",
+        "NO",
+        "SI",
+        "NO"
+      ]
+    },
+    {
+      "field": "fecha_acreditaci_n",
+      "label": "Fecha Acreditación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2021-05-28",
+        "2021-08-25",
+        "NA",
+        "2021-07-27",
+        "NA"
+      ]
+    },
+    {
+      "field": "resoluci_n_de_la_acreditaci",
+      "label": "Resolución de la acreditación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "9597",
+        "15865",
+        "NA",
+        "13718",
+        "NA"
+      ]
+    },
+    {
+      "field": "vigencia_de_la_acreditaci",
+      "label": "Vigencia de la acreditación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "10",
+        "6",
+        "NA",
+        "4",
+        "NA"
+      ]
+    },
+    {
+      "field": "estado",
+      "label": "Estado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Activa en la Fecha de Actualizacion",
+        "Activa en la Fecha de Actualizacion",
+        "Activa en la Fecha de Actualizacion",
+        "Activa en la Fecha de Actualizacion",
+        "Activa en la Fecha de Actualizacion"
+      ]
+    },
+    {
+      "field": "fecha_actualizacion",
+      "label": "Fecha Actualizacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2022-07-08",
+        "2022-07-08",
+        "2022-07-08",
+        "2022-07-08",
+        "2022-07-08"
+      ]
+    },
+    {
+      "field": "p_gina_web",
+      "label": "Página Web",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "www.utp.edu.co",
+        "www.unilibrepereira.edu.co",
+        "www.ucp.edu.co",
+        "https://www.areandina.edu.co/",
+        "www.unisarc.edu.co"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio_domicilio",
+    "direcci_n_domicilio",
+    "n_mero_identificaci_n",
+    "nombre_instituci_n",
+    "norma_de_creaci_n",
+    "p_gina_web",
+    "resoluci_n_de_la_acreditaci"
+  ],
+  "suggested_measures": [
+    "c_digo_instituci_n",
+    "tel_fono_domicilio"
+  ],
+  "suggested_temporal": "fecha_norma_de_creaci_n",
+  "map_field": "municipio_domicilio",
+  "has_api": true,
+  "view_count": 395,
+  "download_count": 7
+}

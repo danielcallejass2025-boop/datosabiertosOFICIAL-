@@ -1,0 +1,111 @@
+{
+  "dataset_id": "6zkz-uunt",
+  "name": "Inventario Patrimonio Arquitectónico Del Risaralda",
+  "description": "Inventario Patrimonio Arquitectónico Del Risaralda",
+  "category": "Vivienda, Ciudad y Territorio",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 200,
+  "updated_at": "2026-04-08",
+  "publication_date": "2026-04-08",
+  "tags": [
+    "patrimonio arquitectonico",
+    "urbanismo",
+    "bienes de interés cultural",
+    "bienes"
+  ],
+  "columns": [
+    {
+      "field": "codigo_municipio",
+      "label": "Codigo Municipio",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "66045",
+        "66045",
+        "66045",
+        "66045",
+        "66045"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "APIA",
+        "APIA",
+        "APIA",
+        "APIA",
+        "APIA"
+      ]
+    },
+    {
+      "field": "tipo_de_patrimonio",
+      "label": "Tipo de Patrimonio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 18,
+      "sample": [
+        "EDUCATIVOS",
+        "RELIGIOSOS (IGLESIAS, CAPILLAS Y CONVENTOS)",
+        "RESIDENCIAL Y/O COMERCIAL",
+        "RESIDENCIAL Y/O COMERCIAL",
+        "GUBERNAMENTAL"
+      ]
+    },
+    {
+      "field": "no_ficha",
+      "label": "No. FICHA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 169,
+      "sample": [
+        "111",
+        "112",
+        "113",
+        "114",
+        "115"
+      ]
+    },
+    {
+      "field": "denominacion",
+      "label": "DENOMINACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 106,
+      "sample": [
+        "Normal la Sagrada Familia",
+        "Iglesia Nuestra Señora del Rosario",
+        "CASA (interes de fachada)",
+        "CASA (interes de fachada)",
+        "Alcaldia Municipal"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "tipo_de_patrimonio",
+    "municipio"
+  ],
+  "suggested_measures": [
+    "no_ficha"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 4514,
+  "download_count": 332
+}

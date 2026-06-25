@@ -1,0 +1,178 @@
+{
+  "dataset_id": "he89-pbj8",
+  "name": "Productos de licor registrados en el Departamento de Risaralda para su distribución",
+  "description": "Productos de licor registrados en el Departamento de Risaralda para su distribución con información de su REGISTRO INVIMA la vigencia del registro INVIMA, el ORIGEN (N = Nacional, I = Importado) y grado de alcohol que contiene.",
+  "category": "Hacienda y Crédito Público",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 16474,
+  "updated_at": "2025-08-22",
+  "publication_date": "2025-08-22",
+  "tags": [
+    "licores",
+    "invima",
+    "alcohol",
+    "hacienda y crédito público",
+    "legalidad"
+  ],
+  "columns": [
+    {
+      "field": "origen",
+      "label": "ORIGEN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "N",
+        "N",
+        "N",
+        "N",
+        "N"
+      ]
+    },
+    {
+      "field": "producto",
+      "label": "PRODUCTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 154,
+      "sample": [
+        "C. Abadesa Scottish Export",
+        "Ap. Brissart Sabor A Cafe",
+        "Ap. Crema Con Sabor A Chocolate M Harv",
+        "Ap. Crema De Cafe Excelso",
+        "Ap. Crema Sab Whisky Harvey Mackys 14"
+      ]
+    },
+    {
+      "field": "grado_de_alcohol",
+      "label": "GRADO DE ALCOHOL",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 66,
+      "sample": [
+        "5.00",
+        "10.00",
+        "14.00",
+        "14.00",
+        "14.00"
+      ]
+    },
+    {
+      "field": "registro_sanitario",
+      "label": "REGISTRO SANITARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 96,
+      "sample": [
+        "INVIMA 2020L-0010654",
+        "INVIMA 2019L-0010049",
+        "INVIMA 2016L-0008145",
+        "INVIMA 2018L-0009344",
+        "INVIMA 2017L-0008812"
+      ]
+    },
+    {
+      "field": "vigencia_de_registro_sanitario",
+      "label": "VIGENCIA DE REGISTRO SANITARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 85,
+      "sample": [
+        "27/08/2030",
+        "19/06/2029",
+        "14/04/2026",
+        "16/05/2028",
+        "17/07/2027"
+      ]
+    },
+    {
+      "field": "resoluci_n_de_registro",
+      "label": "RESOLUCIÓN DE REGISTRO SANITARIO",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 108,
+      "sample": [
+        "20028516",
+        "19022399",
+        "16009721",
+        "18015586",
+        "17025467"
+      ]
+    },
+    {
+      "field": "productor",
+      "label": "PRODUCTOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 27,
+      "sample": [
+        "VILLANUEVA VILLANUEVA JOSE FARID",
+        "LICORES BRISSART S.A.S",
+        "CANDIOTA DE VINOS Y LICORES S.A.",
+        "BODEGAS AÑEJAS SAS",
+        "CANDIOTA DE VINOS Y LICORES S.A."
+      ]
+    },
+    {
+      "field": "nombre_empresa_distribuidora",
+      "label": "NOMBRE EMPRESA DISTRIBUIDORA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "VILLANUEVA VILLANUEVA JOSE FARID",
+        "RODRIGUEZ Q. ALEXANDER/J&M DIST BRISSART",
+        "RODRIGUEZ Q. ALEXANDER/J&M DIST BRISSART",
+        "RODRIGUEZ Q. ALEXANDER/J&M DIST BRISSART",
+        "RODRIGUEZ Q. ALEXANDER/J&M DIST BRISSART"
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "NIT",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "100231788",
+        "100278640",
+        "100278640",
+        "100278640",
+        "100278640"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "productor",
+    "nombre_empresa_distribuidora",
+    "origen"
+  ],
+  "suggested_measures": [
+    "grado_de_alcohol",
+    "resoluci_n_de_registro"
+  ],
+  "suggested_temporal": "vigencia_de_registro_sanitario",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 1857,
+  "download_count": 2968
+}

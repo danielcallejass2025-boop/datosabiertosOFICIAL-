@@ -1,0 +1,144 @@
+{
+  "dataset_id": "6rs6-gmbq",
+  "name": "Relación de Estudios y Diseños en el Departamento de Risaralda",
+  "description": "Estudios y Diseños con que cuenta la Secretaria de Infraestructura",
+  "category": "Vivienda, Ciudad y Territorio",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 894,
+  "updated_at": "2022-04-28",
+  "publication_date": "2018-07-24",
+  "tags": [
+    "estudios",
+    "diseños",
+    "vias",
+    "escuelas",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "APIA",
+        "APIA",
+        "APIA",
+        "APIA",
+        "APIA"
+      ]
+    },
+    {
+      "field": "tipo",
+      "label": "TIPO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "INFRAESTRUCTURA FISICA",
+        "INFRAESTRUCTURA FISICA",
+        "INFRAESTRUCTURA FISICA",
+        "INFRAESTRUCTURA FISICA",
+        "INFRAESTRUCTURA VIAL"
+      ]
+    },
+    {
+      "field": "no",
+      "label": "No",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 80,
+      "sample": [
+        "1a",
+        "2a",
+        "3a",
+        "4a",
+        "1"
+      ]
+    },
+    {
+      "field": "estudio_localizaci_n",
+      "label": "ESTUDIO / LOCALIZACIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 134,
+      "sample": [
+        "Proyecto Casa Campesina",
+        "Colegio Santo Tomás de Aquino",
+        "Electrificación Rural, Municipio de Apia",
+        "Construccion de las sedes de los Cuerpos de Bomberos en los municipios de Apia, Guatica, Mistrato y Santuario, Departamento de Risaralda",
+        "Vía la María (Apia) - Santuario K0+000-K5+000"
+      ]
+    },
+    {
+      "field": "contiene",
+      "label": "CONTIENE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 169,
+      "sample": [
+        "Memorias estructurales, presupuesto, análisis unitarios",
+        "Estudios de Suelos y recomendaciones de cimentación Tomo II",
+        "En 19 veredas",
+        "Planos. Relacionado con el contrato N°1817/2018.LA CARPETA DE ESTUDIOS Y DISEÑOS (especificaciones tecnicas y APU) DEL CONTRATO N°766/2016, SE ENCUENTRA EN VARIOS",
+        "Conteo de tránsito"
+      ]
+    },
+    {
+      "field": "consultor",
+      "label": "CONSULTOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 89,
+      "sample": [
+        "Ing. Luz Aida Paiba",
+        "Alvaro Millán y Cia LTDA",
+        "CHEC Comité de Cafeteros",
+        "Consorcio MAGS, Repr. Legal Edgardo Edmundo Bassi Burgos",
+        "Ipc Ingenieria"
+      ]
+    },
+    {
+      "field": "fecha",
+      "label": "FECHA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 98,
+      "sample": [
+        "1993-10-01T00:00:00.000",
+        "1998-10-01T00:00:00.000",
+        "ago-04",
+        "2017",
+        "ago-97"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "no"
+  ],
+  "suggested_temporal": "fecha",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 2591,
+  "download_count": 1429
+}

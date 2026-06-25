@@ -1,0 +1,212 @@
+{
+  "dataset_id": "x45n-b9g2",
+  "name": "Consulta Calidad del agua para consumo humano en el Departamento de Risaralda",
+  "description": "Este conjunto de datos presenta los resultados del monitoreo de la calidad del agua para consumo humano en los municipios del Departamento de Risaralda.",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 270,
+  "updated_at": "2025-06-10",
+  "publication_date": "2025-11-14",
+  "tags": [
+    "calidad del agua",
+    "irca",
+    "salud pública"
+  ],
+  "columns": [
+    {
+      "field": "departamentocodigo",
+      "label": "DepartamentoCodigo",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "municipiocodigo",
+      "label": "MunicipioCodigo",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "#TODOS",
+        "66001",
+        "66045",
+        "66075",
+        "66088"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "#TODOS",
+        "Pereira",
+        "Apía",
+        "Balboa",
+        "Belén de Umbría"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 18,
+      "sample": [
+        "2024",
+        "2024",
+        "2024",
+        "2024",
+        "2024"
+      ]
+    },
+    {
+      "field": "irca",
+      "label": "IRCA",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 156,
+      "sample": [
+        "5.9",
+        "4.8",
+        "3.6",
+        "16.5",
+        "7.3"
+      ]
+    },
+    {
+      "field": "nivel_de_riesgo",
+      "label": "Nivel de riesgo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "Bajo riesgo",
+        "Sin riesgo",
+        "Sin riesgo",
+        "Riesgo medio",
+        "Bajo riesgo"
+      ]
+    },
+    {
+      "field": "ircaurbano",
+      "label": "IRCAurbano",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 98,
+      "sample": [
+        "1.5",
+        "0.1",
+        "0.8",
+        "1.5",
+        "1.9"
+      ]
+    },
+    {
+      "field": "nivel_de_riesgo_urbano",
+      "label": "Nivel de riesgo urbano",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "Sin riesgo",
+        "Sin riesgo",
+        "Sin riesgo",
+        "Sin riesgo",
+        "Sin riesgo"
+      ]
+    },
+    {
+      "field": "ircarural",
+      "label": "IRCArural",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 159,
+      "sample": [
+        "33",
+        "29.2",
+        "67.5",
+        "76.3",
+        "22.5"
+      ]
+    },
+    {
+      "field": "nivel_de_riesgo_rural",
+      "label": "Nivel de riesgo rural",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "Riesgo medio",
+        "Riesgo medio",
+        "Alto riesgo",
+        "Alto riesgo",
+        "Riesgo medio"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "nivel_de_riesgo_rural",
+    "nivel_de_riesgo",
+    "nivel_de_riesgo_urbano"
+  ],
+  "suggested_measures": [
+    "departamentocodigo",
+    "municipiocodigo",
+    "irca",
+    "ircaurbano",
+    "ircarural"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 317,
+  "download_count": 14
+}

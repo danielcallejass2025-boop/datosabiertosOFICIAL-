@@ -1,0 +1,128 @@
+{
+  "dataset_id": "86jg-vax7",
+  "name": "Empresas de Transporte terrestre de pasajeros -Risaralda",
+  "description": "Este conjunto de datos contiene información sobre las empresas dedicadas al transporte terrestre de pasajeros ubicadas en el departamento de Risaralda, Colombia. Incluye datos como la razón social, el NIT, el municipio de operación, el código del municipio, el tipo de actividad económica, y la forma jurídica de la empresa.",
+  "category": "Transporte",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 61,
+  "updated_at": "2025-12-09",
+  "publication_date": "2025-12-09",
+  "tags": [
+    "transporte de pasajeros",
+    "transporte",
+    "empresas"
+  ],
+  "columns": [
+    {
+      "field": "codigo_municipio",
+      "label": "CODIGO MUNICIPIO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "66001",
+        "66001",
+        "66170",
+        "66001",
+        "66001"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 9,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "DOSQUEBRADAS",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "razon_social",
+      "label": "RAZON SOCIAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 61,
+      "sample": [
+        "INTEGRA S A",
+        "TRANDECOL S A S",
+        "OPERADORA DE TRANSPORTE DEL OTUN S A S",
+        "COOPERATIVA URBANOS PEREIRA",
+        "FLOTA OCCIDENTAL S A"
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "NIT",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 61,
+      "sample": [
+        "8305012710",
+        "9007244503",
+        "9007577223",
+        "8914012673",
+        "8914001480"
+      ]
+    },
+    {
+      "field": "actividad",
+      "label": "ACTIVIDAD",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Transporte de pasajeros",
+        "Transporte de pasajeros",
+        "Transporte de pasajeros",
+        "Transporte de pasajeros",
+        "Transporte de pasajeros"
+      ]
+    },
+    {
+      "field": "forma_juridica",
+      "label": "FORMA JURIDICA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "SOCIEDAD ANONIMA",
+        "SOCIEDAD POR ACCIONES SIMPLIFICADA",
+        "SOCIEDAD POR ACCIONES SIMPLIFICADA",
+        "ORGANIZACION DE ECONOMIA SOLIDARIA",
+        "SOCIEDAD ANONIMA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "razon_social",
+    "municipio",
+    "forma_juridica",
+    "actividad"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 232,
+  "download_count": 35
+}

@@ -1,0 +1,493 @@
+{
+  "generated_at": "2026-06-01T15:10:20.310420Z",
+  "datasets": [
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "totals": {
+        "rows": 70,
+        "raw": 48,
+        "geocode": 2,
+        "fallback": 20,
+        "dropped": 0,
+        "outside_after_resolution": 0,
+        "geocode_candidates": 22,
+        "geocode_resolved": 3
+      },
+      "municipalities": [
+        {
+          "municipality": "Apía",
+          "total": 5,
+          "raw": 4,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Balboa",
+          "total": 3,
+          "raw": 1,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Belén De Umbría",
+          "total": 5,
+          "raw": 4,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Guática",
+          "total": 5,
+          "raw": 3,
+          "geocode": 1,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "La Celia",
+          "total": 3,
+          "raw": 2,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "La Virginia",
+          "total": 6,
+          "raw": 4,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Marsella",
+          "total": 5,
+          "raw": 3,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Mistrató",
+          "total": 6,
+          "raw": 4,
+          "geocode": 1,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Pueblo Rico",
+          "total": 7,
+          "raw": 5,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Quinchia",
+          "total": 9,
+          "raw": 6,
+          "geocode": 0,
+          "fallback": 3,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Santa Rosa De Cabal",
+          "total": 9,
+          "raw": 8,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Santuario",
+          "total": 7,
+          "raw": 4,
+          "geocode": 0,
+          "fallback": 3,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        }
+      ]
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "totals": {
+        "rows": 60,
+        "raw": 9,
+        "geocode": 3,
+        "fallback": 48,
+        "dropped": 0,
+        "outside_after_resolution": 0,
+        "geocode_candidates": 57,
+        "geocode_resolved": 4
+      },
+      "municipalities": [
+        {
+          "municipality": "Apía",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Balboa",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Belén De Umbría",
+          "total": 1,
+          "raw": 1,
+          "geocode": 0,
+          "fallback": 0,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Dosquebradas",
+          "total": 12,
+          "raw": 1,
+          "geocode": 0,
+          "fallback": 11,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Guática",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "La Celia",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "La Virginia",
+          "total": 1,
+          "raw": 1,
+          "geocode": 0,
+          "fallback": 0,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Marsella",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Mistrató",
+          "total": 5,
+          "raw": 0,
+          "geocode": 1,
+          "fallback": 4,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Pereira",
+          "total": 30,
+          "raw": 5,
+          "geocode": 2,
+          "fallback": 23,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Pueblo Rico",
+          "total": 1,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 1,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Quinchia",
+          "total": 2,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Santa Rosa De Cabal",
+          "total": 2,
+          "raw": 0,
+          "geocode": 0,
+          "fallback": 2,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        },
+        {
+          "municipality": "Santuario",
+          "total": 1,
+          "raw": 1,
+          "geocode": 0,
+          "fallback": 0,
+          "dropped": 0,
+          "outside_after_resolution": 0
+        }
+      ]
+    }
+  ],
+  "low_confidence_cases": [
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Quinchia",
+      "join_key": "quinchia",
+      "source": "fallback",
+      "label": "IE AGROPECUARIO NARANJAL",
+      "address": "CGTO NARANJAL",
+      "raw_municipality": "QUINCH√çA",
+      "raw_georef": "(5.326591  -75.7821979)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Marsella",
+      "join_key": "marsella",
+      "source": "fallback",
+      "label": "IE AGRICOLA MARSELLA",
+      "address": "IND VEREDA ISABELA",
+      "raw_municipality": "MARSELLA",
+      "raw_georef": "(4.8889784  -75.9360742)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Quinchia",
+      "join_key": "quinchia",
+      "source": "fallback",
+      "label": "IE SANTA ELENA",
+      "address": "CGTO SANTA ELENA",
+      "raw_municipality": "QUINCH√çA",
+      "raw_georef": "(6.2061815  -75.4943703)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Pueblo Rico",
+      "join_key": "pueblo rico",
+      "source": "fallback",
+      "label": "IE INTERCULTURAL DOKABU",
+      "address": "VDA AGUITA - DOKABU",
+      "raw_municipality": "PUEBLO RICO",
+      "raw_georef": "(5.4222412  -76.0732248)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "La Virginia",
+      "join_key": "la virginia",
+      "source": "fallback",
+      "label": "IE ALFONSO LOPEZ PUMAREJO",
+      "address": "KR 6 14 14",
+      "raw_municipality": "LA VIRGINIA",
+      "raw_georef": "(4.7476822  -75.9148839)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Balboa",
+      "join_key": "balboa",
+      "source": "fallback",
+      "label": "IE TAMBORES",
+      "address": "VDA TAMBORES",
+      "raw_municipality": "BALBOA",
+      "raw_georef": "(4.9376497  -76.05873)"
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "La Virginia",
+      "join_key": "la virginia",
+      "source": "fallback",
+      "label": "CE BACHILLERATO EN BIENESTAR RURAL -LA VIRGINIA-",
+      "address": "CL 17 KR 10 ESQ (PEREIRA)",
+      "raw_municipality": "LA VIRGINIA",
+      "raw_georef": ""
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Santuario",
+      "join_key": "santuario",
+      "source": "fallback",
+      "label": "CE BACHILLERATO EN BIENESTAR RURAL -SANTUARIO-",
+      "address": "CL 17 KR 10 ESQ (PEREIRA)",
+      "raw_municipality": "SANTUARIO",
+      "raw_georef": ""
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Apía",
+      "join_key": "apia",
+      "source": "fallback",
+      "label": "CE BACHILLERATO EN BIENESTAR RURAL -APIA-",
+      "address": "CL 17 KR 10 ESQ (PEREIRA)",
+      "raw_municipality": "AP√çA",
+      "raw_georef": ""
+    },
+    {
+      "dataset_id": "qnhy-zizv",
+      "dataset": "Establecimientos Educativos Oficiales",
+      "municipality": "Balboa",
+      "join_key": "balboa",
+      "source": "fallback",
+      "label": "CE BACHILLERATO EN BIENESTAR RURAL -BALBOA-",
+      "address": "CL 17 KR 10 ESQ (PEREIRA)",
+      "raw_municipality": "BALBOA",
+      "raw_georef": ""
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Apía",
+      "join_key": "apia",
+      "source": "fallback",
+      "label": "SAN VICENTE DE PAÚL",
+      "address": "CARRERA 7  NUMERO 7 – 13. APIA",
+      "raw_municipality": "APIA",
+      "raw_georef": "{'human_address': '{\"address\": \"105264 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Balboa",
+      "join_key": "balboa",
+      "source": "fallback",
+      "label": "ESE HOSPITAL CRISTO REY DE BALBOA",
+      "address": "CARRERA 9 NUMERO 8-17",
+      "raw_municipality": "BALBOA",
+      "raw_georef": "{'human_address': '{\"address\": \"95139 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "PUESTO DE SALUD FRAILES",
+      "address": "BARRIO LARA BONILLA",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"812645 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "PUESTO DE SALUD EL BALSO",
+      "address": "BARRIO EL BALSO",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"815925 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "PUESTO DE SALUD EL JAPON",
+      "address": "BARRIO EL JAPON",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"816872 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "HOSPITAL SANTA MÓNICA",
+      "address": "CARRERA 19  CALLE 18  BARRIO SANTA MÓNICA",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"824126 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "IDIME",
+      "address": "CRA 17 N 10-33 BARRIO VALHER",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"825096 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "PUESTO DE SALUD LA BADEA",
+      "address": "BARRIO LA BADEA",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"825440 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "IPS SANFRANCISCO",
+      "address": "CARRERA 16 # 26-65. CENTRO COMERCIAL SAN FRANCISCO PISO 2",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"832752 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    },
+    {
+      "dataset_id": "8cw5-iyp3",
+      "dataset": "Puestos de vacunacion",
+      "municipality": "Dosquebradas",
+      "join_key": "dosquebradas",
+      "source": "fallback",
+      "label": "COMFAMILIAR",
+      "address": "EDIFICIO GUADALUPE",
+      "raw_municipality": "DOSQUEBRADAS",
+      "raw_georef": "{'human_address': '{\"address\": \"834188 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}'}"
+    }
+  ]
+}

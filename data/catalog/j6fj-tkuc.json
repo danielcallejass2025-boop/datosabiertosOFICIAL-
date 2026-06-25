@@ -1,0 +1,111 @@
+{
+  "dataset_id": "j6fj-tkuc",
+  "name": "Tasa de cobertura educativa en el Departamento de Risaralda.",
+  "description": "Es la relación entre el número de estudiantes matriculados que tienen la edad teórica para cursar los niveles educativos y el total de la población proyectada correspondiente a esa misma edad, en el Departamento de Risaralda.",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 1559,
+  "updated_at": "2025-09-28",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "educación",
+    "cobertura educativa",
+    "estudiantes matriculados",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "codigo_municipio",
+      "label": "Codigo_Municipio",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "66045",
+        "66075",
+        "66088",
+        "66318",
+        "66383"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "APÍA",
+        "BALBOA",
+        "BELÉN DE UMBRÍA",
+        "GUÁTICA",
+        "LA CELIA"
+      ]
+    },
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "2.024",
+        "2.024",
+        "2.024",
+        "2.024",
+        "2.024"
+      ]
+    },
+    {
+      "field": "variable",
+      "label": "Variable",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 10,
+      "sample": [
+        "COBERTURA BRUTA",
+        "COBERTURA BRUTA",
+        "COBERTURA BRUTA",
+        "COBERTURA BRUTA",
+        "COBERTURA BRUTA"
+      ]
+    },
+    {
+      "field": "tasa",
+      "label": "Tasa",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 197,
+      "sample": [
+        "0.7569",
+        "0.7962",
+        "0.8328",
+        "0.8403",
+        "0.8969"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "variable"
+  ],
+  "suggested_measures": [
+    "tasa"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 1084,
+  "download_count": 140
+}

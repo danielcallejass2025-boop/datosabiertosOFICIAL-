@@ -1,0 +1,130 @@
+{
+  "dataset_id": "jpr9-4ew8",
+  "name": "Casas de la Cultura y Bibliotecas",
+  "description": "Registros de establecimientos culturales (Casas de la Cultura y Bibliotecas Públicas) del Departamento de Risaralda",
+  "category": "Cultura",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 74,
+  "updated_at": "2025-08-31",
+  "publication_date": "2018-12-04",
+  "tags": [
+    "casa cultura",
+    "cultura",
+    "bilbioteca",
+    "bibliotecas"
+  ],
+  "columns": [
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 42,
+      "sample": [
+        "Biblioteca Publica",
+        "Biblioteca Publica",
+        "Biblioteca Publica",
+        "Biblioteca Publica",
+        "Biblioteca Publica"
+      ]
+    },
+    {
+      "field": "director_a",
+      "label": "DIRECTOR/A",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 72,
+      "sample": [
+        "Víctor Olmos Acosta",
+        "Wilson Florez Valencia",
+        "Leidy Yohanna Echavarría",
+        "Lina Margarita Quiroz Quintero",
+        "Adriana María Grisales Franco"
+      ]
+    },
+    {
+      "field": "correos_electronicos",
+      "label": "CORREOS ELECTRONICOS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 72,
+      "sample": [
+        "volmos@comfamiliar.edu.co",
+        "wflorez@comfamiliar.edu.co",
+        "lechavarria@comfamiliar.edu.co",
+        "lquiroz@comfamiliar.edu.co",
+        "agrisales@comfamiliar.edu.co"
+      ]
+    },
+    {
+      "field": "telefono_fijo",
+      "label": "TELEFONO FIJO",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 72,
+      "sample": [
+        "3373127 Ext  2909",
+        "3135600 Ext  2453  3135638",
+        "3684219",
+        "3609375",
+        "3686537"
+      ]
+    },
+    {
+      "field": "direcci_n",
+      "label": "DIRECCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 34,
+      "sample": [
+        "Guayacanes Ciudela Cuba",
+        "Comfamiliar Risaralda  Cra 5 21- 48 Piso 2",
+        "Calle 15  Cra 8 Avenida de la Caña Casa de la Cultura",
+        "Cra 7 Calle 8 Casa de la Cultura",
+        "Calle 9  Cra 9 Casa de la Cultura"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "La Virginia",
+        "Apia",
+        "Marsella"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "correos_electronicos",
+    "direcci_n",
+    "director_a",
+    "tipo",
+    "municipio"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 7262,
+  "download_count": 1079
+}

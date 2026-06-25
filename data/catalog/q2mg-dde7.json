@@ -1,0 +1,126 @@
+{
+  "dataset_id": "q2mg-dde7",
+  "name": "Miembros de la Comisión Regional de Competitividad",
+  "description": "Este conjunto contiene información sobre los integrantes de la Comisión Regional de Competitividad de Risaralda, incluyendo datos personales, cargos, entidades a las que pertenecen, y medios de contacto.",
+  "category": "Comercio, Industria y Turismo",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 84,
+  "updated_at": "2025-09-28",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "competitividad",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "nombre",
+      "label": "Nombre",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 84,
+      "sample": [
+        "Alfonso Guerrero Remolina",
+        "Iván Muñoz",
+        "Óscar Sanabria Chica",
+        "Leandro Jaramillo Rivera",
+        "Geovanny Ducuara"
+      ]
+    },
+    {
+      "field": "cargo",
+      "label": "Cargo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 37,
+      "sample": [
+        "Gerente General",
+        "Director",
+        "Director",
+        "Gerente",
+        "Secretario Desarrollo Económico"
+      ]
+    },
+    {
+      "field": "entidad_empresa",
+      "label": "Empresa",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 79,
+      "sample": [
+        "ABB",
+        "Acopi",
+        "Agua y Aseo de Risaralda",
+        "Aguas y Aguas",
+        "Alcaldía de Dosquebradas"
+      ]
+    },
+    {
+      "field": "telefono_entidad",
+      "label": "Telefono_Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 83,
+      "sample": [
+        "3128138571",
+        "3455884",
+        "313 7206886",
+        "3104036865",
+        "6063515333"
+      ]
+    },
+    {
+      "field": "correo_electronico",
+      "label": "Correo Electronico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 83,
+      "sample": [
+        "alfonso.guerrero@co.abb.com",
+        "direccion@acopicentrooccidente.org",
+        "contacto@eaar.gov.co",
+        "ljaramillo@aguasyaguas.com.co leandrojaramillo@gmail.com",
+        "geovanny.ducuara@dosquebradas.gov.co"
+      ]
+    },
+    {
+      "field": "tipo_de_institucio",
+      "label": "Entidad - Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "Dosquebradas",
+        "CRC",
+        "Gobernación",
+        "Pereira",
+        "Dosquebradas"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "cargo",
+    "entidad_empresa",
+    "tipo_de_institucio"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": null,
+  "has_api": true,
+  "view_count": 2732,
+  "download_count": 1615
+}

@@ -1,0 +1,111 @@
+{
+  "dataset_id": "s3ut-tjc6",
+  "name": "Distribuidores y bodegas registrados en el departamento de Risaralda",
+  "description": "Empresas que se encuentran registradas en el Departamento de Risaralda con el objeto de distribuir Licor como bodegas",
+  "category": "Hacienda y Crédito Público",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 284,
+  "updated_at": "2025-07-31",
+  "publication_date": "2025-07-31",
+  "tags": [
+    "licores",
+    "bodegas",
+    "empresas",
+    "hacienda y crédito público"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "DOS QUEBRADAS",
+        "PEREIRA",
+        "PEREIRA",
+        "DOS QUEBRADAS",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "empresa",
+      "label": "Empresa",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 64,
+      "sample": [
+        "1000D SPIRITS S.A.S.",
+        "ALMACENES EXITO S.A",
+        "ALMACENES EXITO S.A",
+        "ALMACENES EXITO S.A",
+        "ALMACENES EXITO S.A"
+      ]
+    },
+    {
+      "field": "nombre_bodega",
+      "label": "Nombre Bodega",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 132,
+      "sample": [
+        "160AV FERROCARRIL",
+        "325BODEGA EXITO",
+        "124ALMACENES EXITO S.A.",
+        "029ALMACENES EXITO S.A.",
+        "325BODEGA EXITO"
+      ]
+    },
+    {
+      "field": "direcci_n",
+      "label": "Dirección",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 127,
+      "sample": [
+        "CRA 10 NO 31B-28 58 AV FERROCARRIL",
+        "PREDIO LA GITANA KM 0 VIA CERRITOS",
+        "CRA 10 # 14-71",
+        "AV. SIMON BOLIVAR CRA 16 CLLE 34",
+        "PREDIO LA GITANA KM 0 VIA CERRITOS"
+      ]
+    },
+    {
+      "field": "tel_fono",
+      "label": "Teléfono",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 50,
+      "sample": [
+        "3250969 / 7830",
+        "3221446",
+        "3250969 / 7830",
+        "3221446",
+        "N/A"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "empresa",
+    "municipio"
+  ],
+  "suggested_measures": [
+    "tel_fono"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 1066,
+  "download_count": 1022
+}

@@ -1,0 +1,258 @@
+{
+  "dataset_id": "3yrk-kimr",
+  "name": "Vista población afiliados régimen contributivo – Risaralda",
+  "description": "Esta vista presenta la información de la población afiliada al régimen contributivo del Sistema General de Seguridad Social en Salud (SGSSS) en el departamento de Risaralda.",
+  "category": "Salud y Protección Social",
+  "attribution": "Alcaldía de Belén de Umbría, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 16027,
+  "updated_at": "2026-05-04",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "régimen contributivo",
+    "salud"
+  ],
+  "columns": [
+    {
+      "field": "tps_gnr_nombre",
+      "label": "Género",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Femenino",
+        "Masculino",
+        "Femenino",
+        "Masculino",
+        "Femenino"
+      ]
+    },
+    {
+      "field": "tps_grp_etr_id",
+      "label": "Grupo etario",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "19 a 45",
+        "65 a 70",
+        "50 a 55",
+        "15 a 19",
+        "60 a 65"
+      ]
+    },
+    {
+      "field": "ent_id",
+      "label": "Código de la entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "EPS037",
+        "EPS017",
+        "EPS037",
+        "EPS037",
+        "ESSC62"
+      ]
+    },
+    {
+      "field": "ent_nombre",
+      "label": "Nombre de la entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "NUEVA EPS S.A.",
+        "EPS FAMISANAR S.A.S.",
+        "NUEVA EPS S.A.",
+        "NUEVA EPS S.A.",
+        "ASMET SALUD EPS S.A.S. -CM"
+      ]
+    },
+    {
+      "field": "tps_rgm_nombre",
+      "label": "Régimen",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Contributivo",
+        "Contributivo",
+        "Contributivo",
+        "Contributivo",
+        "Contributivo"
+      ]
+    },
+    {
+      "field": "tps_afl_nombre",
+      "label": "Tipo de afiliado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "BENEFICIARIO",
+        "COTIZANTE",
+        "COTIZANTE",
+        "COTIZANTE",
+        "COTIZANTE"
+      ]
+    },
+    {
+      "field": "tps_est_afl_nombre",
+      "label": "Estado del afiliado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Activo",
+        "Activo",
+        "Activo",
+        "Activo",
+        "Activo"
+      ]
+    },
+    {
+      "field": "tps_cnd_bnf_nombre",
+      "label": "Condición del beneficiario",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "NO APLICA",
+        "NO APLICA",
+        "NO APLICA",
+        "NO APLICA",
+        "NO APLICA"
+      ]
+    },
+    {
+      "field": "zns_nombre",
+      "label": "Zona de Afiliación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "Urbana",
+        "Urbana",
+        "Rural",
+        "Rural - Dispersal",
+        "Urbana"
+      ]
+    },
+    {
+      "field": "dpr_nombre",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "mnc_nombre",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "MARSELLA",
+        "SANTA ROSA DE CABAL",
+        "DOS QUEBRADAS",
+        "DOS QUEBRADAS",
+        "BELEN DE UMBRIA"
+      ]
+    },
+    {
+      "field": "tps_nvl_ssb_id",
+      "label": "tps_nvl_ssb_id",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "2",
+        "1",
+        "N",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "field": "tps_grp_pbl_id",
+      "label": "Nivel del Sisbén",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "POBLACIÓN CON SISBEN",
+        "POBLACIÓN CON SISBEN",
+        "VÍCTIMAS DEL CONFLICTO ARMADO INTERNO",
+        "POBLACIÓN CON SISBEN",
+        "POBLACIÓN CON SISBEN"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad de registros",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 36,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "mnc_nombre",
+    "ent_id",
+    "ent_nombre",
+    "tps_grp_etr_id",
+    "tps_grp_pbl_id",
+    "zns_nombre"
+  ],
+  "suggested_measures": [
+    "tps_nvl_ssb_id",
+    "cantidad"
+  ],
+  "suggested_temporal": null,
+  "map_field": null,
+  "has_api": true,
+  "view_count": 532,
+  "download_count": 7
+}

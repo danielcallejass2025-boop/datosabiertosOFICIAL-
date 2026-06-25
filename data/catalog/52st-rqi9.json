@@ -1,0 +1,193 @@
+{
+  "dataset_id": "52st-rqi9",
+  "name": "Zonas WiFi Gratuitas del Departamento de Risaralda",
+  "description": "Este conjunto de datos contiene la información georreferenciada de las zonas WiFi gratuitas habilitadas en los municipios del Departamento de Risaralda.",
+  "category": "Ciencia, Tecnología e Innovación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 70,
+  "updated_at": "2025-08-27",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "zonas wifi",
+    "conectividad",
+    "redes"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "Apia",
+        "Apia",
+        "Apia",
+        "Apia",
+        "Balboa"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "ubicaci_n",
+      "label": "Ubicación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 60,
+      "sample": [
+        "Galer√≠a",
+        "Parque Principal",
+        "Jordan√≠a - Corregimiento O Centro Poblado",
+        "Vereda La Mar√¨a - Apia",
+        "Parque Principal"
+      ]
+    },
+    {
+      "field": "tipo_de_enlace",
+      "label": "Tipo de Enlace",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Radio enlace",
+        "Radio enlace",
+        "Radio enlace",
+        "Radio enlace",
+        "Radio enlace"
+      ]
+    },
+    {
+      "field": "georreferenciacion",
+      "label": "Georreferenciación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 65,
+      "sample": [
+        "(5.10562  -75.94199)",
+        "(5.10666  -75.94239)",
+        "(5.145233  -75.962802)",
+        "(5.12027  -75.94832)",
+        "(4.948996  -75.95797)"
+      ]
+    },
+    {
+      "field": "zona",
+      "label": "Zona",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "URBANA",
+        "URBANA",
+        "RURAL",
+        "RURAL",
+        "URBANA"
+      ]
+    },
+    {
+      "field": "tipo_de_acceso",
+      "label": "Tipo de Acceso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Potal cautivo con unico registro",
+        "Potal cautivo con unico registro",
+        "Potal cautivo con unico registro",
+        "Potal cautivo con unico registro",
+        "Potal cautivo con unico registro"
+      ]
+    },
+    {
+      "field": "entidad_responsable_o",
+      "label": "Entidad responsable o administradora",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Gobernaci√≥n de Risaralda",
+        "Gobernaci√≥n de Risaralda",
+        "Gobernaci√≥n de Risaralda",
+        "Gobernaci√≥n de Risaralda",
+        "Gobernaci√≥n de Risaralda"
+      ]
+    },
+    {
+      "field": "cobertura_aproximada",
+      "label": "Cobertura aproximada",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2500 MT2",
+        "2500 MT2",
+        "2500 MT2",
+        "2500 MT2",
+        "2500 MT2"
+      ]
+    },
+    {
+      "field": "abcho_banda_por_zw",
+      "label": "Abcho Banda por ZW",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "20 MG",
+        "20 MG",
+        "20 MG",
+        "20 MG",
+        "20 MG"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "georreferenciacion",
+    "ubicaci_n",
+    "municipio",
+    "tipo_de_enlace",
+    "zona"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 555,
+  "download_count": 85
+}

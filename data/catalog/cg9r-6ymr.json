@@ -1,0 +1,111 @@
+{
+  "dataset_id": "cg9r-6ymr",
+  "name": "Aprobación en los diferentes niveles educativos oficiales en el Departamento de Risaralda",
+  "description": "Alumnos matriculados que acreditaron los conocimientos requeridos en los programas educativos de determinado nivel y son promovidos al siguiente nivel académico.",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 458,
+  "updated_at": "2025-08-31",
+  "publication_date": "2022-10-11",
+  "tags": [
+    "educación",
+    "aprobación escolar",
+    "departamento de risaralda",
+    "estudiantes matriculados"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "Apía",
+        "Balboa",
+        "Belén de Umbría",
+        "Guática",
+        "La Celia"
+      ]
+    },
+    {
+      "field": "tema",
+      "label": "Tema",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Aprobados",
+        "Aprobados",
+        "Aprobados",
+        "Aprobados",
+        "Aprobados"
+      ]
+    },
+    {
+      "field": "nivel",
+      "label": "Nivel",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "Transición",
+        "Transición",
+        "Transición",
+        "Transición",
+        "Transición"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 188,
+      "sample": [
+        "100",
+        "49",
+        "226",
+        "117",
+        "55"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "nivel"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 614,
+  "download_count": 120
+}

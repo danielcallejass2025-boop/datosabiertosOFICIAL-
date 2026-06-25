@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RISDATA · Datos Abiertos Risaralda</title>
+    <link rel="icon" type="image/jpeg" href="/static/img/escudo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/vendor/ol.css" />
+    <link rel="stylesheet" href="/static/styles.css?v=20260602b" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <nav class="site-topbar">
+        <a class="site-topbar-brand" href="/">
+          <img class="site-topbar-logo" src="/static/img/escudo.jpg" alt="Escudo Risaralda" />
+          <span class="site-topbar-title">
+            <strong>RISDATA</strong>
+            <span>Datos Abiertos · Risaralda</span>
+          </span>
+        </a>
+        <div class="site-topbar-nav">
+          <a href="/#inicio" data-home-view="inicio" class="active">Inicio</a>
+          <a href="/#bases" data-home-view="bases">Bases de datos</a>
+          <a href="/#monitoreo" data-home-view="monitoreo">Monitoreo</a>
+        </div>
+      </nav>
+
+      <header id="inicio" class="site-header home-section" data-home-sections="inicio">
+        <div class="site-intro">
+          <p class="section-kicker">Plataforma institucional de datos</p>
+          <h2>RISDATA consolida información pública para análisis, seguimiento y toma de decisiones en el departamento de Risaralda.</h2>
+          <p class="hero-text">
+            La interfaz organiza fuentes oficiales en un entorno de consulta clara, con trazabilidad por dataset, comparativos territoriales y acceso estructurado para equipos técnicos, directivos y ciudadanía.
+          </p>
+          <p class="hero-text">
+            Desde INICIO puedes entender el alcance de la plataforma, su valor institucional y las capacidades analíticas disponibles para fortalecer planeación, control y transparencia.
+          </p>
+        </div>
+        <div class="site-overview-grid">
+          <article class="site-overview-card">
+            <span class="site-overview-label">Alcance</span>
+            <strong>Integración de datos oficiales</strong>
+            <p>Conjuntos públicos agrupados por sector para facilitar lectura transversal y gestión territorial.</p>
+          </article>
+          <article class="site-overview-card">
+            <span class="site-overview-label">Gestión</span>
+            <strong>Analítica para decisiones</strong>
+            <p>Indicadores, cruces y tendencias para priorizar acciones institucionales basadas en evidencia.</p>
+          </article>
+          <article class="site-overview-card">
+            <span class="site-overview-label">Operación</span>
+            <strong>Consulta y exportación estructurada</strong>
+            <p>Catálogo por dependencias, panel por base y salidas reutilizables para reportes y control.</p>
+          </article>
+        </div>
+      </header>
+
+      <section class="catalog-shell home-section" data-home-sections="bases">
+        <div class="catalog-copy">
+          <p class="eyebrow">Tablero de bases</p>
+          <h1>Selecciona una base de datos</h1>
+          <p id="catalog-description" class="hero-text">
+            El tablero muestra las bases integradas en el backend. Al hacer clic en cualquier cuadro se abre primero la ficha informativa del dataset, y desde allí puedes entrar a interfaces separadas para dashboard y descargas.
+          </p>
+          <p class="panel-note">Explora el catálogo por tarjetas de dependencia y abre cada base con un solo clic.</p>
+        </div>
+        <div class="catalog-sidekick">
+          <div class="catalog-stat">
+            <span class="hero-label">Bases disponibles</span>
+            <strong id="catalog-count">14</strong>
+          </div>
+          <div class="catalog-stat catalog-stat-accent">
+            <span class="hero-label">Navegación</span>
+            <strong>Catálogo por dependencias</strong>
+            <p>Separación visual clara por sector, con tarjetas profesionales y lectura rápida.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="monitor" class="live-monitor home-section" data-home-sections="monitoreo" aria-live="polite">
+        <div class="panel-header">
+          <div>
+            <p class="section-kicker">Monitoreo en vivo</p>
+            <h2>Visualizaciones y descargas generales</h2>
+          </div>
+          <div class="live-monitor-actions">
+            <p id="live-last-updated" class="panel-note">Actualizando métricas...</p>
+            <a id="catalog-ranking-download" class="primary-button catalog-download-link" href="/api/catalog/ranking.xlsx" download>
+              <span class="catalog-download-icon" aria-hidden="true">⬇</span>
+              <span class="catalog-download-text">Descargar ranking (Excel)</span>
+            </a>
+            <button id="live-refresh-button" class="ghost-button" type="button">Actualizar ahora</button>
+          </div>
+        </div>
+        <div id="live-kpis" class="live-kpi-grid"></div>
+        <div class="live-ranking-layout">
+          <article class="live-ranking-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Top general</p>
+              <h3>Más visualizadas</h3>
+            </div>
+            <div id="live-top-views" class="live-ranking-list"></div>
+          </article>
+          <article class="live-ranking-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Top general</p>
+              <h3>Más descargadas</h3>
+            </div>
+            <div id="live-top-downloads" class="live-ranking-list"></div>
+          </article>
+          <article class="live-ranking-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Dependencias</p>
+              <h3>Más visualizadas</h3>
+            </div>
+            <div id="live-top-category-views" class="live-ranking-list"></div>
+          </article>
+          <article class="live-ranking-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Dependencias</p>
+              <h3>Más descargadas</h3>
+            </div>
+            <div id="live-top-category-downloads" class="live-ranking-list"></div>
+          </article>
+        </div>
+        <div class="live-insights-layout">
+          <article class="live-insight-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Tendencia temporal</p>
+              <h3>Lecturas recientes</h3>
+            </div>
+            <div id="live-trend-chart" class="live-trend-chart"></div>
+            <div class="live-trend-legend" aria-hidden="true">
+              <span class="live-trend-item views">
+                <span class="live-trend-dot"></span>
+                <span>Visualizaciones</span>
+              </span>
+              <span class="live-trend-item downloads">
+                <span class="live-trend-dot"></span>
+                <span>Descargas</span>
+              </span>
+            </div>
+            <p id="live-trend-note" class="panel-note">Calculando tendencia del catálogo...</p>
+          </article>
+
+          <article class="live-insight-card">
+            <div class="live-ranking-head">
+              <p class="section-kicker">Participación</p>
+              <h3>Peso por dependencia</h3>
+            </div>
+            <div class="live-donut-layout">
+              <div id="live-category-share-ring" class="live-donut-ring" role="img" aria-label="Participación por dependencia"></div>
+              <div id="live-category-share-legend" class="live-donut-legend"></div>
+            </div>
+            <p id="live-category-share-note" class="panel-note">Calculando distribución por dependencia...</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-panel home-section" data-home-sections="inicio">
+        <div class="about-grid">
+          <article class="about-card">
+            <p class="section-kicker">Valor institucional</p>
+            <h2>Inteligencia de datos para planeación y control territorial</h2>
+            <p class="hero-text">
+              RISDATA fortalece la gestión pública al centralizar datos abiertos en una interfaz orientada a evidencia, seguimiento de resultados y lectura ejecutiva para decisiones oportunas.
+            </p>
+          </article>
+          <article class="about-card">
+            <p class="section-kicker">Capacidades de la plataforma</p>
+            <ul class="about-bullets">
+              <li>Catálogo temático con ficha informativa y navegación por cada dataset.</li>
+              <li>Paneles analíticos con cruces, tendencias, filtros y enfoque territorial.</li>
+              <li>Vista de monitoreo dedicada para seguimiento de visualizaciones y descargas.</li>
+              <li>Exportaciones estructuradas para reporte, auditoría y reutilización técnica.</li>
+            </ul>
+          </article>
+          <article class="about-card">
+            <p class="section-kicker">Uso estratégico</p>
+            <p class="hero-text">
+              La solución está diseñada para áreas de planeación, observatorios, control interno, sectoriales y ciudadanía activa que requieren datos confiables para análisis continuo.
+            </p>
+            <p class="hero-text">
+              Su arquitectura permite pasar de la consulta general a la exploración detallada por base, manteniendo consistencia visual, trazabilidad y lectura técnica en todo el flujo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog-panel home-section" id="bases" data-home-sections="bases">
+        <div class="panel-header">
+          <div>
+            <p class="section-kicker">Bases</p>
+            <h2>Catálogo por dependencia</h2>
+          </div>
+          <p id="active-dataset-note" class="panel-note">Haz clic en una dependencia para abrir una interfaz independiente con sus bases de datos.</p>
+        </div>
+        <div class="catalog-searchbar">
+          <label class="search-field" for="dataset-search">
+            <span>Buscar base</span>
+            <input id="dataset-search" type="search" placeholder="Escribe nombre, id o dependencia" autocomplete="off" />
+          </label>
+          <p id="search-results-note" class="panel-note">14 bases visibles.</p>
+        </div>
+        <div id="dataset-cards" class="catalog-categories"></div>
+      </section>
+
+      <div id="dataset-detail" class="detail-view hidden">
+        <div class="detail-toolbar">
+          <div class="detail-toolbar-primary">
+            <button id="back-to-board" class="ghost-button detail-back-button" type="button">
+              <span class="detail-back-icon" aria-hidden="true">←</span>
+              <span>Volver al tablero</span>
+            </button>
+            <nav class="detail-toolbar-links" aria-label="Secciones de la base de datos">
+              <a id="info-link" class="toolbar-link" href="#">Información</a>
+              <a id="dashboard-link" class="toolbar-link" href="#">Dashboard</a>
+              <a id="downloads-link" class="toolbar-link" href="#">Descargas</a>
+            </nav>
+          </div>
+          <p id="detail-toolbar-note" class="panel-note">Vista ejecutiva del dataset seleccionado.</p>
+        </div>
+
+        <header class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Detalle del dataset</p>
+            <h1 id="dataset-name">Cargando dataset...</h1>
+            <p id="dataset-description" class="hero-text"></p>
+          </div>
+          <div class="hero-panel">
+            <div class="hero-meta">
+              <span class="hero-label">Dataset</span>
+              <strong id="dataset-id">qpck-vajt</strong>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-label">Actualizado</span>
+              <strong id="rows-updated-at">--</strong>
+            </div>
+            <div class="hero-meta">
+              <span class="hero-label">Publicacion</span>
+              <strong id="publication-date">--</strong>
+            </div>
+          </div>
+        </header>
+
+        <section id="info-section" class="panel info-panel" data-page-view="info">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Información</p>
+              <h2>Ficha completa de la base de datos</h2>
+            </div>
+            <p id="info-lead" class="panel-note"></p>
+          </div>
+          <div class="info-layout">
+            <article class="info-callout">
+              <p class="section-kicker">De qué trata</p>
+              <h3 id="info-title">Resumen del dataset</h3>
+              <p id="dataset-summary" class="hero-text"></p>
+              <p id="dataset-analysis-summary" class="helper-text"></p>
+            </article>
+            <div class="info-stack">
+              <article class="info-card">
+                <p class="section-kicker">Contexto institucional</p>
+                <div id="dataset-context" class="info-list"></div>
+              </article>
+              <article class="info-card">
+                <p class="section-kicker">Cómo explorarla</p>
+                <ul id="dataset-highlights" class="info-bullets"></ul>
+              </article>
+            </div>
+          </div>
+          <div id="dataset-tags" class="dataset-card-meta"></div>
+        </section>
+
+        <main id="dashboard-section" class="dashboard-grid" data-page-view="dashboard">
+        <section id="overview-panel" class="panel panel-wide">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Resumen</p>
+              <h2 id="overview-section-title">Vista general del dataset</h2>
+            </div>
+            <p id="dataset-source" class="panel-note"></p>
+          </div>
+          <div id="metrics-grid" class="metrics-grid"></div>
+        </section>
+
+        <section id="controls-panel" class="panel panel-tall">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Exploracion</p>
+              <h2 id="controls-section-title">Controles de muestra</h2>
+            </div>
+            <button id="refresh-button" class="primary-button" type="button">Actualizar</button>
+          </div>
+          <div class="controls-grid">
+            <label id="sample-size-field" class="control-field">
+              <span>Muestra actual</span>
+              <select id="sample-size"></select>
+            </label>
+            <label class="control-field">
+              <span>Dimension</span>
+              <select id="dimension-field"></select>
+            </label>
+            <label class="control-field">
+              <span>Medida</span>
+              <select id="measure-field"></select>
+            </label>
+          </div>
+          <p id="sample-note" class="helper-text"></p>
+          <p id="query-note" class="helper-note"></p>
+        </section>
+
+        <section id="primary-chart-panel" class="panel panel-full">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Visualizacion</p>
+              <h2 id="chart-section-title">Top categorias en la muestra cargada</h2>
+            </div>
+            <p id="chart-note" class="panel-note"></p>
+          </div>
+          <div id="chart-empty" class="empty-state hidden">No hay datos suficientes para construir la vista.</div>
+          <div class="chart-dual-layout">
+            <div id="chart-bars" class="bars-list"></div>
+            <div id="chart-donut-wrapper" class="donut-wrapper hidden">
+              <div id="chart-donut" class="donut-chart"></div>
+              <ul id="chart-donut-legend" class="donut-legend"></ul>
+            </div>
+          </div>
+        </section>
+
+        <section id="heatmap-section" class="panel panel-mid hidden">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Intensidad</p>
+              <h2 id="heatmap-title">Mapa de calor: dimensión x periodo</h2>
+            </div>
+            <p id="heatmap-note" class="panel-note"></p>
+          </div>
+          <div id="heatmap-empty" class="empty-state hidden">No hay suficientes cruces entre dimensión y periodo para construir el mapa de calor.</div>
+          <div id="heatmap-grid" class="heatmap-grid"></div>
+        </section>
+
+        <section id="secondary-chart-section" class="panel panel-mid hidden">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Comparativo</p>
+              <h2 id="secondary-chart-title">Cruce complementario</h2>
+            </div>
+            <p id="secondary-chart-note" class="panel-note"></p>
+          </div>
+          <div id="secondary-chart-empty" class="empty-state hidden">No hay una dimensión complementaria suficiente para esta base.</div>
+          <div id="secondary-chart-bars" class="bars-list"></div>
+        </section>
+
+        <section id="trend-chart-section" class="panel panel-mid hidden">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Tendencia</p>
+              <h2 id="trend-chart-title">Evolución del dataset</h2>
+            </div>
+            <p id="trend-chart-note" class="panel-note"></p>
+          </div>
+          <div id="trend-chart-empty" class="empty-state hidden">No hay una dimensión temporal o de vigencia suficiente para construir esta tendencia.</div>
+          <div id="trend-chart-bars" class="bars-list"></div>
+        </section>
+
+        <section id="map-section" class="panel panel-full hidden">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Croquis interactivo</p>
+              <h2 id="map-section-title">Risaralda por municipio</h2>
+            </div>
+            <p id="map-status" class="panel-note"></p>
+          </div>
+          <div id="map-controls" class="map-controls-grid hidden">
+            <label id="map-indicator-field" class="control-field hidden">
+              <span id="map-indicator-label">Indicador</span>
+              <select id="map-indicator"></select>
+            </label>
+            <label id="map-year-field" class="control-field hidden">
+              <span id="map-year-label">Año</span>
+              <select id="map-year"></select>
+            </label>
+          </div>
+          <div id="map-empty" class="empty-state hidden">No hay datos geográficos para representar esta tabla.</div>
+          <div class="map-layout">
+            <div class="map-stage">
+              <div id="map-canvas" class="map-canvas"></div>
+            </div>
+            <div class="map-support-grid">
+              <div class="map-summary-grid">
+                <article class="map-summary-card">
+                  <span class="map-summary-label">Municipios activos</span>
+                  <strong id="map-active-count">--</strong>
+                </article>
+                <article class="map-summary-card">
+                  <span class="map-summary-label">Valor máximo</span>
+                  <strong id="map-max-value">--</strong>
+                </article>
+                <article class="map-summary-card">
+                  <span class="map-summary-label">Líder actual</span>
+                  <strong id="map-top-entity">--</strong>
+                </article>
+              </div>
+              <div class="table-shell map-table-shell">
+                <table>
+                  <thead>
+                    <tr id="map-table-header"></tr>
+                  </thead>
+                  <tbody id="map-table-body"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="rows-panel" class="panel panel-full">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Filas</p>
+              <h2 id="rows-section-title">Registros del dataset</h2>
+            </div>
+            <p id="rows-section-note" class="panel-note">Tabla conectada directamente con la base de datos seleccionada.</p>
+          </div>
+          <div id="rows-empty" class="empty-state hidden">No hay registros disponibles para esta base con la configuración actual.</div>
+          <div id="rows-table-shell" class="table-shell">
+            <table>
+              <thead>
+                <tr id="rows-header"></tr>
+              </thead>
+              <tbody id="rows-body"></tbody>
+            </table>
+          </div>
+        </section>
+        </main>
+
+        <section id="exports-section" class="panel downloads-panel" data-page-view="downloads">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Exportacion</p>
+              <h2>Descargas disponibles</h2>
+            </div>
+          </div>
+          <div class="downloads-live-shell" aria-live="polite">
+            <div class="downloads-live-head">
+              <div>
+                <p class="section-kicker">Estado en vivo</p>
+                <h3>Visualizaciones y descargas del dataset</h3>
+              </div>
+              <p id="dataset-live-last-updated" class="panel-note">Actualizando métricas...</p>
+            </div>
+            <div id="dataset-live-kpis" class="live-kpi-grid compact"></div>
+            <div class="dataset-live-progress-grid">
+              <article class="live-progress-card">
+                <span class="live-progress-label">Intensidad de visualizaciones</span>
+                <div class="live-progress-track">
+                  <div id="dataset-live-view-progress" class="live-progress-fill"></div>
+                </div>
+                <strong id="dataset-live-view-rank">--</strong>
+              </article>
+              <article class="live-progress-card">
+                <span class="live-progress-label">Intensidad de descargas</span>
+                <div class="live-progress-track">
+                  <div id="dataset-live-download-progress" class="live-progress-fill"></div>
+                </div>
+                <strong id="dataset-live-download-rank">--</strong>
+              </article>
+            </div>
+          </div>
+          <div id="download-actions" class="download-actions"></div>
+        </section>
+      </div>
+    </div>
+
+    <template id="dataset-card-template">
+      <button class="dataset-card" type="button">
+        <strong class="dataset-card-title"></strong>
+        <div class="dataset-card-footer">
+          <div class="dataset-card-stats"></div>
+          <div class="dataset-card-meta"></div>
+        </div>
+      </button>
+    </template>
+
+    <template id="metric-template">
+      <article class="metric-card">
+        <span class="metric-label"></span>
+        <strong class="metric-value"></strong>
+        <p class="metric-subtitle"></p>
+        <div class="metric-sparkline"></div>
+      </article>
+    </template>
+
+    <script src="/static/vendor/ol.js" defer></script>
+    <script src="/static/app.js?v=20260602b" defer></script>
+  </body>
+</html>

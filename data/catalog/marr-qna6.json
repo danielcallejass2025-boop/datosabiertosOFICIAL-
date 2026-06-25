@@ -1,0 +1,258 @@
+{
+  "dataset_id": "marr-qna6",
+  "name": "VISTA EMPRESAS MÁS GRANDES DEL DEPARTAMENTO DE RISARALDA",
+  "description": "Coo de datos que presenta información sobre las empresas más grandes del departamento de Risaralda, según sus ingresos operacionales, activos, patrimonio y número de empleados, reportados ante la Superintendencia de Sociedades.",
+  "category": "Comercio, Industria y Turismo",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 671,
+  "updated_at": "2025-11-28",
+  "publication_date": "2025-10-26",
+  "tags": [
+    "empresas",
+    "industria y comercio",
+    "superintendencia de sociedades"
+  ],
+  "columns": [
+    {
+      "field": "nit",
+      "label": "NIT",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 169,
+      "sample": [
+        "816001182",
+        "891410137",
+        "891400378",
+        "891408584",
+        "891401705"
+      ]
+    },
+    {
+      "field": "raz_n_social",
+      "label": "RAZÓN SOCIAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 169,
+      "sample": [
+        "AUDIFARMA S.A.",
+        "SUZUKI MOTOR DE COLOMBIA S.A.",
+        "PAPELES NACIONALES S.A.",
+        "FRISBY S.A. BIC",
+        "INGENIO RISARALDA S.A."
+      ]
+    },
+    {
+      "field": "supervisor",
+      "label": "SUPERVISOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "SUPERSOCIEDADES",
+        "SUPERSOCIEDADES",
+        "SUPERSOCIEDADES",
+        "SUPERSOCIEDADES",
+        "SUPERSOCIEDADES"
+      ]
+    },
+    {
+      "field": "regi_n",
+      "label": "REGIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "EJE CAFETERO",
+        "EJE CAFETERO",
+        "EJE CAFETERO",
+        "EJE CAFETERO",
+        "EJE CAFETERO"
+      ]
+    },
+    {
+      "field": "departamento_domicilio",
+      "label": "DEPARTAMENTO DOMICILIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "ciudad_domicilio",
+      "label": "CIUDAD DOMICILIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "ciiu",
+      "label": "CIIU",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 82,
+      "sample": [
+        "4645.00",
+        "3091.00",
+        "1709.00",
+        "5612.00",
+        "1071.00"
+      ]
+    },
+    {
+      "field": "macrosector",
+      "label": "MACROSECTOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "COMERCIO",
+        "MANUFACTURA",
+        "MANUFACTURA",
+        "SERVICIOS",
+        "MANUFACTURA"
+      ]
+    },
+    {
+      "field": "ingresos_operacionales",
+      "label": "INGRESOS OPERACIONALES",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 43,
+      "sample": [
+        "$3.50",
+        "$0.99",
+        "$0.85",
+        "$0.71",
+        "$0.53"
+      ]
+    },
+    {
+      "field": "ganancia_p_rdida",
+      "label": "GANANCIA (PÉRDIDA)",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "$0.05",
+        "$0.06",
+        "$0.00",
+        "$0.04",
+        "$0.05"
+      ]
+    },
+    {
+      "field": "total_activos",
+      "label": "TOTAL ACTIVOS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 38,
+      "sample": [
+        "$2.40",
+        "$0.75",
+        "$0.80",
+        "$0.42",
+        "$0.56"
+      ]
+    },
+    {
+      "field": "total_pasivos",
+      "label": "TOTAL PASIVOS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 29,
+      "sample": [
+        "$2.20",
+        "$0.20",
+        "$0.54",
+        "$0.35",
+        "$0.33"
+      ]
+    },
+    {
+      "field": "total_patrimonio",
+      "label": "TOTAL PATRIMONIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 27,
+      "sample": [
+        "$0.20",
+        "$0.55",
+        "$0.26",
+        "$0.07",
+        "$0.23"
+      ]
+    },
+    {
+      "field": "a_o_de_corte",
+      "label": "Año de Corte",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "2022",
+        "2022",
+        "2022",
+        "2022",
+        "2022"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "ingresos_operacionales",
+    "total_activos",
+    "total_pasivos",
+    "total_patrimonio",
+    "ganancia_p_rdida",
+    "ciudad_domicilio"
+  ],
+  "suggested_measures": [
+    "ciiu"
+  ],
+  "suggested_temporal": "a_o_de_corte",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 787,
+  "download_count": 117
+}

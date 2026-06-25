@@ -1,0 +1,143 @@
+{
+  "dataset_id": "bxvk-amah",
+  "name": "Incidencia de tuberculosis sensible en el departamento de Risaralda",
+  "description": "Este conjunto de datos contiene información sobre la incidencia de tuberculosis sensible (no resistente a medicamentos) en el departamento de Risaralda desde el años 2022",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 60,
+  "updated_at": "2025-10-26",
+  "publication_date": "2025-10-26",
+  "tags": [
+    "tuberculosis sensible",
+    "salud pública",
+    "incidencia"
+  ],
+  "columns": [
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2022",
+        "2022",
+        "2022",
+        "2022",
+        "2022"
+      ]
+    },
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "Apia",
+        "Balboa",
+        "Belen de Umbria",
+        "Dosquebradas",
+        "Guatica"
+      ]
+    },
+    {
+      "field": "indicador",
+      "label": "Indicador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Incidencia de tuberculosis sensible",
+        "Incidencia de tuberculosis sensible",
+        "Incidencia de tuberculosis sensible",
+        "Incidencia de tuberculosis sensible",
+        "Incidencia de tuberculosis sensible"
+      ]
+    },
+    {
+      "field": "poblaci_n",
+      "label": "Población",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 60,
+      "sample": [
+        "12612",
+        "6476",
+        "25216",
+        "225011",
+        "12374"
+      ]
+    },
+    {
+      "field": "casos",
+      "label": "Casos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 33,
+      "sample": [
+        "8",
+        "3",
+        "9",
+        "157",
+        "2"
+      ]
+    },
+    {
+      "field": "casos_x_cada_100_000",
+      "label": "Casos x cada 100.000 habitantes",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 58,
+      "sample": [
+        "63.4",
+        "46.3",
+        "35.7",
+        "69.8",
+        "16.2"
+      ]
+    },
+    {
+      "field": "fuente",
+      "label": "Fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "entidad"
+  ],
+  "suggested_measures": [
+    "poblaci_n",
+    "casos",
+    "casos_x_cada_100_000"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 450,
+  "download_count": 73
+}

@@ -1,0 +1,392 @@
+{
+  "dataset_id": "c7fs-h2kq",
+  "name": "Consulta Casos Positivos de Covid-19 en Risaralda",
+  "description": "Esta consulta permite acceder a la información oficial sobre los casos positivos confirmados de Covid-19 en el departamento de Risaralda, recopilada y publicada conforme a los lineamientos del Ministerio de Salud y Protección Social y las autoridades territoriales de salud.",
+  "category": "Salud y Protección Social",
+  "attribution": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 110235,
+  "updated_at": "2024-01-18",
+  "publication_date": "2025-12-10",
+  "tags": [
+    "covid-19",
+    "casos"
+  ],
+  "columns": [
+    {
+      "field": "fecha_reporte_web",
+      "label": "fecha reporte web",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 38,
+      "sample": [
+        "2020-11-08 00:00:00",
+        "2020-11-08 00:00:00",
+        "2020-11-08 00:00:00",
+        "2020-11-08 00:00:00",
+        "2020-11-08 00:00:00"
+      ]
+    },
+    {
+      "field": "id_de_caso",
+      "label": "ID de caso",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "1137442",
+        "1137444",
+        "1137445",
+        "1137414",
+        "1137415"
+      ]
+    },
+    {
+      "field": "fecha_de_notificaci_n",
+      "label": "Fecha de notificación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 79,
+      "sample": [
+        "2020-11-05 00:00:00",
+        "2020-11-03 00:00:00",
+        "2020-11-03 00:00:00",
+        "2020-11-04 00:00:00",
+        "2020-11-03 00:00:00"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "Código DIVIPOLA departamento",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "departamento_nom",
+      "label": "Nombre departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "ciudad_municipio",
+      "label": "Código DIVIPOLA municipio",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "66088",
+        "66682",
+        "66682",
+        "66001",
+        "66682"
+      ]
+    },
+    {
+      "field": "ciudad_municipio_nom",
+      "label": "Nombre municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "BELEN DE UMBRIA",
+        "SANTA ROSA DE CABAL",
+        "SANTA ROSA DE CABAL",
+        "PEREIRA",
+        "SANTA ROSA DE CABAL"
+      ]
+    },
+    {
+      "field": "edad",
+      "label": "Edad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 62,
+      "sample": [
+        "81",
+        "64",
+        "40",
+        "20",
+        "20"
+      ]
+    },
+    {
+      "field": "unidad_medida",
+      "label": "Unidad de medida de edad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "sexo",
+      "label": "Sexo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "M",
+        "F",
+        "F",
+        "F",
+        "F"
+      ]
+    },
+    {
+      "field": "fuente_tipo_contagio",
+      "label": "Tipo de contagio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Comunitaria",
+        "Comunitaria",
+        "Comunitaria",
+        "Comunitaria",
+        "Comunitaria"
+      ]
+    },
+    {
+      "field": "ubicacion",
+      "label": "Ubicación del caso",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Casa",
+        "Casa",
+        "Casa",
+        "Casa",
+        "Casa"
+      ]
+    },
+    {
+      "field": "estado",
+      "label": "Estado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Leve",
+        "Leve",
+        "Leve",
+        "Leve",
+        "Leve"
+      ]
+    },
+    {
+      "field": "pais_viajo_1_cod",
+      "label": "Código ISO del país",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "pais_viajo_1_nom",
+      "label": "Nombre del país",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "recuperado",
+      "label": "Recuperado",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Recuperado",
+        "Recuperado",
+        "Recuperado",
+        "Recuperado",
+        "Recuperado"
+      ]
+    },
+    {
+      "field": "fecha_inicio_sintomas",
+      "label": "Fecha de inicio de síntomas",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 65,
+      "sample": [
+        "2020-10-31 00:00:00",
+        "2020-10-31 00:00:00",
+        "2020-10-31 00:00:00",
+        "2020-10-31 00:00:00",
+        "2020-10-31 00:00:00"
+      ]
+    },
+    {
+      "field": "fecha_muerte",
+      "label": "Fecha de muerte",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "2021-03-16 00:00:00",
+        "2020-11-05 00:00:00",
+        "2020-08-08 00:00:00",
+        "2021-05-06 00:00:00",
+        "2020-09-11 00:00:00"
+      ]
+    },
+    {
+      "field": "fecha_diagnostico",
+      "label": "Fecha de diagnóstico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 73,
+      "sample": [
+        "2020-11-07 00:00:00",
+        "2020-11-07 00:00:00",
+        "2020-11-07 00:00:00",
+        "2020-11-06 00:00:00",
+        "2020-11-06 00:00:00"
+      ]
+    },
+    {
+      "field": "fecha_recuperado",
+      "label": "Fecha de recuperación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 63,
+      "sample": [
+        "2020-11-15 00:00:00",
+        "2020-11-15 00:00:00",
+        "2020-11-15 00:00:00",
+        "2020-11-15 00:00:00",
+        "2020-11-15 00:00:00"
+      ]
+    },
+    {
+      "field": "tipo_recuperacion",
+      "label": "Tipo de recuperación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Tiempo",
+        "Tiempo",
+        "Tiempo",
+        "Tiempo",
+        "Tiempo"
+      ]
+    },
+    {
+      "field": "per_etn_",
+      "label": "Pertenencia étnica",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "field": "nom_grupo_",
+      "label": "Nombre del grupo étnico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "EMBERA CHAMI",
+        "EMBERA CHAMI",
+        "Por definir"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "ciudad_municipio_nom",
+    "estado",
+    "recuperado",
+    "ubicacion",
+    "fuente_tipo_contagio",
+    "nom_grupo_"
+  ],
+  "suggested_measures": [
+    "departamento",
+    "ciudad_municipio",
+    "edad",
+    "unidad_medida",
+    "pais_viajo_1_cod",
+    "per_etn_"
+  ],
+  "suggested_temporal": "fecha_reporte_web",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 224,
+  "download_count": 23
+}

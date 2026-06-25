@@ -1,0 +1,179 @@
+{
+  "dataset_id": "dhx7-888h",
+  "name": "VEHICULOS INVOLUCRADOS EN UN ACCIDENTE DE TRANSITO EN EL DEPARTAMENTO DE RISARALDA",
+  "description": "Este conjunto de datos contiene información sobre los vehículos que han estado involucrados en accidentes de tránsito en el departamento de Risaralda.",
+  "category": "Transporte",
+  "attribution": "Ministerio de Transporte - MinTransporte, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 10780,
+  "updated_at": "2026-02-03",
+  "publication_date": "2025-09-24",
+  "tags": [
+    "accidentes",
+    "vehiculos",
+    "transporte",
+    "transito"
+  ],
+  "columns": [
+    {
+      "field": "marca_vehiculo",
+      "label": "MARCA_VEHICULO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 30,
+      "sample": [
+        "TVS",
+        "SUZUKI",
+        "VICTORY",
+        "COMBAT",
+        "SUZUKI"
+      ]
+    },
+    {
+      "field": "modelo_vehiculo",
+      "label": "MODELO_VEHICULO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 33,
+      "sample": [
+        "2023",
+        "2022",
+        "2025",
+        "2021",
+        "2019"
+      ]
+    },
+    {
+      "field": "tipo_vehiculo",
+      "label": "TIPO_VEHICULO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "MOTOCICLETA",
+        "MOTOCICLETA",
+        "MOTOCICLETA",
+        "MOTOCICLETA",
+        "MOTOCICLETA"
+      ]
+    },
+    {
+      "field": "edad_vehiculo",
+      "label": "EDAD_VEHICULO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 34,
+      "sample": [
+        "3",
+        "3",
+        "2",
+        "5",
+        "8"
+      ]
+    },
+    {
+      "field": "fecha_accidente",
+      "label": "FECHA_ACCIDENTE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "12/2025",
+        "12/2025",
+        "12/2025",
+        "12/2025",
+        "12/2025"
+      ]
+    },
+    {
+      "field": "gravedad_accidente",
+      "label": "GRAVEDAD_ACCIDENTE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "CON HERIDOS",
+        "CON HERIDOS",
+        "CON HERIDOS",
+        "CON HERIDOS",
+        "CON HERIDOS"
+      ]
+    },
+    {
+      "field": "departamento_accidente",
+      "label": "DEPARTAMENTO_ACCIDENTE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio_accidente",
+      "label": "MUNICIPIO_ACCIDENTE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "LA VIRGINIA",
+        "LA VIRGINIA",
+        "LA VIRGINIA"
+      ]
+    },
+    {
+      "field": "autoridad_de_transito",
+      "label": "AUTORIDAD_DE_TRANSITO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "INSTITUTO DE MOVILIDAD DE PEREIRA",
+        "INSTITUTO DE MOVILIDAD DE PEREIRA",
+        "STRIA MCPAL TTOyTTE LA VIRGINIA",
+        "STRIA MCPAL TTOyTTE LA VIRGINIA",
+        "STRIA MCPAL TTOyTTE LA VIRGINIA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "marca_vehiculo",
+    "tipo_vehiculo",
+    "autoridad_de_transito",
+    "municipio_accidente",
+    "gravedad_accidente"
+  ],
+  "suggested_measures": [
+    "modelo_vehiculo",
+    "edad_vehiculo"
+  ],
+  "suggested_temporal": "fecha_accidente",
+  "map_field": "municipio_accidente",
+  "has_api": true,
+  "view_count": 524,
+  "download_count": 18
+}

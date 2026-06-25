@@ -1,0 +1,311 @@
+{
+  "dataset_id": "3a76-kj5v",
+  "name": "Vista Evaluaciones Agropecuarias Municipales EVA - Risaralda",
+  "description": "Esta vista presenta los resultados de las Evaluaciones Agropecuarias Municipales (EVA) en el departamento de Risaralda, los cuales permiten conocer la dinámica agropecuaria de los municipios del departamento.",
+  "category": "Agricultura y Desarrollo Rural",
+  "attribution": "Alcaldía de Sogamoso, Boyacá",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 2810,
+  "updated_at": "2019-11-24",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "producción agrícola",
+    "agricultura",
+    "evaluaciones agropecuarias municipales"
+  ],
+  "columns": [
+    {
+      "field": "c_d_dep",
+      "label": "CÓD. \nDEP.",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "DEPARTAMENTO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "c_d_mun",
+      "label": "CÓD. MUN.",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "66001",
+        "66440",
+        "66075",
+        "66088",
+        "66383"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "PEREIRA",
+        "MARSELLA",
+        "BALBOA",
+        "BELEN DE UMBRIA",
+        "LA CELIA"
+      ]
+    },
+    {
+      "field": "grupo_de_cultivo",
+      "label": "GRUPO \nDE CULTIVO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "FRUTALES",
+        "FRUTALES",
+        "FRUTALES",
+        "FRUTALES",
+        "FRUTALES"
+      ]
+    },
+    {
+      "field": "subgrupo_de_cultivo",
+      "label": "SUBGRUPO \nDE CULTIVO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE"
+      ]
+    },
+    {
+      "field": "cultivo",
+      "label": "CULTIVO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE"
+      ]
+    },
+    {
+      "field": "desagregaci_n_regional_y",
+      "label": "DESAGREGACIÓN REGIONAL Y/O SISTEMA PRODUCTIVO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE",
+        "AGUACATE"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "AÑO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "2007",
+        "2007",
+        "2007",
+        "2007",
+        "2007"
+      ]
+    },
+    {
+      "field": "periodo",
+      "label": "PERIODO",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 29,
+      "sample": [
+        "2007",
+        "2007",
+        "2007",
+        "2007",
+        "2007"
+      ]
+    },
+    {
+      "field": "rea_sembrada_ha",
+      "label": "Área Sembrada\n(ha)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 103,
+      "sample": [
+        "404",
+        "150",
+        "83",
+        "51",
+        "36"
+      ]
+    },
+    {
+      "field": "rea_cosechada_ha",
+      "label": "Área Cosechada\n(ha)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 88,
+      "sample": [
+        "395",
+        "50",
+        "38",
+        "46",
+        "15"
+      ]
+    },
+    {
+      "field": "producci_n_t",
+      "label": "Producción\n(t)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 142,
+      "sample": [
+        "3555",
+        "1000",
+        "150",
+        "253",
+        "149"
+      ]
+    },
+    {
+      "field": "rendimiento_t_ha",
+      "label": "Rendimiento\n(t/ha)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 65,
+      "sample": [
+        "9.00",
+        "20.00",
+        "4.00",
+        "5.50",
+        "10.29"
+      ]
+    },
+    {
+      "field": "estado_fisico_produccion",
+      "label": "ESTADO FISICO PRODUCCION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "FRUTO FRESCO",
+        "FRUTO FRESCO",
+        "FRUTO FRESCO",
+        "FRUTO FRESCO",
+        "FRUTO FRESCO"
+      ]
+    },
+    {
+      "field": "nombre_cientifico",
+      "label": "NOMBRE \nCIENTIFICO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "PERSEA AMERICANA MILL.",
+        "PERSEA AMERICANA MILL.",
+        "PERSEA AMERICANA MILL.",
+        "PERSEA AMERICANA MILL.",
+        "PERSEA AMERICANA MILL."
+      ]
+    },
+    {
+      "field": "ciclo_de_cultivo",
+      "label": "CICLO DE CULTIVO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "PERMANENTE",
+        "PERMANENTE",
+        "PERMANENTE",
+        "PERMANENTE",
+        "PERMANENTE"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "cultivo",
+    "desagregaci_n_regional_y",
+    "estado_fisico_produccion",
+    "grupo_de_cultivo",
+    "nombre_cientifico"
+  ],
+  "suggested_measures": [
+    "c_d_dep",
+    "c_d_mun",
+    "rea_sembrada_ha",
+    "rea_cosechada_ha",
+    "producci_n_t",
+    "rendimiento_t_ha"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 382,
+  "download_count": 33
+}

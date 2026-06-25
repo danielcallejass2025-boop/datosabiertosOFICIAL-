@@ -1,0 +1,111 @@
+{
+  "dataset_id": "y9hx-p2yg",
+  "name": "Numero de repitentes en los diferentes niveles educativos oficiales en el Departamento de Risaralda",
+  "description": "Base de datos que contiene el número de repitientes. La permanencia es la relación de estudiantes que ingresan al sistema educativo en el año lectivo en cada uno de los niveles educativos y el total de estudiantes que terminan el año. Aquellos que faltan en la matrícula oficial se buscan en el SIMAT a nivel nacional para determinar el movimiento de población, si no aparecen en ninguna entidad territorial se consideran por fuera del sistema; es decir desertores. En el Departamento de Risaralda.",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 429,
+  "updated_at": "2025-08-31",
+  "publication_date": "2022-10-11",
+  "tags": [
+    "educación",
+    "repitencia",
+    "estudiantes matriculados",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "Apía",
+        "Balboa",
+        "Belén de Umbría",
+        "Guática",
+        "La Celia"
+      ]
+    },
+    {
+      "field": "tema",
+      "label": "Tema",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Repitencia",
+        "Repitencia",
+        "Repitencia",
+        "Repitencia",
+        "Repitencia"
+      ]
+    },
+    {
+      "field": "nivel",
+      "label": "Nivel",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Total",
+        "Total",
+        "Total",
+        "Total",
+        "Total"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 92,
+      "sample": [
+        "73",
+        "67",
+        "296",
+        "73",
+        "54"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "nivel"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 625,
+  "download_count": 116
+}

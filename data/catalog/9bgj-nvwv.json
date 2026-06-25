@@ -1,0 +1,176 @@
+{
+  "dataset_id": "9bgj-nvwv",
+  "name": "SUBSIDIOS DE VIVIENDA ASIGNADOS - RISARALDA (MVCT)",
+  "description": "Datos sobre las familias y personas que han recibido subsidios de vivienda del Gobierno Nacional en Risaralda.",
+  "category": "Vivienda, Ciudad y Territorio",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 2936,
+  "updated_at": "2026-05-05",
+  "publication_date": "2025-08-13",
+  "tags": [
+    "subsidio de vivienda",
+    "beneficiario",
+    "vivienda"
+  ],
+  "columns": [
+    {
+      "field": "departamento",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "c_digo_divipola_departamento",
+      "label": "Código Divipola Departamento",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 13,
+      "sample": [
+        "DOSQUEBRADAS",
+        "PEREIRA",
+        "DOSQUEBRADAS",
+        "SANTA ROSA DE CABAL",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "c_digo_divipola_municipio",
+      "label": "Código Divipola Municipio",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "66170",
+        "66001",
+        "66170",
+        "66682",
+        "66001"
+      ]
+    },
+    {
+      "field": "programa",
+      "label": "Programa",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "Bolsa Saludable",
+        "Fenómeno de la Niña",
+        "MI CASA YA",
+        "MI CASA YA",
+        "MI CASA YA"
+      ]
+    },
+    {
+      "field": "a_o_de_asignaci_n",
+      "label": "Año de Asignación",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 20,
+      "sample": [
+        "2009",
+        "2017",
+        "2023",
+        "2024",
+        "2023"
+      ]
+    },
+    {
+      "field": "estado_de_postulaci_n",
+      "label": "Estado de Postulación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "Restitucion de subsidios no aplicados",
+        "Asignados",
+        "Apto con subsidio vencido",
+        "Asignados",
+        "Apto con subsidio vencido"
+      ]
+    },
+    {
+      "field": "hogares",
+      "label": "Hogares",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 35,
+      "sample": [
+        "3",
+        "1",
+        "2",
+        "3",
+        "1"
+      ]
+    },
+    {
+      "field": "valor_asignado",
+      "label": "Valor Asignado",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 148,
+      "sample": [
+        "11076000",
+        "18071000",
+        "58000000",
+        "117000000",
+        "23200000"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "programa",
+    "municipio",
+    "estado_de_postulaci_n"
+  ],
+  "suggested_measures": [
+    "hogares",
+    "valor_asignado"
+  ],
+  "suggested_temporal": "a_o_de_asignaci_n",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 388,
+  "download_count": 18
+}

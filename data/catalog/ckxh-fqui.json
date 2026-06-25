@@ -1,0 +1,125 @@
+{
+  "dataset_id": "ckxh-fqui",
+  "name": "Asociaciones y Fundaciones en el Departamento de Risaralda",
+  "description": "Este conjunto de datos contiene información básica y jurídica de las asociaciones y fundaciones registradas en el departamento de Risaralda. Incluye datos como razón social, NIT, tipo de entidad, objeto social, dirección, teléfono, municipio y periodo estatutario, entre otros.",
+  "category": "Participación Ciudadana",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 669,
+  "updated_at": "2025-09-28",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "fundacion",
+    "asociaciones"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 20,
+      "sample": [
+        "Pereira",
+        "Pereira",
+        "Dosquebradas",
+        "Dosquebradas",
+        "Pereira"
+      ]
+    },
+    {
+      "field": "tipo",
+      "label": "TIPO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "Corporacion",
+        "Asociacion",
+        "Fundacion",
+        "Asociacion",
+        "Fundacion"
+      ]
+    },
+    {
+      "field": "razon_social",
+      "label": "RAZON SOCIAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "Corporacion Nacional del Bienestar Social... \"CORNABIS T.I.A.\"",
+        "Asociacion Bosques de Guadua en Combia",
+        "Fundacion para el Desarrollo de la Poblacion Vulnerable",
+        "Asociacion de Usuarios del Acueducto Comunitario del Barrio Bocacanoa",
+        "Fundacion Artemo y Wilfor Parra & Sucesores"
+      ]
+    },
+    {
+      "field": "periodo_estatutario",
+      "label": "PERIODO ESTATUTARIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 68,
+      "sample": [
+        "Desde el 19 de Diciembre de 2005 hasta 12 de Diciembre de 2025",
+        "Desde el 27 de Octubre de 2005 al 15 de Octubre de 2025",
+        "Desde el 4 de Febrero de 2006 al 5 de Febrero de 2026",
+        "Termino Indefinido",
+        "Termino Indefinido"
+      ]
+    },
+    {
+      "field": "direcci_n",
+      "label": "DIRECCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 198,
+      "sample": [
+        "No reporta",
+        "Corregimiento de Combia Baja",
+        "Av. Simon Bolivar No. 37-28",
+        "Mz. 5 casa 9 bocacanoa",
+        "Calle 20 No. 10-62"
+      ]
+    },
+    {
+      "field": "objeto",
+      "label": "OBJETO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 195,
+      "sample": [
+        "Promover el desarrollo social y la formacion integral de la familia en el marco de los derechos sociales…",
+        "Desarrollar programas de caracter publico y privado en procura del bienestar agroecologico…",
+        "Proporcionar a la poblacion Vulnerable la oportunidad de conocer sobre prevencion en salud….",
+        "Asumir la Amdministracion operacion y mantenimiento del sistema de acueducto….",
+        "Promocion y Ejecucion de estudiosplanes programas y proyectos relacionados con el desarrollo humano…"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": "periodo_estatutario",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 1682,
+  "download_count": 988
+}

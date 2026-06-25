@@ -1,0 +1,112 @@
+{
+  "dataset_id": "jcb4-yzkm",
+  "name": "Asociaciones y Entidades de productores agropecuarios de Risaralda",
+  "description": "Este conjunto de datos contiene información de las asociaciones, cooperativas, gremios, bancos y otras entidades relacionadas con la producción agropecuaria en el departamento de Risaralda.",
+  "category": "Agricultura y Desarrollo Rural",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 171,
+  "updated_at": "2025-09-26",
+  "publication_date": "2025-09-26",
+  "tags": [
+    "asociaciones",
+    "productores",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "PUEBLO RICO",
+        "PUEBLO RICO",
+        "PUEBLO RICO",
+        "PUEBLO RICO",
+        "PUEBLO RICO"
+      ]
+    },
+    {
+      "field": "nombre_de_la_entidad",
+      "label": "Nombre de la Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 165,
+      "sample": [
+        "ASOCIACION DE PRODUCTORES PECUARIOS",
+        "ASOCIACION DE GANADEROS SANTA CECILIA",
+        "ASOCIACION DE PRODUCTORES DE PANELA DE PUEBLO RICO",
+        "ASOCIACION MUNICIPAL DE PRODUCTORES DE PLATANO DE PUEBLO RICO",
+        "ASOCIACION DE FIQUEROS Y ARTESANAS DE LA CABUYA"
+      ]
+    },
+    {
+      "field": "tipo",
+      "label": "TIPO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "ASOCIACION",
+        "ASOCIACION",
+        "ASOCIACION",
+        "ASOCIACION",
+        "ASOCIACION"
+      ]
+    },
+    {
+      "field": "productos_agropecuarios",
+      "label": "Productos_Agropecuarios",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 69,
+      "sample": [
+        "CERDOS  CARNE  PECES",
+        "CARNE",
+        "PANELA",
+        "PLATANO",
+        "CABUYA  ARTESANIAS"
+      ]
+    },
+    {
+      "field": "actividad_que_presta",
+      "label": "Actividad que presta",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 65,
+      "sample": [
+        "PRODUCCION",
+        "PRODUCCION",
+        "COMERCIALIZACION Y PRODUCCION",
+        "PRODUCCION",
+        "COMERCIALIZACION Y PRODUCCION"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "actividad_que_presta",
+    "productos_agropecuarios",
+    "municipio",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 4672,
+  "download_count": 517
+}

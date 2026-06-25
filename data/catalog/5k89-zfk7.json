@@ -1,0 +1,120 @@
+{
+  "dataset_id": "5k89-zfk7",
+  "name": "Resoluciones de licencias en seguridad y salud en el trabajo persona natural",
+  "description": "Resolución de licencias de salud ocupacional como persona natural que oferte a nivel nacional servicios en seguridad y salud en el trabajo.",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 934,
+  "updated_at": "2025-09-02",
+  "publication_date": "2025-09-02",
+  "tags": [
+    "salud",
+    "accidente de trabajo",
+    "riesgos laborales"
+  ],
+  "columns": [
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "RESOLUCION DE EXPEDICION",
+        "RESOLUCION DE RENOVACION",
+        "RESOLUCION DE EXPEDICION",
+        "RESOLUCION DE EXPEDICION",
+        "RESOLUCION DE EXPEDICION"
+      ]
+    },
+    {
+      "field": "resoluci_n",
+      "label": "Resolución",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 181,
+      "sample": [
+        "98",
+        "99",
+        "100",
+        "101",
+        "102"
+      ]
+    },
+    {
+      "field": "fecha_expedici_n",
+      "label": "Fecha  expedición",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023"
+      ]
+    },
+    {
+      "field": "fecha_renovaci_n",
+      "label": "Fecha renovación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023",
+        "25 de enero de 2023"
+      ]
+    },
+    {
+      "field": "fecha_negacion",
+      "label": "Fecha Negacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "profesi_n",
+      "label": "Profesión",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 67,
+      "sample": [
+        "ADMINISTRADORA EN SALUD OCUPACIONAL",
+        "PROFESIONAL EN SALUD OCUPACIONAL - ESPECIALISTA EN SEGURIDAD Y SALUD EN EL TRABAJO  GERENCIA Y CONTROL DE RIESGOS",
+        "TECNICO PROFESIONAL EN PROCESOS ADMINISTRATIVOS DE SEGURIDAD Y SALUD EN EL TRABAJO",
+        "TECNOLOGO EN GESTION DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+        "ADMINISTRADORA EN SALUD OCUPACIONAL"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "profesi_n",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "resoluci_n"
+  ],
+  "suggested_temporal": "fecha_expedici_n",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 3297,
+  "download_count": 220
+}

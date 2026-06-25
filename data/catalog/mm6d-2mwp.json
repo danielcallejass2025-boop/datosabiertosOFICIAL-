@@ -1,0 +1,163 @@
+{
+  "dataset_id": "mm6d-2mwp",
+  "name": "Casos de cáncer infantil por tipo de tumor y grupo etario en el departamento de Risaralda",
+  "description": "Este conjunto de datos presenta la distribución de casos de cáncer diagnosticados en población infantil y adolescente (de 0 a 19 años), clasificados según tipo de cáncer, grupo etario desde el año 2022",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 57,
+  "updated_at": "2025-10-27",
+  "publication_date": "2025-10-27",
+  "tags": [
+    "cancer",
+    "oncologicos",
+    "pediatria",
+    "salud pública"
+  ],
+  "columns": [
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2025",
+        "2025",
+        "2025",
+        "2025",
+        "2025"
+      ]
+    },
+    {
+      "field": "clasificacion_del_cancer",
+      "label": "Clasificacion del Cancer",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 14,
+      "sample": [
+        "Leucemia linfoide aguda",
+        "Leucemia mileloide aguda",
+        "Otras leucemias",
+        "Tumores del sistema nervioso",
+        "Tumores hepáticos"
+      ]
+    },
+    {
+      "field": "_0_4_anos",
+      "label": "0-4 anos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "field": "_5_9_anos",
+      "label": "5-9 anos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "3",
+        "0"
+      ]
+    },
+    {
+      "field": "_10_14_anos",
+      "label": "10-14 anos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "_15_19_anos",
+      "label": "15-19 anos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "total_general",
+      "label": "Total general",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 11,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "4",
+        "0"
+      ]
+    },
+    {
+      "field": "porcentaje_por_caso",
+      "label": "Porcentaje por caso",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0.25",
+        "0"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "clasificacion_del_cancer"
+  ],
+  "suggested_measures": [
+    "_0_4_anos",
+    "_5_9_anos",
+    "_10_14_anos",
+    "_15_19_anos",
+    "total_general",
+    "porcentaje_por_caso"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 635,
+  "download_count": 140
+}

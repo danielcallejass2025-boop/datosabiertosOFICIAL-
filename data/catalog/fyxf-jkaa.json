@@ -1,0 +1,274 @@
+{
+  "dataset_id": "fyxf-jkaa",
+  "name": "Registro Único de Prestadores de Servicios Públicos RUPS - Risaralda",
+  "description": "Este conjunto de datos contiene la información de los prestadores de servicios públicos domiciliarios registrados en el departamento de Risaralda. Incluye datos de identificación, tipo de servicio, área de prestación y otros aspectos relevantes reportados en el Registro Único de Prestadores de Servicios Públicos (RUPS)",
+  "category": "Hacienda y Crédito Público",
+  "attribution": "Superintendencia de Servicios Públicos Domiciliarios - SUPERSERVICIOS, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 224,
+  "updated_at": "2021-07-26",
+  "publication_date": "2025-09-28",
+  "tags": [
+    "servicios públicos",
+    "red prestadores de servicio",
+    "rups"
+  ],
+  "columns": [
+    {
+      "field": "departamento_prestacion",
+      "label": "DEPARTAMENTO_PRESTACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio_prestacion",
+      "label": "MUNICIPIO_PRESTACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 14,
+      "sample": [
+        "MARSELLA",
+        "MARSELLA",
+        "MARSELLA",
+        "APIA",
+        "APIA"
+      ]
+    },
+    {
+      "field": "servicio",
+      "label": "SERVICIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "ACUEDUCTO",
+        "ALCANTARILLADO",
+        "ASEO",
+        "ACUEDUCTO",
+        "ALCANTARILLADO"
+      ]
+    },
+    {
+      "field": "estado",
+      "label": "ESTADO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "OPERATIVA",
+        "OPERATIVA",
+        "OPERATIVA",
+        "OPERATIVA",
+        "OPERATIVA"
+      ]
+    },
+    {
+      "field": "nombre",
+      "label": "NOMBRE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 126,
+      "sample": [
+        "EMPRESAS PUBLICAS DE MARSELLA E.S.P.",
+        "EMPRESAS PUBLICAS DE MARSELLA E.S.P.",
+        "EMPRESAS PUBLICAS DE MARSELLA E.S.P.",
+        "EMPRESAS PÚBLICAS MUNICIPALES DE APÍA E.S.P.",
+        "EMPRESAS PÚBLICAS MUNICIPALES DE APÍA E.S.P."
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "NIT",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 126,
+      "sample": [
+        "891411995-1",
+        "891411995-1",
+        "891411995-1",
+        "800232840-8",
+        "800232840-8"
+      ]
+    },
+    {
+      "field": "departamento_domicilio",
+      "label": "DEPARTAMENTO_DOMICILIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "municipio_domicilio",
+      "label": "MUNICIPIO_DOMICILIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 19,
+      "sample": [
+        "MARSELLA",
+        "MARSELLA",
+        "MARSELLA",
+        "APIA",
+        "APIA"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "DIRECCION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 123,
+      "sample": [
+        "CARRERA 11 No. 7-09",
+        "CARRERA 11 No. 7-09",
+        "CARRERA 11 No. 7-09",
+        "Carrera 9 No 9-12",
+        "Carrera 9 No 9-12"
+      ]
+    },
+    {
+      "field": "telefono",
+      "label": "TELEFONO",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 111,
+      "sample": [
+        "3685751",
+        "3685751",
+        "3685751",
+        "3609927",
+        "3609927"
+      ]
+    },
+    {
+      "field": "email",
+      "label": "EMAIL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 113,
+      "sample": [
+        "gerencia@empumar.com",
+        "gerencia@empumar.com",
+        "gerencia@empumar.com",
+        "gerenciaesp@espapia-apia-risaralda.gov.co",
+        "gerenciaesp@espapia-apia-risaralda.gov.co"
+      ]
+    },
+    {
+      "field": "tipo_inscripcion",
+      "label": "TIPO_INSCRIPCION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Registro por la ESP",
+        "Registro por la ESP",
+        "Registro por la ESP",
+        "Registro por la ESP",
+        "Registro por la ESP"
+      ]
+    },
+    {
+      "field": "representante_legal",
+      "label": "REPRESENTANTE_LEGAL",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 124,
+      "sample": [
+        "MILENA PATRICIA TORO MOLINA",
+        "MILENA PATRICIA TORO MOLINA",
+        "MILENA PATRICIA TORO MOLINA",
+        "CRISTIAN ANDRES PEREZ TORO",
+        "CRISTIAN ANDRES PEREZ TORO"
+      ]
+    },
+    {
+      "field": "tipo_prestador",
+      "label": "TIPO_PRESTADOR",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO",
+        "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO",
+        "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO",
+        "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO",
+        "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO"
+      ]
+    },
+    {
+      "field": "clasificacion",
+      "label": "CLASIFICACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "DESDE 2501 HASTA 5000 USUARIOS",
+        "DESDE 2501 HASTA 5000 USUARIOS",
+        "DESDE 2501 HASTA 5000 USUARIOS",
+        "MENOR O IGUAL A 2500 USUARIOS",
+        "MENOR O IGUAL A 2500 USUARIOS"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio_domicilio",
+    "municipio_prestacion",
+    "departamento_domicilio",
+    "clasificacion",
+    "servicio",
+    "tipo_prestador"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio_prestacion",
+  "has_api": true,
+  "view_count": 375,
+  "download_count": 5
+}

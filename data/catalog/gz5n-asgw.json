@@ -1,0 +1,131 @@
+{
+  "dataset_id": "gz5n-asgw",
+  "name": "Datos de incidencia de enfermedades (tuberculosis, dengue, VIH) en Risaralda",
+  "description": "Registra la incidencia de enfermedades como tuberculosis, VIH y dengue en el departamento de Risaralda y sus municipios.",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 510,
+  "updated_at": "2025-07-23",
+  "publication_date": "2024-04-23",
+  "tags": [
+    "incidencia",
+    "enfermedades",
+    "vih",
+    "tuberculosis",
+    "dengue",
+    "risaralda"
+  ],
+  "columns": [
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "Risaralda",
+        "Pereira",
+        "Apía",
+        "Balboa",
+        "Belén de Umbría"
+      ]
+    },
+    {
+      "field": "indicador",
+      "label": "Indicador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Incidencia del VIH",
+        "Incidencia del VIH",
+        "Incidencia del VIH",
+        "Incidencia del VIH",
+        "Incidencia del VIH"
+      ]
+    },
+    {
+      "field": "cantidad",
+      "label": "Cantidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 155,
+      "sample": [
+        "28.24",
+        "35.33",
+        "0",
+        "0",
+        "17.55"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "2018",
+        "2018",
+        "2018",
+        "2018",
+        "2018"
+      ]
+    },
+    {
+      "field": "fuente",
+      "label": "Fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Ministerio de Salud y Protección Social - MSPS",
+        "Ministerio de Salud y Protección Social - MSPS",
+        "Ministerio de Salud y Protección Social - MSPS",
+        "Ministerio de Salud y Protección Social - MSPS",
+        "Ministerio de Salud y Protección Social - MSPS"
+      ]
+    },
+    {
+      "field": "unidad_de_medida",
+      "label": "Unidad de Medida",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Casos por cada 100.000 habitantes",
+        "Casos por cada 100.000 habitantes",
+        "Casos por cada 100.000 habitantes",
+        "Casos por cada 100.000 habitantes",
+        "Casos por cada 100.000 habitantes"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "entidad",
+    "fuente",
+    "indicador",
+    "unidad_de_medida"
+  ],
+  "suggested_measures": [
+    "cantidad"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 1840,
+  "download_count": 369
+}

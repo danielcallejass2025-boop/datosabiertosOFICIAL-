@@ -1,0 +1,241 @@
+{
+  "dataset_id": "hk5x-635y",
+  "name": "Pruebas ICFES",
+  "description": "COMPARATIVO CLASIFICACIÓN DE PLANTELES - PRUEBAS SABER 11o\nNR: no reporta, NA: No aplica, Categorías: Muy inferior, inferior, bajo, medio, alto, superior, muy superior, Nuevas categorías: D,C,B,A,A+",
+  "category": "Educación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 63,
+  "updated_at": "2025-07-14",
+  "publication_date": "2025-07-14",
+  "tags": [
+    "pruebas",
+    "icfes",
+    "pruebas icfes"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 12,
+      "sample": [
+        "Apía",
+        "Apía",
+        "Apía",
+        "Apía",
+        "Balboa"
+      ]
+    },
+    {
+      "field": "institucion_educativa",
+      "label": "INSTITUCION EDUCATIVA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 63,
+      "sample": [
+        "Centro Educativo Bachillerato en Bienestar Rural - Apía",
+        "Colegio Sagrada Familia",
+        "Instituto Técnico Industrial Integrado Santo Tomas De Aquino",
+        "IE LA FLORESTA - Sede Única",
+        "Colegio Oficial Mixto Santo Domingo Savio"
+      ]
+    },
+    {
+      "field": "a_o_2014",
+      "label": "AÑO 2014",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "B",
+        "C",
+        "NR",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2015",
+      "label": "AÑO 2015",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "B",
+        "C",
+        "NR",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2016",
+      "label": "AÑO 2016",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "B",
+        "C",
+        "NR",
+        "C"
+      ]
+    },
+    {
+      "field": "_2017",
+      "label": "AÑO 2017",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "B",
+        "C",
+        "NR",
+        "B"
+      ]
+    },
+    {
+      "field": "_2018",
+      "label": "AÑO 2018",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "B",
+        "C",
+        "NR",
+        "C"
+      ]
+    },
+    {
+      "field": "_2019",
+      "label": "AÑO 2019",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "C",
+        "C",
+        "NR",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2020",
+      "label": "AÑO 2020",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "NR",
+        "C",
+        "D",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2021",
+      "label": "AÑO 2021",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "C",
+        "C",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2022",
+      "label": "AÑO 2022",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "D",
+        "C",
+        "C",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2023",
+      "label": "AÑO 2023",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "D",
+        "C",
+        "C",
+        "D",
+        "C"
+      ]
+    },
+    {
+      "field": "a_o_2024",
+      "label": "AÑO 2024",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 6,
+      "sample": [
+        "D",
+        "D",
+        "B",
+        "D",
+        "C"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "institucion_educativa",
+    "municipio",
+    "_2017",
+    "_2018",
+    "_2019"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": "a_o_2014",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 57528,
+  "download_count": 3549
+}

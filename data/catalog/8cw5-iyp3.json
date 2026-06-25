@@ -1,0 +1,205 @@
+{
+  "dataset_id": "8cw5-iyp3",
+  "name": "Puestos de vacunación de Risaralda - Puntos de vacunación y horarios de atención",
+  "description": "Relación de puntos de vacunación y horarios de atención : Fiebre Amarilla viajeros(vacunación de fiebre amarilla que este biológico debe de ser aplicado desde los 18 meses a los 59 años si se sale de este rango de edad debe solicitar a un medico el certificado donde el profesional debe escribir que no tiene indicada la vacunación con este biológico por lineamientos del programa) y Esquema permanente de Vacunación.",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 60,
+  "updated_at": "2026-05-20",
+  "publication_date": "2018-08-02",
+  "tags": [
+    "fiebre amarilla",
+    "vacunación",
+    "esquema permanente"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "SANTUARIO",
+        "SANTA ROSA DE CABAL",
+        "SANTA ROSA DE CABAL",
+        "QUINCHÍA",
+        "QUINCHIA"
+      ]
+    },
+    {
+      "field": "ips",
+      "label": "IPS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 59,
+      "sample": [
+        "HOSPITAL SAN VICENTE DE PAÚL",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL",
+        "CLINICA SANTA CLARA",
+        "HOSPITAL NAZARETH",
+        "PUESTO DE SALUD SANTA TERESITA"
+      ]
+    },
+    {
+      "field": "direcci_n",
+      "label": "DIRECCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 57,
+      "sample": [
+        "CALLE 4  NUMERO 6 – 17",
+        "CRA 14 CALLE 29 Y 30",
+        "CRA 16 #13-40",
+        "CARRERA 9  NUMERO 1 – 90",
+        "IRRA-QUINCHIA"
+      ]
+    },
+    {
+      "field": "fiebre_amarilla_para_viajeros",
+      "label": "FIEBRE AMARILLA PARA VIAJEROS",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 49,
+      "sample": [
+        "MARTES A VIERNES 8 :00 AM A 2:00 PM JORNADA CONTINUA Y SABADOS DE 8:00 AM A 2:00 PM",
+        "LUNES A JUEVES 7.30 a 4:00  pm VIERNES Y SABADO 7:30 A 12:00 intramural",
+        "TODOS LOS DIAS LUNES A VIERNES DE 7 A 3 PM",
+        "INTRAMURAL: LUNES A JUEVES  DE    7+30 AM  A 04+00 PM Y VIERNES DE 7:30 AM A 3:30 PM",
+        "INTRAMURAL:  VIERNES: 7+30 AM  A 4+00 PM"
+      ]
+    },
+    {
+      "field": "esquema_permanente_de_vacunacion",
+      "label": "ESQUEMA PERMANENTE DE VACUNACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 49,
+      "sample": [
+        "MARTES A VIERNES 8 :00 AM A 2:00 PM JORNADA CONTINUA Y SABADOS DE 8:00 AM A 2:00 PM",
+        "LUNES A JUEVES 7.30 a 4:00  pm VIERNES Y SABADO 7:30 A 12:00 intramural",
+        "LUNES A SABADOS 7:00 a 4:00pm",
+        "INTRAMURAL: LUNES A JUEVES  DE    7+30 AM  A 04+00 PM Y VIERNES DE 7:30 AM A 3:30 PM",
+        "INTRAMURAL:  VIERNES: 7+30 AM  A 4+00 PM"
+      ]
+    },
+    {
+      "field": "nombre_responsable_del_consultorio_de_vacunacion",
+      "label": "NOMBRE RESPONSABLE DEL CONSULTORIO DE VACUNACION",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 30,
+      "sample": [
+        "GLORIA ROMO",
+        "MAYERLLY CHAPARRO QUICENO",
+        "LAURA VANESSA OSORIO HENAO\nALBA LIDA SARMIENTO OROZCO",
+        "ELIZABETH HINCAPIE",
+        "ELIZABETH HINCAPIE"
+      ]
+    },
+    {
+      "field": "cargo_del_responsable",
+      "label": "CARGO DEL RESPONSABLE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "ENFERMERO ( A )",
+        "ENFERMERO ( A )",
+        "ENFERMERO ( A )",
+        "ENFERMERO ( A )",
+        "ENFERMERO ( A )"
+      ]
+    },
+    {
+      "field": "telefono_1",
+      "label": "TELEFONO 1",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 44,
+      "sample": [
+        "3146178790",
+        "3152615812",
+        "3656731",
+        "356314",
+        "36563146"
+      ]
+    },
+    {
+      "field": "telefono_2",
+      "label": "TELEFONO 2",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 8,
+      "sample": [
+        "3687192- 36870001",
+        "358888",
+        "NO APLICA",
+        "NO APLICA",
+        "NO APLICA"
+      ]
+    },
+    {
+      "field": "georeferenciacion",
+      "label": "Georeferenciacion ",
+      "type": "location",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 57,
+      "sample": [
+        {
+          "human_address": "{\"address\": \"5 071595\", \"city\": \"\", \"state\": \"\", \"zip\": \"96313\"}"
+        },
+        {
+          "human_address": "{\"address\": \"87943 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}"
+        },
+        {
+          "human_address": "{\"address\": \"865599 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}"
+        },
+        {
+          "human_address": "{\"address\": \"339094 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}"
+        },
+        {
+          "human_address": "{\"address\": \"340461 75\", \"city\": \"\", \"state\": \"\", \"zip\": \"\"}"
+        }
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "direcci_n",
+    "esquema_permanente_de_vacunacion",
+    "fiebre_amarilla_para_viajeros",
+    "georeferenciacion",
+    "ips",
+    "nombre_responsable_del_consultorio_de_vacunacion"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 137442,
+  "download_count": 872
+}

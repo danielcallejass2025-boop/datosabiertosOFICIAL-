@@ -1,0 +1,145 @@
+{
+  "dataset_id": "ccxh-f4jd",
+  "name": "GIMNASIOS DE RISARALDA",
+  "description": "Este conjunto de datos contiene información de los centros de acondicionamiento físico y gimnasios ubicados en los municipios del departamento de Risaralda, incluyendo nombre de la organización responsable, municipio, zona, barrio o vereda, dirección, días de atención y servicios que presta.",
+  "category": "Deporte y Recreación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 76,
+  "updated_at": "2025-07-28",
+  "publication_date": "2025-07-28",
+  "tags": [
+    "deporte",
+    "salud"
+  ],
+  "columns": [
+    {
+      "field": "municipio",
+      "label": "MUNICIPIO",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 5,
+      "sample": [
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS",
+        "DOSQUEBRADAS"
+      ]
+    },
+    {
+      "field": "nombre_de_la_organizaci_n",
+      "label": "NOMBRE DE LA ORGANIZACIÓN RESPONSABLE DE LA ACTIVIDAD",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 76,
+      "sample": [
+        "Bodytech Dosquebradas",
+        "Atlantis Gym Centro Acondicionamiento",
+        "Gym Desafío Fitness Pradera",
+        "GYM Zona Fit Dosquebradas",
+        "Bulldog Gym"
+      ]
+    },
+    {
+      "field": "zona",
+      "label": "ZONA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "URBANA",
+        "URBANA",
+        "URBANA",
+        "URBANA",
+        "URBANA"
+      ]
+    },
+    {
+      "field": "barrio_vereda",
+      "label": "BARRIO-VEREDA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 45,
+      "sample": [
+        "Barrio El Progreso",
+        "Barrio La Badea / Simón Bolívar",
+        "La Pradera",
+        "Barrio El Japón",
+        "Barrio La Capilla"
+      ]
+    },
+    {
+      "field": "direcci_n",
+      "label": "DIRECCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 72,
+      "sample": [
+        "Cra   16 #38‑130 Local 208  CC El Progreso (661007)",
+        "Cra   16 #27‑08  CC Hotel Yellow Piso 3 (661001)",
+        "Tv   21 22d‑04 (661001)",
+        "Cl   8 23 06 (661001)",
+        "Cra   16 #65‑46 (661001)"
+      ]
+    },
+    {
+      "field": "dias_de_atenci_n",
+      "label": "DIAS DE ATENCIÓN",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 41,
+      "sample": [
+        "LUNES A SABADOS",
+        "LUNES A SABADOS",
+        "LUNES A SABADOS",
+        "LUNES A SABADOS",
+        "LUNES A SABADOS"
+      ]
+    },
+    {
+      "field": "servicios_que_presta",
+      "label": "SERVICIOS QUE PRESTA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 40,
+      "sample": [
+        "musculación  cardio  clases integrales",
+        "cardio  pesas  funcional  clases grupales",
+        "musculación  funcional  clases grupales",
+        "funcional  entrenamiento personalizado",
+        "musculación  clases grupales"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "barrio_vereda",
+    "dias_de_atenci_n",
+    "direcci_n",
+    "servicios_que_presta",
+    "municipio",
+    "zona"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": "nombre_de_la_organizaci_n",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 485,
+  "download_count": 140
+}

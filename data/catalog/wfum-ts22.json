@@ -1,0 +1,241 @@
+{
+  "dataset_id": "wfum-ts22",
+  "name": "Vista exportaciones agrícolas no tradicionales y tradicionales - Risaralda",
+  "description": "Esta vista presenta la información sobre las exportaciones agrícolas del departamento de Risaralda, diferenciando entre productos tradicionales y no tradicionales.",
+  "category": "Agricultura y Desarrollo Rural",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 3147,
+  "updated_at": "2021-12-17",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "exportaciones no tradicionales",
+    "exportaciones",
+    "productos agricolas"
+  ],
+  "columns": [
+    {
+      "field": "fecha",
+      "label": "Fecha",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2021-12-03T00:00:00.000",
+        "2021-12-03T00:00:00.000",
+        "2021-12-03T00:00:00.000",
+        "2021-12-03T00:00:00.000",
+        "2021-12-03T00:00:00.000"
+      ]
+    },
+    {
+      "field": "fecha_corte",
+      "label": "Fecha corte",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "2018-01-31T00:00:00.000",
+        "2018-01-31T00:00:00.000",
+        "2018-01-31T00:00:00.000",
+        "2018-01-31T00:00:00.000",
+        "2018-01-31T00:00:00.000"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2018",
+        "2018",
+        "2018",
+        "2018",
+        "2018"
+      ]
+    },
+    {
+      "field": "mes",
+      "label": "Mes",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "Enero",
+        "Enero",
+        "Enero",
+        "Enero",
+        "Enero"
+      ]
+    },
+    {
+      "field": "departamento",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "cod_depto",
+      "label": "Cod. Depto",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "producto",
+      "label": "Producto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 80,
+      "sample": [
+        "Pescado congelado",
+        "Basa",
+        "Camarones",
+        "Leche y sus derivados",
+        "Leche y sus derivados"
+      ]
+    },
+    {
+      "field": "descripcion_partida4_dig",
+      "label": "Descripcion Partida4 Dig",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 55,
+      "sample": [
+        "0303-Pescado congelado, excepto filetes y demás carne de pescado de la partida No. 03.04",
+        "0304-Filetes y demás carne de pescado (incluso picada), frescos, refrigerados o congelados.",
+        "0306-Crustáceos incluso pelados, vivos, frescos, refrigerados, congelados, secos, salados o en salmu",
+        "0402-Leche y nata (crema), concentradas, o con adición de azúcar u otro edulcolorante.",
+        "0402-Leche y nata (crema), concentradas, o con adición de azúcar u otro edulcolorante."
+      ]
+    },
+    {
+      "field": "descripcion_partida4_dig_1",
+      "label": "Descripcion Partida4 Dig 1",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 108,
+      "sample": [
+        "LOS DEMÁS PESCADOS CONGELADOS EXCEPTO LOS FILETES, Y EXCEPTO LOS HIGADOS, HUEVAS  Y LECHAS.",
+        "FILETES CONGELADOS DE BASA (Pangasius hypophthalmus, pangasius pangasus, pangasius sanitwongswsei).",
+        "LOS DEMÁS CAMARONES,LANGOSTINOS Y DEMÁS DECÁPODOS NATANTIA CONGELADOS, SECOS, SALADOS, AHUMADOS O EN SALMUERA",
+        "Leche y nata (crema) concentradas o con adición de azúcar u otro edulcorante, en polvo, gránulos demás formas sólidas, con un contenido de materias grasas inferior o igual al 1.5% en peso.",
+        "Las demás leche y nata (crema) concentradas, en polvo, gránulos demás formas sólidas, sin adición de azúcar ni otro edulcorante, con un contenido de materias grasas superior o igual al 26% en peso, sobre producto seco."
+      ]
+    },
+    {
+      "field": "partida",
+      "label": "Partida",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 108,
+      "sample": [
+        "303890000",
+        "304620010",
+        "306179900",
+        "402109000",
+        "402211900"
+      ]
+    },
+    {
+      "field": "tradici_n_producto",
+      "label": "Tradición producto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "No tradicional",
+        "No tradicional",
+        "No tradicional",
+        "No tradicional",
+        "No tradicional"
+      ]
+    },
+    {
+      "field": "exportaciones_en_valor_usd",
+      "label": "Exportaciones en valor (USD FOB)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 46,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "field": "exportaciones_en_volumen",
+      "label": "Exportaciones en volumen (toneladas)",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 36,
+      "sample": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "descripcion_partida4_dig",
+    "producto",
+    "mes"
+  ],
+  "suggested_measures": [
+    "partida",
+    "exportaciones_en_valor_usd",
+    "exportaciones_en_volumen"
+  ],
+  "suggested_temporal": "fecha",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 588,
+  "download_count": 92
+}

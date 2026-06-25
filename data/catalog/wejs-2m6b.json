@@ -1,0 +1,144 @@
+{
+  "dataset_id": "wejs-2m6b",
+  "name": "Ligas y Clubes Deportivos con Reconocimiento en Risaralda",
+  "description": "Este conjunto contiene información de las ligas y clubes deportivos reconocidos oficialmente en el departamento de Risaralda",
+  "category": "Deporte y Recreación",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 187,
+  "updated_at": "2025-09-26",
+  "publication_date": "2025-09-26",
+  "tags": [
+    "ligas",
+    "ligas deportivas",
+    "clubes",
+    "club"
+  ],
+  "columns": [
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "LIGA",
+        "LIGA",
+        "LIGA",
+        "LIGA",
+        "LIGA"
+      ]
+    },
+    {
+      "field": "nombre",
+      "label": "Nombre",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 186,
+      "sample": [
+        "LIGA DISCAPACIDAD FISICOS",
+        "LIGA DISCAPACIDAD SORDOS",
+        "LIGA DISCAPACIDAD VISUALES",
+        "LIGA  ACTIVIDADES SUBACUATICAS",
+        "LIGA  AJEDREZ"
+      ]
+    },
+    {
+      "field": "deporte",
+      "label": "Deporte",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 61,
+      "sample": [
+        "VARIOS",
+        "VARIOS",
+        "VARIOS",
+        "SUBACUATICOS",
+        "AJEDREZ"
+      ]
+    },
+    {
+      "field": "reconocimiento_deportivo",
+      "label": "Reconocimiento Deportivo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 185,
+      "sample": [
+        "RESOLUCIÓN NO. 1627 DEL 08 DE SEPTIEMBRE DE 2015",
+        "RESOLUCION NO.0111 DEL 24 DE ENERO DE 2014",
+        "RESOLUCIÓN NO.001406 DEL 10 DE NOVIEMBRE DE 2020",
+        "RESOLUCION NO. 0325 DEL 18 DE MARZO DE 2016",
+        "RESOLUCIÓN NO. 0127 DEL 26 DE ENERO DE 2018"
+      ]
+    },
+    {
+      "field": "direccion",
+      "label": "Direccion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 165,
+      "sample": [
+        "CALLE 24 No. 19-79 BARRIO PROVIDENCIA",
+        "AV DEL RIO No. 14A-78",
+        "CALLE 14 No. 4-49",
+        "PISCINAS VILLA OLÍMPICA",
+        "CALLE 19 CARRENA 4 ESQUINA"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 1,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "correo_electronico",
+      "label": "Correo Electronico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 182,
+      "sample": [
+        "jhurtado_50@hotmail.com",
+        "liderisa@hotmail.com",
+        "saulo.torres@utp.edu.co",
+        "laserisaralda@gmail.com",
+        "ajedrezsomostodos32@gmail.com"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "deporte",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "__count__"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 4126,
+  "download_count": 419
+}

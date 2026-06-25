@@ -1,0 +1,111 @@
+{
+  "dataset_id": "gbd2-i3jf",
+  "name": "Áreas protegidas en el Departamento de Risaralda",
+  "description": "Informe de áreas protegidas a cargo de las entidades publicas en el Departamento de Risaralda",
+  "category": "Ordenamiento Territorial",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 635,
+  "updated_at": "2025-08-28",
+  "publication_date": "2025-08-28",
+  "tags": [
+    "areas protegidas",
+    "bosques naturales"
+  ],
+  "columns": [
+    {
+      "field": "c_digo_entidad",
+      "label": "Código Entidad",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "66000",
+        "66001",
+        "66045",
+        "66075",
+        "66088"
+      ]
+    },
+    {
+      "field": "entidad",
+      "label": "Entidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "Risaralda",
+        "Pereira",
+        "Apía",
+        "Balboa",
+        "Belén de Umbría"
+      ]
+    },
+    {
+      "field": "indicador",
+      "label": "Indicador",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 20,
+      "sample": [
+        "Área de la entidad territorial que hace parte del SINAP",
+        "Área de la entidad territorial que hace parte del SINAP",
+        "Área de la entidad territorial que hace parte del SINAP",
+        "Área de la entidad territorial que hace parte del SINAP",
+        "Área de la entidad territorial que hace parte del SINAP"
+      ]
+    },
+    {
+      "field": "dato_num_rico",
+      "label": "Extension",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 189,
+      "sample": [
+        "89684.42",
+        "15595.09",
+        "6331.01",
+        "137.67",
+        "2445.95"
+      ]
+    },
+    {
+      "field": "unidad_de_medida",
+      "label": "Unidad de Medida",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "Hectáreas",
+        "Hectáreas",
+        "Hectáreas",
+        "Hectáreas",
+        "Hectáreas"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "indicador",
+    "entidad",
+    "unidad_de_medida"
+  ],
+  "suggested_measures": [
+    "c_digo_entidad",
+    "dato_num_rico"
+  ],
+  "suggested_temporal": null,
+  "map_field": null,
+  "has_api": true,
+  "view_count": 386,
+  "download_count": 83
+}

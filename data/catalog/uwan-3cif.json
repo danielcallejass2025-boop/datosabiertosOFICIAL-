@@ -1,0 +1,144 @@
+{
+  "dataset_id": "uwan-3cif",
+  "name": "Intoxicaciones por sustancias quìmicas en Risaralda",
+  "description": "Conjunto de datos que contiene los registros de casos reportados de intoxicaciones ocasionadas por sustancias químicas en el departamento de Risaralda. La información permite analizar tendencias epidemiológicas, identificar factores de riesgo y apoyar la toma de decisiones en salud pública.",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 60,
+  "updated_at": "2026-03-17",
+  "publication_date": "2026-03-17",
+  "tags": [
+    "salud y protección social",
+    "intoxicaciones",
+    "intoxicación por otras sustancias químicas",
+    "sustancias químicas"
+  ],
+  "columns": [
+    {
+      "field": "ano",
+      "label": "Ano",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "2023",
+        "2023",
+        "2023",
+        "2023",
+        "2023"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 15,
+      "sample": [
+        "Apia",
+        "Balboa",
+        "Belen de Umbria",
+        "Dosquebradas",
+        "Guatica"
+      ]
+    },
+    {
+      "field": "codigo_municipio",
+      "label": "Codigo municipio",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "66045",
+        "66075",
+        "66088",
+        "66170",
+        "66318"
+      ]
+    },
+    {
+      "field": "poblaci_n",
+      "label": "Población",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 60,
+      "sample": [
+        "12563",
+        "6473",
+        "25399",
+        "230086",
+        "12449"
+      ]
+    },
+    {
+      "field": "casos",
+      "label": "Casos",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 30,
+      "sample": [
+        "13",
+        "2",
+        "15",
+        "140",
+        "5"
+      ]
+    },
+    {
+      "field": "tasa_de_incidencia_x_100",
+      "label": "tasa de incidencia x 100.000 habitantes",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 50,
+      "sample": [
+        "103.5",
+        "30.9",
+        "59.1",
+        "60.8",
+        "40.2"
+      ]
+    },
+    {
+      "field": "fuente",
+      "label": "Fuente",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA",
+        "SIVIGILA"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio"
+  ],
+  "suggested_measures": [
+    "poblaci_n",
+    "casos",
+    "tasa_de_incidencia_x_100"
+  ],
+  "suggested_temporal": "ano",
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 264,
+  "download_count": 59
+}

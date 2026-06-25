@@ -1,0 +1,278 @@
+{
+  "dataset_id": "3fnf-a9p3",
+  "name": "Capacidad Hospitalaria de Risaralda",
+  "description": "Capacidad instalada en los prestadores de salud en el Departamento de Risaralda",
+  "category": "Salud y Protección Social",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 288,
+  "updated_at": "2026-05-20",
+  "publication_date": "2025-06-06",
+  "tags": [
+    "ese",
+    "hospital",
+    "capacidad hospitalaria",
+    "departamento de risaralda"
+  ],
+  "columns": [
+    {
+      "field": "dpto",
+      "label": "dpto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda",
+        "Risaralda"
+      ]
+    },
+    {
+      "field": "mpio",
+      "label": "mpio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 10,
+      "sample": [
+        "APÍA",
+        "APÍA",
+        "APÍA",
+        "APÍA",
+        "APÍA"
+      ]
+    },
+    {
+      "field": "codigo",
+      "label": "codigo",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "6604500806",
+        "6604500806",
+        "6604500806",
+        "6604500806",
+        "6604500806"
+      ]
+    },
+    {
+      "field": "sede",
+      "label": "sede",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA",
+        "E.S.E HOSPITAL SAN VICENTE DE PAUL APIA"
+      ]
+    },
+    {
+      "field": "nombresede",
+      "label": "Nombre sede",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 42,
+      "sample": [
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL",
+        "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN VICENTE DE PAUL"
+      ]
+    },
+    {
+      "field": "nit",
+      "label": "Nit",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 12,
+      "sample": [
+        "891409017",
+        "891409017",
+        "891409017",
+        "891409017",
+        "891409017"
+      ]
+    },
+    {
+      "field": "dv",
+      "label": "dv",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    },
+    {
+      "field": "nivelatencion",
+      "label": "nivelatencion",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "caracter",
+      "label": "Carácter",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "MUNICIPAL",
+        "MUNICIPAL",
+        "MUNICIPAL",
+        "MUNICIPAL",
+        "MUNICIPAL"
+      ]
+    },
+    {
+      "field": "tipocapacidad",
+      "label": "tipocapacidad",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "AMBULANCIAS",
+        "AMBULANCIAS",
+        "AMBULANCIAS",
+        "CAMAS",
+        "CAMAS"
+      ]
+    },
+    {
+      "field": "cantidadcapacidad",
+      "label": "cantidadcapacidad",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 22,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "field": "modalidadtransporte",
+      "label": "modalida",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 18,
+      "sample": [
+        "Básica",
+        "Básica",
+        "Básica",
+        "Pediátrica",
+        "Adultos"
+      ]
+    },
+    {
+      "field": "prestador",
+      "label": "Dirección",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 43,
+      "sample": [
+        "CRA 7 # 7-13",
+        "CRA 7 # 7-13",
+        "CRA 7 # 7-13",
+        "CRA 7 # 7-13",
+        "CRA 7 # 7-13"
+      ]
+    },
+    {
+      "field": "correo_email",
+      "label": "correo email",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 13,
+      "sample": [
+        "esehsvp@hospitalapia.gov.co",
+        "esehsvp@hospitalapia.gov.co",
+        "esehsvp@hospitalapia.gov.co",
+        "esehsvp@hospitalapia.gov.co",
+        "esehsvp@hospitalapia.gov.co"
+      ]
+    },
+    {
+      "field": "telef_no",
+      "label": "Telefóno",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 34,
+      "sample": [
+        "3113440194",
+        "3113440194",
+        "3113440194",
+        "3113440194",
+        "3113440194"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "nombresede",
+    "prestador",
+    "modalidadtransporte",
+    "correo_email",
+    "sede",
+    "mpio"
+  ],
+  "suggested_measures": [
+    "dv",
+    "nivelatencion",
+    "cantidadcapacidad",
+    "telef_no"
+  ],
+  "suggested_temporal": null,
+  "map_field": "mpio",
+  "has_api": true,
+  "view_count": 4620,
+  "download_count": 7997
+}

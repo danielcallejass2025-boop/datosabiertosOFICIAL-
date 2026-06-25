@@ -1,0 +1,159 @@
+{
+  "dataset_id": "vz7p-vi5w",
+  "name": "Hoteles en el Departamento de Risaralda",
+  "description": "Información de Hoteles en el Departamento de Risaralda, suministrado por la Secretaría De Desarrollo Económico Y Competitividad",
+  "category": "Comercio, Industria y Turismo",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 358,
+  "updated_at": "2025-08-27",
+  "publication_date": "2025-08-27",
+  "tags": [
+    "hoteles",
+    "hotelería",
+    "alojamiento y hospedaje",
+    "turismo"
+  ],
+  "columns": [
+    {
+      "field": "razon_social",
+      "label": "Razon Social Establecimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "HOTEL SORATAMA",
+        "GRAN HOTEL",
+        "HOTEL DE PEREIRA & CENTRO DE CONVENCIONES",
+        "HOTEL SAN FERMIN LIMITADA",
+        "HACIENDA ECOHOTEL LOS LAGOS"
+      ]
+    },
+    {
+      "field": "matricula",
+      "label": "Matricula",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "181",
+        "387",
+        "2863",
+        "3675",
+        "4034"
+      ]
+    },
+    {
+      "field": "municipio",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": true,
+      "distinct_estimate": 12,
+      "sample": [
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "PEREIRA",
+        "MARSELLA"
+      ]
+    },
+    {
+      "field": "tipo_rnt",
+      "label": "Tipo Rnt",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "ESTABLECIMIENTO",
+        "ESTABLECIMIENTO",
+        "ESTABLECIMIENTO",
+        "ESTABLECIMIENTO",
+        "ESTABLECIMIENTO"
+      ]
+    },
+    {
+      "field": "descripcion_categoria",
+      "label": "Descripcion Categoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "ESTABLECIMIENTOS DE ALOJAMIENTO TURÍSTICO",
+        "ESTABLECIMIENTOS DE ALOJAMIENTO TURÍSTICO",
+        "ESTABLECIMIENTOS DE ALOJAMIENTO TURÍSTICO",
+        "ESTABLECIMIENTOS DE ALOJAMIENTO TURÍSTICO",
+        "ESTABLECIMIENTOS DE ALOJAMIENTO TURÍSTICO"
+      ]
+    },
+    {
+      "field": "subcategoria",
+      "label": "Subcategoria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "HOTEL",
+        "HOTEL",
+        "HOTEL",
+        "HOTEL",
+        "HOTEL"
+      ]
+    },
+    {
+      "field": "estado_rnt",
+      "label": "Estado Rnt",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO",
+        "ACTIVO"
+      ]
+    },
+    {
+      "field": "correo_establecimiento",
+      "label": "Correo Electronico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 192,
+      "sample": [
+        "administracion@hotelsoratama.com",
+        "granhotelrisaralda@gmail.com",
+        "notificaciones@movichhotels.com",
+        "cartera@hotelsanferminpereira.net",
+        "ecohotelloslagosmarsella@gmail.com"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "municipio",
+    "subcategoria"
+  ],
+  "suggested_measures": [
+    "matricula"
+  ],
+  "suggested_temporal": null,
+  "map_field": "municipio",
+  "has_api": true,
+  "view_count": 951,
+  "download_count": 347
+}

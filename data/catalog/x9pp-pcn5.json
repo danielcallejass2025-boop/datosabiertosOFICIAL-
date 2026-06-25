@@ -1,0 +1,126 @@
+{
+  "dataset_id": "x9pp-pcn5",
+  "name": "Parque Automotor Registrado en el Departamento de Risaralda",
+  "description": "Base de datos que contiene parque automotor registrado en el departamento de Risaralda, con su correspondiente placa, cilindraje, año del modelo, tipo de vehículo ent",
+  "category": "Hacienda y Crédito Público",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 420922,
+  "updated_at": "2025-07-11",
+  "publication_date": "2019-10-01",
+  "tags": [
+    "parque",
+    "automotor"
+  ],
+  "columns": [
+    {
+      "field": "clase",
+      "label": "CLASE",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "CAMIONETA",
+        "AUTOMOVIL",
+        "MOTOCICLETA",
+        "MOTOCICLETA",
+        "MOTOCICLETA"
+      ]
+    },
+    {
+      "field": "placa",
+      "label": "PLACA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "LXU283",
+        "PEL456",
+        "GMP67G",
+        "QOO95G",
+        "GLD96G"
+      ]
+    },
+    {
+      "field": "marca",
+      "label": "MARCA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 29,
+      "sample": [
+        "NISSAN",
+        "RENAULT",
+        "KAWASAKI",
+        "VICTORY",
+        "SUZUKI"
+      ]
+    },
+    {
+      "field": "modelo",
+      "label": "MODELO",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 30,
+      "sample": [
+        "2024",
+        "1997",
+        "2022",
+        "2025",
+        "2023"
+      ]
+    },
+    {
+      "field": "linea",
+      "label": "LINEA",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 146,
+      "sample": [
+        "X-TRAIL T33",
+        "CLIO RN",
+        "KLE300C",
+        "NEW LIFE 125 TK",
+        "DR150"
+      ]
+    },
+    {
+      "field": "cilindraje",
+      "label": "CILINDRAJE",
+      "type": "number",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 80,
+      "sample": [
+        "1497",
+        "1400",
+        "296",
+        "124",
+        "149"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "marca",
+    "clase"
+  ],
+  "suggested_measures": [
+    "modelo",
+    "cilindraje"
+  ],
+  "suggested_temporal": null,
+  "map_field": null,
+  "has_api": true,
+  "view_count": 6538,
+  "download_count": 2714
+}

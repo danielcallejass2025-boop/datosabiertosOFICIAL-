@@ -1,0 +1,415 @@
+{
+  "dataset_id": "bj5g-6zxc",
+  "name": "Casos positivos de Viruela Símica en Risaralda",
+  "description": "Este conjunto de datos contiene el número de casos confirmados de Viruela Símica (Monkeypox) en el departamento de Risaralda",
+  "category": "Salud y Protección Social",
+  "attribution": "Instituto Nacional de Salud - INS, Bogotá D.C.",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 68,
+  "updated_at": "2026-01-02",
+  "publication_date": "2025-09-24",
+  "tags": [
+    "viruela símica",
+    "epidemiología",
+    "salud pública"
+  ],
+  "columns": [
+    {
+      "field": "semana",
+      "label": "Semana epidemiológica",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 26,
+      "sample": [
+        "28",
+        "30",
+        "33",
+        "34",
+        "34"
+      ]
+    },
+    {
+      "field": "a_o",
+      "label": "Año epidemiológico",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "2022",
+        "2022",
+        "2022",
+        "2022",
+        "2022"
+      ]
+    },
+    {
+      "field": "cod_dpto_n",
+      "label": "Código DIVIPOLA departamento",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "66",
+        "66",
+        "66",
+        "66",
+        "66"
+      ]
+    },
+    {
+      "field": "cod_mun_n",
+      "label": "Código DIVIPOLA municipio",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "66001",
+        "66170",
+        "66001",
+        "66400",
+        "66001"
+      ]
+    },
+    {
+      "field": "nom_dep_not",
+      "label": "Departamento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA",
+        "RISARALDA"
+      ]
+    },
+    {
+      "field": "nom_mun_not",
+      "label": "Municipio",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "PEREIRA",
+        "DOSQUEBRADAS",
+        "PEREIRA",
+        "LA VIRGINIA",
+        "PEREIRA"
+      ]
+    },
+    {
+      "field": "fec_not",
+      "label": "Fecha notificación",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 56,
+      "sample": [
+        "2022-07-21",
+        "2022-08-02",
+        "2022-08-24",
+        "2022-08-29",
+        "2022-08-29"
+      ]
+    },
+    {
+      "field": "fec_diagnostico",
+      "label": "Fecha diagnóstico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 41,
+      "sample": [
+        "2022-07-27",
+        "2022-08-05",
+        "2022-09-15",
+        "2022-08-31",
+        "2022-08-31"
+      ]
+    },
+    {
+      "field": "sexo",
+      "label": "Sexo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "M",
+        "M",
+        "M",
+        "M",
+        "M"
+      ]
+    },
+    {
+      "field": "edad",
+      "label": "Edad",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 28,
+      "sample": [
+        "34",
+        "27",
+        "51",
+        "21",
+        "27"
+      ]
+    },
+    {
+      "field": "unid_med",
+      "label": "Unidad de medida",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "ini_sin",
+      "label": "Fecha de inicio de síntomas",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 55,
+      "sample": [
+        "2022-07-12",
+        "2022-07-27",
+        "2022-08-18",
+        "2022-08-25",
+        "2022-08-26"
+      ]
+    },
+    {
+      "field": "fecha_exantema",
+      "label": "Fecha de exantema",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 56,
+      "sample": [
+        "2022-07-12",
+        "2022-08-03",
+        "2022-08-21",
+        "2022-08-25",
+        "2022-08-26"
+      ]
+    },
+    {
+      "field": "hospitalizacion",
+      "label": "Hospitalización",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "field": "con_fin",
+      "label": "Condición final",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "field": "vinculo_epi",
+      "label": "Vínculo epidemiológico",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "field": "viajo",
+      "label": "¿Viajó?",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 2,
+      "sample": [
+        "2",
+        "1",
+        "2",
+        "2",
+        "2"
+      ]
+    },
+    {
+      "field": "pais_viajo",
+      "label": "País de viaje",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "840",
+        "792",
+        "792",
+        "152",
+        "840"
+      ]
+    },
+    {
+      "field": "fuente_infeccion",
+      "label": "Fuente de infección",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 4,
+      "sample": [
+        "FUENTE DESCONOCIDA",
+        "IMPORTADO",
+        "RELACIONADO CON FUENTE DESCONOCIDA",
+        "FUENTE DESCONOCIDA",
+        "FUENTE DESCONOCIDA"
+      ]
+    },
+    {
+      "field": "fec_fin_seguimiento",
+      "label": "Fecha de terminación del seguimiento",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 55,
+      "sample": [
+        "2022-08-02",
+        "2022-08-17",
+        "2022-09-08",
+        "2022-09-15",
+        "2022-09-16"
+      ]
+    },
+    {
+      "field": "pert_etn",
+      "label": "Pertenencia étnica",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 1,
+      "sample": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+      ]
+    },
+    {
+      "field": "nom_grupo",
+      "label": "Nombre grupo étnico",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 0,
+      "sample": []
+    },
+    {
+      "field": "tip_ss",
+      "label": "Tipo de seguridad social",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 5,
+      "sample": [
+        "C",
+        "C",
+        "C",
+        "S",
+        "C"
+      ]
+    },
+    {
+      "field": "estrato",
+      "label": "Estrato",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 7,
+      "sample": [
+        "3",
+        "2",
+        "3",
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "tip_ss",
+    "fuente_infeccion",
+    "nom_mun_not",
+    "sexo"
+  ],
+  "suggested_measures": [
+    "semana",
+    "edad",
+    "unid_med",
+    "hospitalizacion",
+    "con_fin",
+    "vinculo_epi"
+  ],
+  "suggested_temporal": "a_o",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 350,
+  "download_count": 22
+}

@@ -1,0 +1,145 @@
+{
+  "dataset_id": "g5m5-8j4h",
+  "name": "Informe de contratos Gobernación de Risaralda",
+  "description": "Informe de contratación de la Gobernación de Risaralda",
+  "category": "Función pública",
+  "attribution": "Gobernación de Risaralda, Risaralda",
+  "license": "Creative Commons Attribution | Share Alike 4.0 International",
+  "rows_total": 4341,
+  "updated_at": "2025-10-28",
+  "publication_date": "2025-10-28",
+  "tags": [
+    "procesos de contratación",
+    "entidad territorial",
+    "transparencia y acceso a la información publica",
+    "ley de transparencia"
+  ],
+  "columns": [
+    {
+      "field": "tipo",
+      "label": "Tipo",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 3,
+      "sample": [
+        "Contrato",
+        "Contrato",
+        "Contrato",
+        "Contrato",
+        "Contrato"
+      ]
+    },
+    {
+      "field": "adjudicacion",
+      "label": "Adjudicacion",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 9,
+      "sample": [
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES"
+      ]
+    },
+    {
+      "field": "numero",
+      "label": "Numero",
+      "type": "text",
+      "is_numeric": true,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 200,
+      "sample": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "field": "secretaria",
+      "label": "Secretaria",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 16,
+      "sample": [
+        "Administrativa",
+        "Administrativa",
+        "Administrativa",
+        "Administrativa",
+        "Administrativa"
+      ]
+    },
+    {
+      "field": "objeto",
+      "label": "Objeto",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 166,
+      "sample": [
+        "PRESTACION DE SERVICIOS PROFESIONALES COMO ABOGADO EXTERNO EN LO RELACIONADO CON LA ASESORIA LEGAL EN CONTRATACION ADMINISTRATIVA Y REPRESENTACION JUDICIAL Y EXTRAJUDICIAL DEL DEPARTAMENTO DE RISARALDA",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO EXTERNO EN LO RELACIONADO CON LA ASESORÍA LEGAL EN CONTRATACIÓN ADMINISTRATIVA EN EL DEPARTAMENTO DE RISARALDA",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADOS EXTERNOS EN LO RELACIONADO CON LA ASESORÍA LEGAL EN CONTRATACIÓN ADMINISTRATIVA EN EL DEPARTAMENTO DE RISARALDA",
+        "PRESTACIÓN DE SERVICIOS PROFESIONALES COMO ABOGADO EXTERNO EN LO RELACIONADO CON LA ASESORÍA LEGAL EN CONTRATACIÓN ADMINISTRATIVA Y ADMINISTRADOR DE LA PLATAFORMA SECOP II Y TIENDA VIRTUAL EN EL DEPARTAMENTO DE RISARALDA",
+        "PRESTAR LOS SERVICIOS COMO ABOGADO EXTERNO EN LO RELACIONADO CON LA ASESORIA EN LA DIRECCION DE GESTION LEGAL Y REPRESENTACION JUDICIAL DE LA SECRETARIA JURIDICA DEL DEPARTAMENTO RISARALDA"
+      ]
+    },
+    {
+      "field": "fecha_contrato",
+      "label": "Fecha Contrato",
+      "type": "calendar_date",
+      "is_numeric": false,
+      "is_temporal": true,
+      "is_map_field": false,
+      "distinct_estimate": 15,
+      "sample": [
+        "2023-01-20T00:00:00.000",
+        "2023-01-20T00:00:00.000",
+        "2023-01-20T00:00:00.000",
+        "2023-01-20T00:00:00.000",
+        "2023-01-20T00:00:00.000"
+      ]
+    },
+    {
+      "field": "valor",
+      "label": "Valor",
+      "type": "text",
+      "is_numeric": false,
+      "is_temporal": false,
+      "is_map_field": false,
+      "distinct_estimate": 44,
+      "sample": [
+        "$ 47,972,912",
+        "$ 43,769,725",
+        "$ 38,298,512",
+        "$ 43,769,728",
+        "$ 38,298,512"
+      ]
+    }
+  ],
+  "suggested_dimensions": [
+    "valor",
+    "secretaria",
+    "adjudicacion",
+    "tipo"
+  ],
+  "suggested_measures": [
+    "numero"
+  ],
+  "suggested_temporal": "fecha_contrato",
+  "map_field": null,
+  "has_api": true,
+  "view_count": 2851,
+  "download_count": 378
+}
